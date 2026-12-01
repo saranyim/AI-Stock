@@ -1,72 +1,45 @@
 [
   {
-    "symbol": "BAX",
-    "price": 26.42,
-    "trend": "Bullish (Up)",
-    "rvol": "0.51x",
-    "risk_status": "PASS",
-    "action": "🟡 BUY (โวลุ่มปานกลาง)",
-    "reasoning": "ไม่พบข่าวสารล่าสุด (No news found) - ให้ใช้องค์ประกอบเทคนิค (EMA/RVOL) เป็นหลัก"
-  },
-  {
     "symbol": "HCA",
-    "price": 504.42,
+    "price": 490.66,
     "trend": "Bullish (Up)",
-    "rvol": "0.75x",
+    "rvol": "1.74x",
     "risk_status": "PASS",
-    "action": "🟡 BUY (โวลุ่มปานกลาง)",
+    "action": "🟢 STRONG BUY",
     "reasoning": "ไม่พบข่าวสารล่าสุด (No news found) - ให้ใช้องค์ประกอบเทคนิค (EMA/RVOL) เป็นหลัก"
   },
   {
-    "symbol": "IQV",
-    "price": 275.15,
+    "symbol": "TEL",
+    "price": 214.74,
     "trend": "Bullish (Up)",
-    "rvol": "0.71x",
+    "rvol": "2.47x",
+    "risk_status": "PASS",
+    "action": "🟢 STRONG BUY",
+    "reasoning": "ไม่พบข่าวสารล่าสุด (No news found) - ให้ใช้องค์ประกอบเทคนิค (EMA/RVOL) เป็นหลัก"
+  },
+  {
+    "symbol": "BAX",
+    "price": 26.65,
+    "trend": "Bullish (Up)",
+    "rvol": "1.09x",
     "risk_status": "PASS",
     "action": "🟡 BUY (โวลุ่มปานกลาง)",
     "reasoning": "ไม่พบข่าวสารล่าสุด (No news found) - ให้ใช้องค์ประกอบเทคนิค (EMA/RVOL) เป็นหลัก"
   },
   {
     "symbol": "NXPI",
-    "price": 261.56,
+    "price": 257.75,
     "trend": "Bullish (Up)",
-    "rvol": "0.59x",
+    "rvol": "0.99x",
     "risk_status": "PASS",
     "action": "🟡 BUY (โวลุ่มปานกลาง)",
     "reasoning": "ไม่พบข่าวสารล่าสุด (No news found) - ให้ใช้องค์ประกอบเทคนิค (EMA/RVOL) เป็นหลัก"
   },
   {
     "symbol": "PYPL",
-    "price": 58.78,
+    "price": 59.16,
     "trend": "Bullish (Up)",
-    "rvol": "0.54x",
-    "risk_status": "PASS",
-    "action": "🟡 BUY (โวลุ่มปานกลาง)",
-    "reasoning": "ไม่พบข่าวสารล่าสุด (No news found) - ให้ใช้องค์ประกอบเทคนิค (EMA/RVOL) เป็นหลัก"
-  },
-  {
-    "symbol": "CNC",
-    "price": 70.19,
-    "trend": "Bullish (Up)",
-    "rvol": "1.06x",
-    "risk_status": "PASS",
-    "action": "🟡 BUY (โวลุ่มปานกลาง)",
-    "reasoning": "ไม่พบข่าวสารล่าสุด (No news found) - ให้ใช้องค์ประกอบเทคนิค (EMA/RVOL) เป็นหลัก"
-  },
-  {
-    "symbol": "TEL",
-    "price": 217.76,
-    "trend": "Bullish (Up)",
-    "rvol": "0.8x",
-    "risk_status": "PASS",
-    "action": "🟡 BUY (โวลุ่มปานกลาง)",
-    "reasoning": "ไม่พบข่าวสารล่าสุด (No news found) - ให้ใช้องค์ประกอบเทคนิค (EMA/RVOL) เป็นหลัก"
-  },
-  {
-    "symbol": "CDNS",
-    "price": 331.64,
-    "trend": "Bullish (Up)",
-    "rvol": "0.63x",
+    "rvol": "1.34x",
     "risk_status": "PASS",
     "action": "🟡 BUY (โวลุ่มปานกลาง)",
     "reasoning": "ไม่พบข่าวสารล่าสุด (No news found) - ให้ใช้องค์ประกอบเทคนิค (EMA/RVOL) เป็นหลัก"
