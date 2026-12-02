@@ -1,0 +1,19 @@
+{
+  "ai_score": 76,
+  "decision": "BUY",
+  "size_multiplier": 0.5,
+  "recommended_entry": 78.37,
+  "recommended_stop": 74.96,
+  "target_4w": 83.07,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Industrials sector showing STRONG_INFLOW with 83% of stocks above EMA20, providing supportive tailwinds",
+    "Healthy technical structure with Short Bull Stack (Price > EMA20 > EMA50) and accumulation ratio of 1.3"
+  ],
+  "key_risks": [
+    "Market regime is CAUTION_ROTATION requiring reduced position sizing (0.5x)",
+    "Recent 1-day performance slightly negative (-0.38%) and Relative Strength vs SPY (5d) is slightly negative (-0.82)"
+  ],
+  "reasoning_th": "หุ้น OTIS มีพื้นฐานแข็งแกร่งและอยู่ในกลุ่ม Industrials ที่ได้รับเงินไหลเข้าอย่างชัดเจน แม้ตลาดภาพรวมอยู่ในสภาวะผันผวนแบบหมุนเวียน (CAUTION_ROTATION) แต่โครงสร้างกราฟเป็น Short Bull Stack ที่พร้อมขับเคลื่อนราคาขึ้นทดสอบจุดสูงสุด 60 วัน โดยแนะนำให้เข้าซื้อในขนาดพอร์ตที่ลดลงเพื่อจัดการความเสี่ยงจากความไม่แน่นอนของตลาด",
+  "ai_status": "OK"
+}

@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 14.07,
+  "recommended_stop": 13.29,
+  "target_4w": 15.3,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Strong Relative Strength (RS 10d vs SPY +5.6%) and bullish EMA stack (Price > EMA20 > EMA50) indicating structural reversal",
+    "Attractive valuation with Forward PE of 8.0 and analyst upside of 25.4%, supported by AI-driven electricity demand narrative"
+  ],
+  "key_risks": [
+    "Market regime is CAUTION_ROTATION with Utilities not in the top favored sectors, limiting immediate explosive momentum",
+    "Current price is extended near 60-day high with dist_to_stop_pct at 8.58%, increasing risk of a shallow pullback before breakout"
+  ],
+  "reasoning_th": "หุ้น PCG แสดงสัญญาณกลับตัวเชิงโครงสร้างที่แข็งแกร่งด้วยกราฟ EMA ที่เรียงตัวเป็นขาขึ้นและ Relative Strength ที่สูงกว่าตลาดอย่างมีนัยสำคัญ แม้พื้นฐานจะน่าสนใจด้วย P/E ต่ำและธีมความต้องการไฟฟ้าจาก AI แต่เนื่องจากตลาดอยู่ในช่วง Rotation และราคาปัจจุบันอยู่ใกล้จุดสูงสุด 60 วัน ทำให้ความเสี่ยงในการเข้าซื้อทันทีสูง จึงแนะนำให้รอจังหวะย่อตัวเข้าสู่โซน 14.07 เพื่อเพิ่มโอกาสทำกำไร 5% ภายใน 4 สัปดาห์ด้วยอัตราส่วนความเสี่ยงที่คุ้มค่า",
+  "ai_status": "OK"
+}

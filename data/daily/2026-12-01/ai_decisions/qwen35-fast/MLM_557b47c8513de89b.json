@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 526.53,
+  "recommended_stop": 491.87,
+  "target_4w": 572.43,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Relative Strength สูงมากเมื่อเทียบกับ SPY (RS 10d +6.09%) และสร้าง Higher Low Base ที่ชัดเจน",
+    "พื้นฐานแข็งแกร่งด้วย Revenue Growth 28.3% และ FCF บวก พร้อม Upside จาก Analyst Target 15.9%"
+  ],
+  "key_risks": [
+    "ราคาปัจจุบัน (540.03) ห่างจากจุด Stop Loss เกิน 9% ทำให้ Risk/Reward ไม่เหมาะสมสำหรับการเข้าซื้อทันที",
+    "กลุ่ม Materials มี Money Flow เป็นกลางและอ่อนแอกว่ากลุ่มที่ตลาด favore (Tech/Energy) ในสภาวะ Rotation ปัจจุบัน"
+  ],
+  "reasoning_th": "หุ้น MLM แสดงความแข็งแกร่งทางเทคนิคและพื้นฐานที่ยอดเยี่ยม (RS สูง, Revenue เติบโต) แต่ในสภาวะตลาด CAUTION_ROTATION การเข้าซื้อที่ราคาปัจจุบันมีความเสี่ยงสูงเนื่องจากระยะห่างจากจุด Stop Loss เกิน 9% ซึ่งขัดกับเกณฑ์ความเสี่ยงที่ควบคุมได้ จึงแนะนำให้รอจังหวะย่อตัวเข้าสู่โซน Pullback Entry (526.53) เพื่อเพิ่มโอกาสทำกำไรและลดความเสี่ยงก่อนเข้าซื้อ",
+  "ai_status": "OK"
+}

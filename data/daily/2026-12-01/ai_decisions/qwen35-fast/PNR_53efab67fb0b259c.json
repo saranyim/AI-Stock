@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "BUY",
+  "size_multiplier": 0.5,
+  "recommended_entry": 70.54,
+  "recommended_stop": 65.47,
+  "target_4w": 74.77,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Industrials sector showing STRONG_INFLOW with 83% of stocks above EMA20",
+    "Healthy technical structure with higher lows and price holding above EMA20/50 stack"
+  ],
+  "key_risks": [
+    "Negative revenue growth (-4.5%) and failure on fundamental pass criteria",
+    "Price currently trading near resistance (EMA200) with 7.74% distance to stop loss"
+  ],
+  "reasoning_th": "หุ้น PNR ได้รับแรงหนุนจากกระแสเงินไหลเข้ากลุ่ม Industrials ที่แข็งแกร่งและโครงสร้างทางเทคนิคที่ยังเป็นขาขึ้น (Higher Low) แม้พื้นฐานจะอ่อนแอจากรายได้ที่ลดลง แต่โอกาสทำกำไร 5% ใน 4 สัปดาห์มีสูงหากตลาดยังคงหมุนเวียนเข้ากลุ่มวัฏจักร อย่างไรก็ตาม เนื่องจากระยะห่างจากจุดตัดขาดทุนเกิน 7.5% และพื้นฐานไม่ผ่านเกณฑ์ จึงตัดสินใจซื้อในขนาดพอร์ตที่ลดลง (0.5x) เพื่อบริหารความเสี่ยง",
+  "ai_status": "OK"
+}

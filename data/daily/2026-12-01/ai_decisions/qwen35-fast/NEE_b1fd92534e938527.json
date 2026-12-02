@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "BUY",
+  "size_multiplier": 0.5,
+  "recommended_entry": 85.73,
+  "recommended_stop": 81.92,
+  "target_4w": 90.87,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Technical structure shows a healthy Short Bull Stack (Price > EMA20 > EMA50) with strong Relative Strength (RS 10d vs SPY = 1.32)",
+    "Positive catalysts from nuclear restart plans and merger progress provide fundamental support despite negative FCF"
+  ],
+  "key_risks": [
+    "Sector (Utilities) is not in the favored rotation list (IT, Energy, Industrials) during current CAUTION_ROTATION regime",
+    "Negative Free Cash Flow (-21.21B) creates a fundamental headwind compared to high-growth peers"
+  ],
+  "reasoning_th": "หุ้น NEE มีกราฟเทคนิคที่แข็งแกร่งในรูปแบบ Short Bull Stack และ Relative Strength สูงกว่าตลาดอย่างชัดเจน พร้อมมีข่าวบวกเรื่องการ restart โรงไฟฟ้านิวเคลียร์และการควบรวมกิจการที่สนับสนุนราคา แม้กลุ่ม Utilities จะไม่ใช่กลุ่มหลักในสภาวะตลาดหมุนเวียน (Rotation) และ FCF เป็นลบ แต่การมีฐานราคาที่สูงกว่า EMA20 และระยะห่างจากจุด Stop Loss ที่เหมาะสม (4.65%) ทำให้เป็นโอกาสในการเข้าซื้อแบบควบคุมความเสี่ยงด้วยขนาดพอร์ตที่ลดลงตามคำแนะนำของตลาด",
+  "ai_status": "OK"
+}

@@ -1,0 +1,19 @@
+{
+  "ai_score": 78,
+  "decision": "BUY",
+  "size_multiplier": 0.5,
+  "recommended_entry": 189.09,
+  "recommended_stop": 173.16,
+  "target_4w": 200.44,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Strong Bullish EMA Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with 2.22 RS vs SPY",
+    "Sector Money Flow is STRONG_INFLOW with positive catalysts from Q3 earnings beat and venue expansion"
+  ],
+  "key_risks": [
+    "Market Regime is CAUTION_ROTATION requiring reduced position size (0.5x)",
+    "Negative sentiment risk from recent headlines regarding customer pricing strategies"
+  ],
+  "reasoning_th": "หุ้น LYV มีกราฟเทคนิคที่แข็งแกร่งมากด้วย EMA Stack แบบขาขึ้นเต็มรูปแบบและ Relative Strength ที่สูงกว่าตลาดอย่างชัดเจน ประกอบกับกระแสเงินทุนในภาค Communication Services ที่ไหลเข้าอย่างแรงและข่าวผลประกอบการ Q3 ที่เกินคาด อย่างไรก็ตาม เนื่องจากตลาดอยู่ในสภาวะผันผวนแบบหมุนเวียน (Rotation) และระยะห่างจากจุด Stop Loss ยังค่อนข้างกว้าง (>7.5%) จึงตัดสินใจให้คะแนน 78 และเลือกกลยุทธ์ BUY โดยลดขนาดพอร์ตลงเหลือ 0.5 เท่าเพื่อควบคุมความเสี่ยงตามสภาวะตลาด",
+  "ai_status": "OK"
+}

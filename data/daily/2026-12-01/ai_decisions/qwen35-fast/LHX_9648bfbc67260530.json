@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 262.33,
+  "recommended_stop": 247.96,
+  "target_4w": 284.0,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Industrials sector showing STRONG_INFLOW with 83% of stocks above EMA20",
+    "Strong Relative Strength (RS) vs SPY (+2.82% in 5d) and healthy bullish EMA stack"
+  ],
+  "key_risks": [
+    "Current price is extended above EMA20, increasing risk of immediate mean reversion",
+    "Macro regime is CAUTION_ROTATION requiring reduced position sizing"
+  ],
+  "reasoning_th": "หุ้น LHX มีพื้นฐานแข็งแกร่งและอยู่ในกลุ่มอุตสาหกรรมที่เงินไหลเข้าแรง (STRONG_INFLOW) พร้อม Relative Strength ที่เหนือกว่าตลาดอย่างชัดเจน แต่เนื่องจากราคาปัจจุบัน (267.92) แยกตัวจากเส้น EMA20 (262.33) ไปพอสมควร ทำให้ Risk/Reward ไม่เหมาะสมในการเข้าซื้อทันทีในสภาวะตลาดผันผวน (CAUTION_ROTATION) จึงแนะนำให้รอจังหวะย่อตัวกลับเข้ามาใกล้โซน 262.33 เพื่อเข้าซื้อในจุดที่ปลอดภัยกว่า โดยยังคงเป้าหมายกำไร 5% ภายใน 4 สัปดาห์ไว้ได้หากกราฟยืนยันการกลับตัว",
+  "ai_status": "OK"
+}

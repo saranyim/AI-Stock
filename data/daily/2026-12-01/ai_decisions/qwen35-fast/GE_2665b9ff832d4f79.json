@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 328.58,
+  "recommended_stop": 304.49,
+  "target_4w": 357.23,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with strong Relative Strength (RS vs SPY +3.76%)",
+    "Sector Industrials showing STRONG_INFLOW and 83% of stocks above EMA20, supported by solid commercial engine demand"
+  ],
+  "key_risks": [
+    "Current price is extended near 60-day high with dist_to_stop_pct at 10.68% (exceeds 7.5% risk threshold for immediate entry)",
+    "Market regime is CAUTION_ROTATION requiring reduced position size despite stock strength"
+  ],
+  "reasoning_th": "หุ้น GE มีพื้นฐานทางเทคนิคที่แข็งแกร่งมากด้วยกราฟ Full Bull Stack และกระแสเงินไหลเข้ากลุ่ม Industrials ที่ชัดเจน แต่เนื่องจากราคาปัจจุบันอยู่ใกล้จุดสูงสุด 60 วันและระยะห่างจากจุด Stop Loss เกิน 7.5% ทำให้ความเสี่ยงต่อความผันผวนระยะสั้นสูง จึงแนะนำให้รอจังหวะย่อตัวเข้าโซน 328.58 เพื่อเพิ่มโอกาสทำกำไร 5% ภายใน 4 สัปดาห์ภายใต้สภาวะตลาดที่ผันผวน",
+  "ai_status": "OK"
+}

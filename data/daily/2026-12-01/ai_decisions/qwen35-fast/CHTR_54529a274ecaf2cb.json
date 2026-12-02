@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 143.19,
+  "recommended_stop": 124.23,
+  "target_4w": 155.67,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Strong Relative Strength (RS vs SPY +12.49%) and sector money flow (STRONG_INFLOW) in Communication Services",
+    "Extremely attractive valuation (Forward PE 3.2) with positive FCF and 7.2% analyst upside"
+  ],
+  "key_risks": [
+    "Price is currently extended above EMA20 with a wide stop distance (18.22%), increasing risk of mean reversion",
+    "Market regime is CAUTION_ROTATION with recent news highlighting debt concerns and analyst target downgrades"
+  ],
+  "reasoning_th": "หุ้น CHTR มีพื้นฐานแข็งแกร่งมาก (Forward PE 3.2) และแสดง Relative Strength สูงกว่าตลาดอย่างชัดเจนในภาค Communication Services ที่ได้รับเงินไหลเข้า แต่เนื่องจากราคาปัจจุบันอยู่ห่างจากจุดตัดขาดทุนมากเกินไป (18%) และกราฟกำลังพักตัวหลังดีดตัวแรง 4 สัปดาห์ จึงควรรอซื้อเมื่อราคาย่อตัวกลับเข้าสู่โซน 143.19 เพื่อเพิ่มอัตราส่วนความเสี่ยงต่อผลตอบแทน (Risk/Reward) ให้เหมาะสมกับสภาวะตลาดที่ผันผวน",
+  "ai_status": "OK"
+}

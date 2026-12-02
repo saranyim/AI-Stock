@@ -1,0 +1,19 @@
+{
+  "ai_score": 78,
+  "decision": "BUY",
+  "size_multiplier": 0.5,
+  "recommended_entry": 200.21,
+  "recommended_stop": 188.63,
+  "target_4w": 212.22,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with strong sector inflow in Industrials",
+    "Solid fundamentals with 11.1% revenue growth and 13.8% analyst upside, supported by positive FCF"
+  ],
+  "key_risks": [
+    "Market regime is CAUTION_ROTATION requiring reduced position size (0.5x)",
+    "Price is near 60-day high (-2.26% away) which may limit immediate explosive upside without a catalyst"
+  ],
+  "reasoning_th": "หุ้น RTX มีกราฟเทคนิคที่แข็งแกร่งมากด้วย Full Bull Stack และอยู่ในกลุ่ม Industrials ที่มีเงินไหลเข้าอย่างชัดเจน ซึ่งสอดคล้องกับธีมตลาดที่หมุนเวียนเข้าสู่กลุ่มป้องกันและอุตสาหกรรม แม้ตลาดโดยรวมจะอยู่ในสภาวะระมัดระวัง (CAUTION_ROTATION) ทำให้ต้องลดขนาดพอร์ตลง แต่พื้นฐานที่แข็งแกร่งและระยะห่างจากจุดตัดขาดทุนที่ควบคุมได้ (6.14%) ทำให้มีศักยภาพทำกำไรเกิน 5% ใน 4 สัปดาห์ได้หากมีแรงซื้อต่อเนื่อง",
+  "ai_status": "OK"
+}

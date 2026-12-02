@@ -1,0 +1,19 @@
+{
+  "ai_score": 62,
+  "decision": "WATCH",
+  "size_multiplier": 0.5,
+  "recommended_entry": 43.95,
+  "recommended_stop": 39.91,
+  "target_4w": 46.59,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Relative Strength (RS) vs SPY is positive (+3.25% in 5d) despite sector weakness, showing early accumulation.",
+    "Price has reclaimed EMA20 with a higher low base structure forming."
+  ],
+  "key_risks": [
+    "Sector (Real Estate) is out of favor with negative money flow and weak breadth.",
+    "Fundamentals show revenue decline (-10.8%) and negative forward P/E, with analyst downgrades (BofA) creating headwinds."
+  ],
+  "reasoning_th": "แม้ ARE จะแสดง Relative Strength ที่ดีกว่าตลาดและกราฟเริ่มกลับตัวเหนือ EMA20 แต่พื้นฐานที่อ่อนแอ (รายได้ลดลง, P/E ติดลบ) และกระแสเงินในกลุ่มอสังหาริมทรัพย์ที่เป็นลบ ทำให้ความเสี่ยงสูงเกินไปสำหรับการเข้าซื้อทันทีในสภาวะตลาดที่หมุนเวียน (Rotation) ควรเฝ้าระวังการย่อตัวกลับเข้าโซน 43.09 เพื่อหาจุดเข้าที่ปลอดภัยกว่าแทนการไล่ราคา",
+  "ai_status": "OK"
+}

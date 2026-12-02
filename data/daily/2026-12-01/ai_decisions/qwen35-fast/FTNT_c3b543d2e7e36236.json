@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 141.86,
+  "recommended_stop": 119.9,
+  "target_4w": 154.23,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Relative Strength (RS) สูงมากเมื่อเทียบกับ SPY (+18.16% ใน 10 วัน) และอยู่ในกลุ่ม Sector ที่ได้รับเงินไหลเข้า (STRONG_INFLOW)",
+    "พื้นฐานแข็งแกร่งด้วย Revenue Growth 20.5% และ FCF บวก 2.49B รองรับแนวโน้มการฟื้นตัว (Structural Reversal)"
+  ],
+  "key_risks": [
+    "ราคาปัจจุบัน (145.5) ยังอยู่ต่ำกว่า EMA50 (147.83) และมีความเสี่ยงที่จะถูกกดกลับหากไม่ผ่านแนวต้านนี้",
+    "ระยะห่างจากจุด Stop Loss (21.35%) กว้างเกินไปสำหรับการเข้าซื้อทันที ทำให้ Risk/Reward ไม่เหมาะสมในสภาวะตลาดผันผวน"
+  ],
+  "reasoning_th": "FTNT แสดงความแข็งแกร่งของ Relative Strength และได้รับแรงหนุนจากกระแสเงินในภาค IT ที่กำลังหมุนเวียนกลับเข้ามา แม้พื้นฐานจะดีและกราฟเริ่มสร้างฐาน Higher Low แต่ราคาปัจจุบันยังอยู่ใกล้แนวต้าน EMA50 และระยะ Stop Loss กว้างเกินไป การรอเข้าซื้อที่โซน Pullback (141.86) จะช่วยปรับปรุง Risk/Reward ให้เหมาะสมกว่าในการเก็งกำไร 5% ใน 4 สัปดาห์ภายใต้สภาวะตลาด CAUTION_ROTATION",
+  "ai_status": "OK"
+}

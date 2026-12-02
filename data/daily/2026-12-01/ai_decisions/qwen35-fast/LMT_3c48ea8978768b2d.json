@@ -1,0 +1,19 @@
+{
+  "ai_score": 78,
+  "decision": "BUY",
+  "size_multiplier": 0.5,
+  "recommended_entry": 599.25,
+  "recommended_stop": 557.09,
+  "target_4w": 635.21,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Full Bull Stack EMA configuration with strong Relative Strength (RS) vs SPY (+3.13%)",
+    "Sector Industrials showing STRONG_INFLOW money flow and 83% breadth above EMA20"
+  ],
+  "key_risks": [
+    "Market regime is CAUTION_ROTATION requiring reduced position sizing",
+    "Distance to stop loss is 7.57% which is slightly wide for tight swing risk control"
+  ],
+  "reasoning_th": "หุ้น LMT มีกราฟเทคนิคที่แข็งแกร่งมากด้วยโครงสร้าง Full Bull Stack และ Relative Strength ที่สูงกว่าตลาดอย่างชัดเจน ในขณะที่กลุ่ม Industrials มีกระแสเงินไหลเข้าแรง แม้ตลาดภาพรวมจะอยู่ในสภาวะผันผวนแบบหมุนเวียน (Rotation) ทำให้ต้องลดขนาดพอร์ตลง แต่พื้นฐานที่ดีและแนวโน้มการฟื้นตัวเชิงโครงสร้าง (Structural Reversal) สนับสนุนการเข้าซื้อในราคาปัจจุบันเพื่อเป้าหมาย +5% ภายใน 4 สัปดาห์",
+  "ai_status": "OK"
+}

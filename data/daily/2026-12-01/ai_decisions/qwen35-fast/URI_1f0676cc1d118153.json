@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 1093.45,
+  "recommended_stop": 961.27,
+  "target_4w": 1188.78,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Industrials sector showing STRONG_INFLOW with 83% of stocks above EMA20",
+    "Strong fundamentals with 15.7% revenue growth and 15.7% analyst upside"
+  ],
+  "key_risks": [
+    "Current price (1121) is extended above EMA20 (1076) creating poor immediate risk/reward",
+    "Dist_to_stop_pct (16.67%) exceeds the 7.5% threshold for immediate entry"
+  ],
+  "reasoning_th": "หุ้น URI มีพื้นฐานแข็งแกร่งและอยู่ในกลุ่มอุตสาหกรรมที่เงินไหลเข้าแรง (Strong Inflow) แต่ราคาปัจจุบันยืนสูงเกินกว่าเส้น EMA20 มาก ทำให้ระยะห่างจากจุดตัดขาดทุน (Stop Loss) กว้างเกินไปสำหรับการเข้าซื้อทันทีตามเกณฑ์ความเสี่ยง จึงควรรอจังหวะย่อตัวเข้าสู่โซน 1093.45 เพื่อเพิ่มโอกาสทำกำไร 5% ภายใน 4 สัปดาห์ด้วยความเสี่ยงที่ควบคุมได้",
+  "ai_status": "OK"
+}

@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 108.51,
+  "recommended_stop": 102.1,
+  "target_4w": 117.97,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with strong Relative Strength (+3.33% vs SPY)",
+    "Near 52-week high with solid accumulation ratio (2.05) and positive revenue growth (12.6%)"
+  ],
+  "key_risks": [
+    "Market regime is CAUTION_ROTATION with Financials sector showing NEUTRAL money flow and negative breadth",
+    "Current price is extended above EMA20, creating a wider stop-loss distance (9.0%) which reduces immediate risk/reward"
+  ],
+  "reasoning_th": "NDAQ มีกราฟเทคนิคที่แข็งแกร่งมากด้วย Full Bull Stack และ Relative Strength ที่สูงกว่าตลาด แต่เนื่องจากตลาดอยู่ในสภาวะ Rotation และกลุ่ม Financials ยังไม่ได้รับแรงหนุนชัดเจน ประกอบกับราคาปัจจุบันอยู่ห่างจากจุด Stop Loss เกิน 7.5% จึงแนะนำให้รอจังหวะย่อตัวเข้าใกล้โซน 108.51 เพื่อเพิ่มอัตราส่วนความเสี่ยงต่อผลตอบแทนก่อนเข้าซื้อ",
+  "ai_status": "OK"
+}

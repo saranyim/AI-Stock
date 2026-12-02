@@ -1,0 +1,11 @@
+{
+  "risk": "WARNING",
+  "sentiment": "NEUTRAL",
+  "impact_window": "2_TO_4_WEEKS",
+  "catalyst_score": 3,
+  "red_flag": false,
+  "reason": "มีปัจจัยบวกจากข่าวเปิดตัว .web ในวันที่ 10 ธ.ค. ที่อาจกระตุ้นราคาในระยะสั้น แต่ต้องระวังความเสี่ยงจากมูลค่าหุ้นที่สูงเกินจริง (Overvalued) และการเทขายโดยกองทุนใหญ่ซึ่งอาจจำกัด upside ให้ถึง 5% ได้ยาก",
+  "symbol": "VRSN",
+  "ai_status": "OK",
+  "input_hash": "1a42bf37ac7dd2be"
+}

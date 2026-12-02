@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 29.13,
+  "recommended_stop": 26.36,
+  "target_4w": 31.67,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with strong 5-day RS vs SPY (+4.74%)",
+    "Solid Fundamentals: Forward PE 11.6x, Positive FCF, and 12.3% Analyst Upside"
+  ],
+  "key_risks": [
+    "Market Regime is CAUTION_ROTATION; Consumer Discretionary is not a favored sector",
+    "Current price is extended above EMA20; Risk/Reward improves significantly on pullback to 29.13"
+  ],
+  "reasoning_th": "หุ้น CCL มีกราฟเทคนิคที่แข็งแกร่งมากด้วย Full Bull Stack และ Relative Strength ที่เหนือกว่าตลาดอย่างชัดเจน พร้อมพื้นฐานที่รองรับการเติบโต แต่เนื่องจากตลาดอยู่ในสภาวะ Rotation ที่ไม่เอื้ออำนวยต่อกลุ่ม Consumer Discretionary และราคาปัจจุบัน (29.88) ขยายตัวห่างจากเส้น EMA20 มากเกินไป ทำให้ Risk/Reward ไม่เหมาะสมในการเข้าซื้อทันที จึงแนะนำให้รอจังหวะย่อตัวเข้าโซน 29.13 เพื่อเพิ่มโอกาสทำกำไร >=5% ภายใน 4 สัปดาห์ด้วยความเสี่ยงที่ควบคุมได้",
+  "ai_status": "OK"
+}

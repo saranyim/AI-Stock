@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "BUY",
+  "size_multiplier": 0.5,
+  "recommended_entry": 22.77,
+  "recommended_stop": 21.41,
+  "target_4w": 24.14,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Fundamental value with 8.8x Forward PE and 20% analyst upside",
+    "Sector money flow is STRONG_INFLOW with 76% of stocks above EMA20"
+  ],
+  "key_risks": [
+    "Price currently trading above EMA50 creating a tight risk/reward ratio",
+    "Market regime is CAUTION_ROTATION requiring reduced position sizing"
+  ],
+  "reasoning_th": "หุ้น T มีพื้นฐานแข็งแกร่งมาก (P/E ต่ำ, FCF สูง) และอยู่ในกลุ่ม Communication Services ที่มีเงินไหลเข้าอย่างชัดเจน แม้กราฟจะยืนเหนือ EMA20 ได้ดีแต่ราคาปัจจุบันยังอยู่ใกล้ EMA50 ทำให้ระยะห่างจากจุดตัดขาดทุน (Stop Loss) อยู่ที่ 6.35% ซึ่งยังอยู่ในเกณฑ์ที่ยอมรับได้สำหรับการเข้าซื้อในสภาวะตลาดผันผวน จึงตัดสินใจซื้อโดยลดขนาดพอร์ตลงตามคำแนะนำ",
+  "ai_status": "OK"
+}

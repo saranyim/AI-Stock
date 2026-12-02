@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "BUY",
+  "size_multiplier": 0.5,
+  "recommended_entry": 59.64,
+  "recommended_stop": 52.83,
+  "target_4w": 63.22,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with strong Relative Strength (+5.64% vs SPY in 5d)",
+    "Deep value fundamentals with Forward PE of 10.1 and positive FCF, offering a safety margin despite analyst price target lag"
+  ],
+  "key_risks": [
+    "Sector (Financials) showing NEUTRAL money flow and negative relative strength (-1.23%) compared to favored Tech/Energy sectors",
+    "Analyst consensus target (57.18) is below current price, indicating potential lack of institutional upside catalyst"
+  ],
+  "reasoning_th": "หุ้น PYPL มีกราฟเทคนิคที่แข็งแกร่งมากด้วย Full Bull Stack และ Relative Strength ที่สูงกว่าตลาดอย่างชัดเจน แม้กลุ่ม Financials จะไม่ได้เป็นกลุ่มหลักที่เงินไหลเข้าในสภาวะ Rotation นี้ แต่พื้นฐานที่ราคาถูก (Forward PE 10.1) และกระแสเงินสดบวก ช่วยรองรับความเสี่ยงได้ดี การเข้าซื้อในขนาดพอร์ตที่ลดลง (0.5x) ตามสภาวะตลาด CAUTION_ROTATION จึงเหมาะสมเพื่อเก็งกำไรการทดสอบจุดสูงสุด 60.87 ดอลลาร์",
+  "ai_status": "OK"
+}

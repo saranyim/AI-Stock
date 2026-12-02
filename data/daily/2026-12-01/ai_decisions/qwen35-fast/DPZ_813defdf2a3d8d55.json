@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "BUY",
+  "size_multiplier": 0.5,
+  "recommended_entry": 351.69,
+  "recommended_stop": 340.49,
+  "target_4w": 372.79,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Technical structure shows a healthy SHORT_BULL_STACK with price holding above EMA20 and forming a higher low base",
+    "Accumulation ratio (2.13) indicates smart money is quietly building positions despite recent underperformance vs SPY"
+  ],
+  "key_risks": [
+    "Sector (Consumer Discretionary) is not favored in the current CAUTION_ROTATION regime, limiting upside momentum",
+    "Fundamentals show weak revenue growth (3.4%) and analyst upside is minimal (1.6%), lacking a strong catalyst"
+  ],
+  "reasoning_th": "หุ้น DPZ มีโครงสร้างทางเทคนิคที่ดีในรูปแบบ Short Bull Stack และมีการสะสมหุ้นอย่างเงียบๆ (Accumulation Ratio > 2) ซึ่งสนับสนุนการฟื้นตัว แต่เนื่องจากอยู่ในกลุ่ม Consumer Discretionary ที่ไม่ใช่กลุ่มหลักในสภาวะตลาดหมุนเวียน (Rotation) และพื้นฐานการเติบโตยังอ่อนแอ จึงให้คะแนนในระดับ BUY โดยเน้นการเข้าซื้อในขนาดพอร์ตที่ลดลง (0.5x) เพื่อควบคุมความเสี่ยงหากตลาดยังคงผันผวน",
+  "ai_status": "OK"
+}

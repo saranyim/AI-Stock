@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 141.84,
+  "recommended_stop": 132.54,
+  "target_4w": 154.21,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Industrials sector showing STRONG_INFLOW with 83% of stocks above EMA20",
+    "Strong Relative Strength (RS_10d vs SPY: 8.15%) and positive accumulation ratio (1.56)"
+  ],
+  "key_risks": [
+    "Current price is extended above EMA20, increasing risk of short-term mean reversion",
+    "Dist_to_stop_pct (9.76%) exceeds the ideal tight risk threshold for immediate entry"
+  ],
+  "reasoning_th": "หุ้น CHRW มีพื้นฐานแข็งแกร่งและอยู่ในกลุ่ม Industrials ที่ได้รับกระแสเงินไหลเข้าอย่างชัดเจน พร้อม Relative Strength สูงกว่าตลาด แต่เนื่องจากราคาปัจจุบัน (145.48) ขยายตัวเหนือเส้น EMA20 มากเกินไปและระยะห่างจากจุดตัดขาดทุนเกิน 7.5% จึงแนะนำให้รอจังหวะย่อตัวเข้าสู่โซน 141.84 ก่อนเข้าซื้อเพื่อเพิ่มโอกาสทำกำไร 5% ใน 4 สัปดาห์ภายใต้สภาวะตลาดที่ผันผวน",
+  "ai_status": "OK"
+}

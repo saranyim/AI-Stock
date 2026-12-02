@@ -1,0 +1,2821 @@
+{
+  "market_date": "2026-12-01",
+  "generated_at": "2026-12-02T07:33:52.926247+00:00",
+  "objective": "AI-Driven S&P 500 Swing Scanner (Target >= +5% in 4 Weeks)",
+  "risk_capital_base_usd": 500.0,
+  "market_overview": {
+    "qqq": {
+      "price": 670.01,
+      "ema20": 664.14,
+      "ema50": 686.84,
+      "ema200": 684.73,
+      "above_ema50": false
+    },
+    "spy_change_1d_pct": 0.84,
+    "macro_ai_context": {
+      "market_regime": "CAUTION_ROTATION",
+      "recommended_size_multiplier": 0.5,
+      "favored_sectors": [
+        "Information Technology",
+        "Energy",
+        "Industrials",
+        "Communication Services"
+      ],
+      "macro_brief": "ตลาดอยู่ในสภาวะผันผวนแบบหมุนเวียน (Rotation) โดยดัชนี QQQ ยังยืนเหนือเส้น EMA20 แต่ต่ำกว่า EMA50 และ EMA200 ซึ่งบ่งชี้ว่าเทรนด์ระยะสั้นเป็นขาขึ้นแต่ยังถูกกดดันจากแรงขายระยะกลาง แม้ข่าวลบเรื่อง Jensen Huang และความตึงเครียดทางภูมิรัฐศาสตร์ในอ่าวเปอร์เซียจะสร้างความไม่แน่นอน แต่เงินทุนกำลังไหลกลับเข้าสู่กลุ่มเทคโนโลยี (AI) และพลังงานที่แสดง Relative Strength สูงสุด ในขณะที่กลุ่มป้องกันตัวอย่าง Health Care และ Consumer Staples อ่อนแออย่างชัดเจน จึงเหมาะกับการเก็งกำไรในหุ้นผู้นำกลุ่มที่แข็งแกร่งด้วยขนาดพอร์ตที่ลดลง"
+    }
+  },
+  "sectors": [
+    {
+      "sector": "Information Technology",
+      "stock_count": 75,
+      "total_dollar_vol_b": 258.41,
+      "avg_change_pct": 2.97,
+      "relative_strength_1d": 2.13,
+      "breadth_green_pct": 74.7,
+      "breadth_above_ema20_pct": 66.7,
+      "money_flow": "STRONG_INFLOW"
+    },
+    {
+      "sector": "Energy",
+      "stock_count": 21,
+      "total_dollar_vol_b": 14.79,
+      "avg_change_pct": 1.92,
+      "relative_strength_1d": 1.08,
+      "breadth_green_pct": 100.0,
+      "breadth_above_ema20_pct": 71.4,
+      "money_flow": "STRONG_INFLOW"
+    },
+    {
+      "sector": "Industrials",
+      "stock_count": 83,
+      "total_dollar_vol_b": 48.86,
+      "avg_change_pct": 1.5,
+      "relative_strength_1d": 0.67,
+      "breadth_green_pct": 68.7,
+      "breadth_above_ema20_pct": 83.1,
+      "money_flow": "STRONG_INFLOW"
+    },
+    {
+      "sector": "Communication Services",
+      "stock_count": 21,
+      "total_dollar_vol_b": 44.19,
+      "avg_change_pct": 1.08,
+      "relative_strength_1d": 0.25,
+      "breadth_green_pct": 71.4,
+      "breadth_above_ema20_pct": 76.2,
+      "money_flow": "STRONG_INFLOW"
+    },
+    {
+      "sector": "Utilities",
+      "stock_count": 31,
+      "total_dollar_vol_b": 12.67,
+      "avg_change_pct": 0.59,
+      "relative_strength_1d": -0.24,
+      "breadth_green_pct": 58.1,
+      "breadth_above_ema20_pct": 83.9,
+      "money_flow": "MILD_INFLOW"
+    },
+    {
+      "sector": "Consumer Discretionary",
+      "stock_count": 47,
+      "total_dollar_vol_b": 52.19,
+      "avg_change_pct": 0.23,
+      "relative_strength_1d": -0.6,
+      "breadth_green_pct": 51.1,
+      "breadth_above_ema20_pct": 59.6,
+      "money_flow": "MILD_INFLOW"
+    },
+    {
+      "sector": "Materials",
+      "stock_count": 24,
+      "total_dollar_vol_b": 9.02,
+      "avg_change_pct": -0.23,
+      "relative_strength_1d": -1.07,
+      "breadth_green_pct": 37.5,
+      "breadth_above_ema20_pct": 62.5,
+      "money_flow": "NEUTRAL"
+    },
+    {
+      "sector": "Real Estate",
+      "stock_count": 30,
+      "total_dollar_vol_b": 8.3,
+      "avg_change_pct": -0.26,
+      "relative_strength_1d": -1.1,
+      "breadth_green_pct": 36.7,
+      "breadth_above_ema20_pct": 53.3,
+      "money_flow": "NEUTRAL"
+    },
+    {
+      "sector": "Financials",
+      "stock_count": 76,
+      "total_dollar_vol_b": 43.43,
+      "avg_change_pct": -0.4,
+      "relative_strength_1d": -1.23,
+      "breadth_green_pct": 31.6,
+      "breadth_above_ema20_pct": 53.9,
+      "money_flow": "NEUTRAL"
+    },
+    {
+      "sector": "Consumer Staples",
+      "stock_count": 31,
+      "total_dollar_vol_b": 21.68,
+      "avg_change_pct": -0.42,
+      "relative_strength_1d": -1.25,
+      "breadth_green_pct": 32.3,
+      "breadth_above_ema20_pct": 45.2,
+      "money_flow": "NEUTRAL"
+    },
+    {
+      "sector": "Health Care",
+      "stock_count": 60,
+      "total_dollar_vol_b": 42.14,
+      "avg_change_pct": -1.54,
+      "relative_strength_1d": -2.37,
+      "breadth_green_pct": 16.7,
+      "breadth_above_ema20_pct": 35.0,
+      "money_flow": "OUTFLOW"
+    }
+  ],
+  "ai_evaluated_candidates": [
+    {
+      "symbol": "TRGP",
+      "sector": "Energy",
+      "subindustry": "Oil & Gas Storage & Transportation",
+      "strategy_tags": [
+        "UPTREND_PULLBACK"
+      ],
+      "pre_rank": 38.5,
+      "technicals": {
+        "price": 300.56,
+        "pct_change_1d": 3.7,
+        "ema9": 288.26,
+        "ema20": 288.04,
+        "ema50": 287.33,
+        "ema200": 263.08,
+        "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+        "ema20_slope_5d_pct": 0.16,
+        "rsi14": 58.2,
+        "rvol": 1.5,
+        "dollar_volume_m": 454.83,
+        "drawdown_from_52w_high_pct": -5.07,
+        "prior_60d_high": 316.6,
+        "dist_to_60d_high_pct": -5.07,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.31,
+        "rs_5d_vs_spy": 6.08,
+        "rs_10d_vs_spy": 3.01,
+        "swing_low_10d": 272.98,
+        "suggested_stop": 271.62,
+        "dist_to_stop_pct": 10.65,
+        "pullback_entry_zone": 293.05
+      },
+      "fundamentals": {
+        "fcf_b": 0.16,
+        "rev_growth_pct": 34.9,
+        "gross_margin_pct": 41.8,
+        "trailing_pe": 25.6,
+        "forward_pe": 24.8,
+        "analyst_target_mean": 335.47,
+        "analyst_upside_pct": 11.6
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 293.05,
+        "recommended_stop": 271.62,
+        "target_4w": 318.59,
+        "confidence_4w_5pct": "HIGH",
+        "key_strengths": [
+          "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with 100% sector breadth green",
+          "Strong Relative Strength (RS 5d vs SPY +6.08%) and 34.9% revenue growth"
+        ],
+        "key_risks": [
+          "Current price is extended above EMA20, creating a wider stop distance (10.65%)",
+          "Macro regime is CAUTION_ROTATION requiring reduced position sizing"
+        ],
+        "reasoning_th": "หุ้น TRGP มีพื้นฐานแข็งแกร่งและอยู่ในเทรนด์ขาขึ้นเต็มรูปแบบ (Full Bull Stack) พร้อมกระแสเงินไหลเข้ากลุ่มพลังงานที่รุนแรง แต่เนื่องจากราคาปัจจุบัน (300.56) แยกตัวจากเส้น EMA20 มากเกินไป ทำให้ระยะหยุดขาดทุน (Stop Loss) กว้างเกินเกณฑ์ความเสี่ยงที่แนะนำ (10.65% > 7.5%) จึงควรรอจังหวะย่อตัวเข้าสู่โซน 293.05 เพื่อเพิ่มอัตราส่วนความเสี่ยงต่อผลตอบแทนก่อนเข้าซื้อ",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 293.05,
+        "stop_loss": 271.62,
+        "target_4w": 318.59,
+        "est_return_pct": 8.72,
+        "risk_pct": 7.31,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 11,
+        "position_value_usd": 3223.55
+      }
+    },
+    {
+      "symbol": "LYV",
+      "sector": "Communication Services",
+      "subindustry": "Movies & Entertainment",
+      "strategy_tags": [
+        "BREAKOUT_LEADER"
+      ],
+      "pre_rank": 44.0,
+      "technicals": {
+        "price": 189.09,
+        "pct_change_1d": 2.88,
+        "ema9": 182.73,
+        "ema20": 180.26,
+        "ema50": 177.43,
+        "ema200": 168.5,
+        "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+        "ema20_slope_5d_pct": 1.51,
+        "rsi14": 65.6,
+        "rvol": 1.19,
+        "dollar_volume_m": 608.5,
+        "drawdown_from_52w_high_pct": -0.76,
+        "prior_60d_high": 187.88,
+        "dist_to_60d_high_pct": 0.64,
+        "higher_low_base": true,
+        "accum_ratio_10d": 2.13,
+        "rs_5d_vs_spy": 2.22,
+        "rs_10d_vs_spy": 6.54,
+        "swing_low_10d": 174.03,
+        "suggested_stop": 173.16,
+        "dist_to_stop_pct": 9.2,
+        "pullback_entry_zone": 184.36
+      },
+      "fundamentals": {
+        "fcf_b": 1.28,
+        "rev_growth_pct": 18.9,
+        "gross_margin_pct": 25.4,
+        "trailing_pe": null,
+        "forward_pe": 99.9,
+        "analyst_target_mean": 203.96,
+        "analyst_upside_pct": 7.9
+      },
+      "news": [
+        {
+          "title": "Live Nation Entertainment Targets $850 Million in Venue Profit by 2031",
+          "summary": "Live Nation Entertainment (NYSE:LYV) outlined plans to expand its venue portfolio, increase ticket sales and use artificial intelligence to reach more concertgoers, as executives presented their case for continued double-digit profit growth. The company expects its venue investment strategy to gene",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Live Nation’s venue expansion offers significant long-term growth opportunity, Jefferies says",
+          "summary": "Jefferies has taken a positive view of Live Nation Entertainment Inc (NYSE:LYV)’s long-term growth prospects after an investor presentation outlined opportunities from venue expansion, international markets and artificial intelligence. The broker believes the strategy reinforces a durable...",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Live Nation revenues up 19% after 2 execs called customers 'stupid' and bragged about 'robbing them blind'",
+          "summary": "“I almost feel bad taking advantage of them.”",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "LYV Q3 2026 deep dive: global fan attendance and venue expansion drive results",
+          "summary": "Live events and entertainment company Live Nation (NYSE:LYV) reported Q3 2026 results exceeding the market’s revenue expectations, with sales up 18.9% year on year to $10.11 billion. Its non-GAAP profit of $1.69 per share was 12.6% above analysts’ consensus estimates.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Live Nation Entertainment (LYV) Sets Record Q3 As International Growth Pulls Ahead",
+          "summary": "Live Nation Entertainment (NYSE: LYV) reported record Q3 2026 results, with double digit operating income growth across all divisions. Management highlighted new highs in Q3 2026 concert attendance and sponsorship revenue across the global portfolio. International markets delivered faster Q3 2026 operating income growth than the U.S., reflecting the focus on overseas expansion. Record Q3 2026 results and faster international growth only tell part",
+          "publisher": "Yahoo RSS"
+        }
+      ],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 78,
+        "decision": "BUY",
+        "size_multiplier": 0.5,
+        "recommended_entry": 189.09,
+        "recommended_stop": 173.16,
+        "target_4w": 200.44,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Strong Bullish EMA Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with 2.22 RS vs SPY",
+          "Sector Money Flow is STRONG_INFLOW with positive catalysts from Q3 earnings beat and venue expansion"
+        ],
+        "key_risks": [
+          "Market Regime is CAUTION_ROTATION requiring reduced position size (0.5x)",
+          "Negative sentiment risk from recent headlines regarding customer pricing strategies"
+        ],
+        "reasoning_th": "หุ้น LYV มีกราฟเทคนิคที่แข็งแกร่งมากด้วย EMA Stack แบบขาขึ้นเต็มรูปแบบและ Relative Strength ที่สูงกว่าตลาดอย่างชัดเจน ประกอบกับกระแสเงินทุนในภาค Communication Services ที่ไหลเข้าอย่างแรงและข่าวผลประกอบการ Q3 ที่เกินคาด อย่างไรก็ตาม เนื่องจากตลาดอยู่ในสภาวะผันผวนแบบหมุนเวียน (Rotation) และระยะห่างจากจุด Stop Loss ยังค่อนข้างกว้าง (>7.5%) จึงตัดสินใจให้คะแนน 78 และเลือกกลยุทธ์ BUY โดยลดขนาดพอร์ตลงเหลือ 0.5 เท่าเพื่อควบคุมความเสี่ยงตามสภาวะตลาด",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 189.09,
+        "stop_loss": 173.16,
+        "target_4w": 200.44,
+        "est_return_pct": 6.0,
+        "risk_pct": 8.42,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 15,
+        "position_value_usd": 2836.35
+      }
+    },
+    {
+      "symbol": "LMT",
+      "sector": "Industrials",
+      "subindustry": "Aerospace & Defense",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 36.7,
+      "technicals": {
+        "price": 599.25,
+        "pct_change_1d": -1.28,
+        "ema9": 592.21,
+        "ema20": 588.0,
+        "ema50": 573.74,
+        "ema200": 546.18,
+        "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+        "ema20_slope_5d_pct": 1.15,
+        "rsi14": 55.7,
+        "rvol": 1.08,
+        "dollar_volume_m": 782.04,
+        "drawdown_from_52w_high_pct": -11.78,
+        "prior_60d_high": 653.13,
+        "dist_to_60d_high_pct": -8.25,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.45,
+        "rs_5d_vs_spy": 3.13,
+        "rs_10d_vs_spy": 3.13,
+        "swing_low_10d": 559.89,
+        "suggested_stop": 557.09,
+        "dist_to_stop_pct": 7.57,
+        "pullback_entry_zone": 588.0
+      },
+      "fundamentals": {
+        "fcf_b": 5.65,
+        "rev_growth_pct": 11.3,
+        "gross_margin_pct": 11.7,
+        "trailing_pe": 21.7,
+        "forward_pe": 18.0,
+        "analyst_target_mean": 660.86,
+        "analyst_upside_pct": 10.3
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 78,
+        "decision": "BUY",
+        "size_multiplier": 0.5,
+        "recommended_entry": 599.25,
+        "recommended_stop": 557.09,
+        "target_4w": 635.21,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Full Bull Stack EMA configuration with strong Relative Strength (RS) vs SPY (+3.13%)",
+          "Sector Industrials showing STRONG_INFLOW money flow and 83% breadth above EMA20"
+        ],
+        "key_risks": [
+          "Market regime is CAUTION_ROTATION requiring reduced position sizing",
+          "Distance to stop loss is 7.57% which is slightly wide for tight swing risk control"
+        ],
+        "reasoning_th": "หุ้น LMT มีกราฟเทคนิคที่แข็งแกร่งมากด้วยโครงสร้าง Full Bull Stack และ Relative Strength ที่สูงกว่าตลาดอย่างชัดเจน ในขณะที่กลุ่ม Industrials มีกระแสเงินไหลเข้าแรง แม้ตลาดภาพรวมจะอยู่ในสภาวะผันผวนแบบหมุนเวียน (Rotation) ทำให้ต้องลดขนาดพอร์ตลง แต่พื้นฐานที่ดีและแนวโน้มการฟื้นตัวเชิงโครงสร้าง (Structural Reversal) สนับสนุนการเข้าซื้อในราคาปัจจุบันเพื่อเป้าหมาย +5% ภายใน 4 สัปดาห์",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 599.25,
+        "stop_loss": 557.09,
+        "target_4w": 635.21,
+        "est_return_pct": 6.0,
+        "risk_pct": 7.04,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 5,
+        "position_value_usd": 2996.25
+      }
+    },
+    {
+      "symbol": "RTX",
+      "sector": "Industrials",
+      "subindustry": "Aerospace & Defense",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 35.1,
+      "technicals": {
+        "price": 200.21,
+        "pct_change_1d": 0.6,
+        "ema9": 197.2,
+        "ema20": 196.14,
+        "ema50": 195.37,
+        "ema200": 192.13,
+        "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+        "ema20_slope_5d_pct": 0.65,
+        "rsi14": 57.4,
+        "rvol": 0.72,
+        "dollar_volume_m": 915.3,
+        "drawdown_from_52w_high_pct": -11.24,
+        "prior_60d_high": 204.84,
+        "dist_to_60d_high_pct": -2.26,
+        "higher_low_base": true,
+        "accum_ratio_10d": 2.63,
+        "rs_5d_vs_spy": 0.47,
+        "rs_10d_vs_spy": 3.24,
+        "swing_low_10d": 189.58,
+        "suggested_stop": 188.63,
+        "dist_to_stop_pct": 6.14,
+        "pullback_entry_zone": 196.14
+      },
+      "fundamentals": {
+        "fcf_b": 8.3,
+        "rev_growth_pct": 11.1,
+        "gross_margin_pct": 21.1,
+        "trailing_pe": 32.3,
+        "forward_pe": 24.7,
+        "analyst_target_mean": 227.88,
+        "analyst_upside_pct": 13.8
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 78,
+        "decision": "BUY",
+        "size_multiplier": 0.5,
+        "recommended_entry": 200.21,
+        "recommended_stop": 188.63,
+        "target_4w": 212.22,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with strong sector inflow in Industrials",
+          "Solid fundamentals with 11.1% revenue growth and 13.8% analyst upside, supported by positive FCF"
+        ],
+        "key_risks": [
+          "Market regime is CAUTION_ROTATION requiring reduced position size (0.5x)",
+          "Price is near 60-day high (-2.26% away) which may limit immediate explosive upside without a catalyst"
+        ],
+        "reasoning_th": "หุ้น RTX มีกราฟเทคนิคที่แข็งแกร่งมากด้วย Full Bull Stack และอยู่ในกลุ่ม Industrials ที่มีเงินไหลเข้าอย่างชัดเจน ซึ่งสอดคล้องกับธีมตลาดที่หมุนเวียนเข้าสู่กลุ่มป้องกันและอุตสาหกรรม แม้ตลาดโดยรวมจะอยู่ในสภาวะระมัดระวัง (CAUTION_ROTATION) ทำให้ต้องลดขนาดพอร์ตลง แต่พื้นฐานที่แข็งแกร่งและระยะห่างจากจุดตัดขาดทุนที่ควบคุมได้ (6.14%) ทำให้มีศักยภาพทำกำไรเกิน 5% ใน 4 สัปดาห์ได้หากมีแรงซื้อต่อเนื่อง",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 200.21,
+        "stop_loss": 188.63,
+        "target_4w": 212.22,
+        "est_return_pct": 6.0,
+        "risk_pct": 5.78,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 21,
+        "position_value_usd": 4204.41
+      }
+    },
+    {
+      "symbol": "OTIS",
+      "sector": "Industrials",
+      "subindustry": "Industrial Machinery & Supplies & Components",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 31.2,
+      "technicals": {
+        "price": 78.37,
+        "pct_change_1d": -0.38,
+        "ema9": 78.13,
+        "ema20": 77.13,
+        "ema50": 74.52,
+        "ema200": 74.85,
+        "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+        "ema20_slope_5d_pct": 1.38,
+        "rsi14": 59.3,
+        "rvol": 0.86,
+        "dollar_volume_m": 280.8,
+        "drawdown_from_52w_high_pct": -15.64,
+        "prior_60d_high": 80.72,
+        "dist_to_60d_high_pct": -2.91,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.3,
+        "rs_5d_vs_spy": -0.82,
+        "rs_10d_vs_spy": 0.96,
+        "swing_low_10d": 75.34,
+        "suggested_stop": 74.96,
+        "dist_to_stop_pct": 4.55,
+        "pullback_entry_zone": 77.13
+      },
+      "fundamentals": {
+        "fund_pass": true,
+        "fcf_b": 1.39,
+        "rev_growth_pct": 6.1,
+        "gross_margin_pct": 30.0,
+        "forward_pe": 17.5,
+        "target_mean": 87.08,
+        "analyst_upside_pct": 11.1
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 76,
+        "decision": "BUY",
+        "size_multiplier": 0.5,
+        "recommended_entry": 78.37,
+        "recommended_stop": 74.96,
+        "target_4w": 83.07,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Industrials sector showing STRONG_INFLOW with 83% of stocks above EMA20, providing supportive tailwinds",
+          "Healthy technical structure with Short Bull Stack (Price > EMA20 > EMA50) and accumulation ratio of 1.3"
+        ],
+        "key_risks": [
+          "Market regime is CAUTION_ROTATION requiring reduced position sizing (0.5x)",
+          "Recent 1-day performance slightly negative (-0.38%) and Relative Strength vs SPY (5d) is slightly negative (-0.82)"
+        ],
+        "reasoning_th": "หุ้น OTIS มีพื้นฐานแข็งแกร่งและอยู่ในกลุ่ม Industrials ที่ได้รับเงินไหลเข้าอย่างชัดเจน แม้ตลาดภาพรวมอยู่ในสภาวะผันผวนแบบหมุนเวียน (CAUTION_ROTATION) แต่โครงสร้างกราฟเป็น Short Bull Stack ที่พร้อมขับเคลื่อนราคาขึ้นทดสอบจุดสูงสุด 60 วัน โดยแนะนำให้เข้าซื้อในขนาดพอร์ตที่ลดลงเพื่อจัดการความเสี่ยงจากความไม่แน่นอนของตลาด",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 78.37,
+        "stop_loss": 74.96,
+        "target_4w": 83.07,
+        "est_return_pct": 6.0,
+        "risk_pct": 4.35,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 73,
+        "position_value_usd": 5721.01
+      }
+    },
+    {
+      "symbol": "NCLH",
+      "sector": "Consumer Discretionary",
+      "subindustry": "Hotels, Resorts & Cruise Lines",
+      "strategy_tags": [
+        "BREAKOUT_LEADER",
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 61.5,
+      "technicals": {
+        "price": 19.05,
+        "pct_change_1d": 8.73,
+        "ema9": 17.6,
+        "ema20": 17.4,
+        "ema50": 16.94,
+        "ema200": 17.81,
+        "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+        "ema20_slope_5d_pct": 0.85,
+        "rsi14": 63.3,
+        "rvol": 1.67,
+        "dollar_volume_m": 333.55,
+        "drawdown_from_52w_high_pct": -24.19,
+        "prior_60d_high": 19.09,
+        "dist_to_60d_high_pct": -0.21,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.63,
+        "rs_5d_vs_spy": 9.8,
+        "rs_10d_vs_spy": 6.55,
+        "swing_low_10d": 15.94,
+        "suggested_stop": 15.86,
+        "dist_to_stop_pct": 20.11,
+        "pullback_entry_zone": 18.57
+      },
+      "fundamentals": {
+        "fcf_b": -1.05,
+        "rev_growth_pct": 0.3,
+        "gross_margin_pct": 41.4,
+        "trailing_pe": 9.7,
+        "forward_pe": 13.5,
+        "analyst_target_mean": 19.62,
+        "analyst_upside_pct": 3.0
+      },
+      "news": [
+        {
+          "title": "Norwegian Cruise Stock Outlook Gets A Lift From Premium Demand And Operational Improvements",
+          "summary": "Norwegian Cruise Line Holdings recently featured at the Morgan Stanley Global Consumer & Retail Conference and highlighted Regent Seven Seas Prestige ahead of its December 28, 2026 maiden voyage from Miami. The focus on premium entertainment, larger luxury capacity, and operational improvements suggests that Norwegian Cruise Line Holdings is emphasizing higher value guests and onboard spending. The following section examines how Norwegian Cruise ",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "2 Cruise Giants, RCL and NCLH: Which Is the Better Buy for Now?",
+          "summary": "Royal Caribbean and Norwegian Cruise Line pursue growth through strong bookings, fleet expansion and pricing strategies, but face different earnings, cost and debt challenges.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Carnival vs. Norwegian Cruise: Which Stock Has the Edge for 2027?",
+          "summary": "CCL enters 2027 with record bookings, improving yields and rising estimates, while NCLH targets a second-half recovery.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Can NCLH's 30M-Traveler Target Strengthen Its 2027 Recovery?",
+          "summary": "Norwegian Cruise targets 30 million higher-income vacationers with a new marketing strategy to boost awareness and attract cruise guests in 2027.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Norwegian Cruise Line Holdings (NCLH) Stock May Be Undervalued On Fresh Cruise Disruption News",
+          "summary": "Norwegian Cruise Line Holdings shares have fallen 25.1% year to date, which puts fresh attention on a simple question for you as an investor: whether the current price around US$17 reflects what the business is actually earning today. With cruise operators back in the headlines, the focus turns to how much earnings power this stock is being priced for. The 25.1% year to date decline means the market has already reset expectations. The question is",
+          "publisher": "Yahoo RSS"
+        }
+      ],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 18.57,
+        "recommended_stop": 15.86,
+        "target_4w": 20.19,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Strong Relative Strength (RS vs SPY +9.8%) and bullish EMA stack indicating structural reversal momentum",
+          "Positive news catalysts regarding premium demand and operational improvements supporting a 2027 recovery narrative"
+        ],
+        "key_risks": [
+          "Extended price action (8.73% daily gain) creates a wide stop-loss distance (>20%) which violates tight risk parameters for a 4-week swing",
+          "Sector (Consumer Discretionary) is not currently favored in the CAUTION_ROTATION regime, limiting immediate upside acceleration"
+        ],
+        "reasoning_th": "หุ้น NCLH แสดงสัญญาณกลับตัวทางเทคนิคที่แข็งแกร่งด้วย Relative Strength สูงและกราฟ EMA ที่เรียงตัวเป็นขาขึ้น แต่เนื่องจากราคาพุ่งขึ้น 8.73% ใน 1 วัน ทำให้ระยะห่างจากจุด Stop Loss เกิน 20% ซึ่งเสี่ยงต่อการขาดทุนหากตลาดผันผวน จึงแนะนำให้รอซื้อเมื่อราคาย่อตัวลงมาใกล้โซน 18.57 เพื่อปรับปรุง Risk/Reward ให้เหมาะสมกับสภาวะตลาดที่เน้นการหมุนเวียนกลุ่มหุ้น",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 18.57,
+        "stop_loss": 15.86,
+        "target_4w": 20.19,
+        "est_return_pct": 8.72,
+        "risk_pct": 14.59,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 92,
+        "position_value_usd": 1708.44
+      }
+    },
+    {
+      "symbol": "CCL",
+      "sector": "Consumer Discretionary",
+      "subindustry": "Hotels, Resorts & Cruise Lines",
+      "strategy_tags": [
+        "UPTREND_PULLBACK",
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 52.9,
+      "technicals": {
+        "price": 29.88,
+        "pct_change_1d": 4.33,
+        "ema9": 28.63,
+        "ema20": 28.51,
+        "ema50": 27.59,
+        "ema200": 26.75,
+        "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+        "ema20_slope_5d_pct": 0.42,
+        "rsi14": 58.6,
+        "rvol": 1.35,
+        "dollar_volume_m": 478.78,
+        "drawdown_from_52w_high_pct": -10.33,
+        "prior_60d_high": 31.41,
+        "dist_to_60d_high_pct": -4.87,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.57,
+        "rs_5d_vs_spy": 4.74,
+        "rs_10d_vs_spy": 3.05,
+        "swing_low_10d": 26.49,
+        "suggested_stop": 26.36,
+        "dist_to_stop_pct": 13.35,
+        "pullback_entry_zone": 29.13
+      },
+      "fundamentals": {
+        "fund_pass": true,
+        "fcf_b": 1.81,
+        "rev_growth_pct": 3.5,
+        "gross_margin_pct": 55.4,
+        "forward_pe": 11.6,
+        "target_mean": 33.56,
+        "analyst_upside_pct": 12.3
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 29.13,
+        "recommended_stop": 26.36,
+        "target_4w": 31.67,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with strong 5-day RS vs SPY (+4.74%)",
+          "Solid Fundamentals: Forward PE 11.6x, Positive FCF, and 12.3% Analyst Upside"
+        ],
+        "key_risks": [
+          "Market Regime is CAUTION_ROTATION; Consumer Discretionary is not a favored sector",
+          "Current price is extended above EMA20; Risk/Reward improves significantly on pullback to 29.13"
+        ],
+        "reasoning_th": "หุ้น CCL มีกราฟเทคนิคที่แข็งแกร่งมากด้วย Full Bull Stack และ Relative Strength ที่เหนือกว่าตลาดอย่างชัดเจน พร้อมพื้นฐานที่รองรับการเติบโต แต่เนื่องจากตลาดอยู่ในสภาวะ Rotation ที่ไม่เอื้ออำนวยต่อกลุ่ม Consumer Discretionary และราคาปัจจุบัน (29.88) ขยายตัวห่างจากเส้น EMA20 มากเกินไป ทำให้ Risk/Reward ไม่เหมาะสมในการเข้าซื้อทันที จึงแนะนำให้รอจังหวะย่อตัวเข้าโซน 29.13 เพื่อเพิ่มโอกาสทำกำไร >=5% ภายใน 4 สัปดาห์ด้วยความเสี่ยงที่ควบคุมได้",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 29.13,
+        "stop_loss": 26.36,
+        "target_4w": 31.67,
+        "est_return_pct": 8.72,
+        "risk_pct": 9.51,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 90,
+        "position_value_usd": 2621.7
+      }
+    },
+    {
+      "symbol": "TSCO",
+      "sector": "Consumer Discretionary",
+      "subindustry": "Other Specialty Retail",
+      "strategy_tags": [
+        "UPTREND_PULLBACK",
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 51.0,
+      "technicals": {
+        "price": 38.61,
+        "pct_change_1d": -0.9,
+        "ema9": 38.76,
+        "ema20": 37.61,
+        "ema50": 35.68,
+        "ema200": 37.0,
+        "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+        "ema20_slope_5d_pct": 3.21,
+        "rsi14": 59.2,
+        "rvol": 1.2,
+        "dollar_volume_m": 397.5,
+        "drawdown_from_52w_high_pct": -29.61,
+        "prior_60d_high": 40.53,
+        "dist_to_60d_high_pct": -4.74,
+        "higher_low_base": true,
+        "accum_ratio_10d": 2.11,
+        "rs_5d_vs_spy": 0.45,
+        "rs_10d_vs_spy": 2.5,
+        "swing_low_10d": 37.28,
+        "suggested_stop": 37.09,
+        "dist_to_stop_pct": 4.1,
+        "pullback_entry_zone": 37.64
+      },
+      "fundamentals": {
+        "fund_pass": false,
+        "fcf_b": 0.13,
+        "rev_growth_pct": 5.1,
+        "gross_margin_pct": 36.3,
+        "forward_pe": 18.8,
+        "target_mean": 37.39,
+        "analyst_upside_pct": -3.2
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "BUY",
+        "size_multiplier": 0.5,
+        "recommended_entry": 38.61,
+        "recommended_stop": 37.09,
+        "target_4w": 40.93,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Technical structure shows a healthy Short Bull Stack (Price > EMA20 > EMA50) with strong Relative Strength vs SPY over 10 days (+2.5%)",
+          "Defined risk profile with stop loss only 4.1% away, offering favorable risk/reward ratio for a swing trade"
+        ],
+        "key_risks": [
+          "Fundamental headwinds: Analyst target price implies downside (-3.2%) and FCF is negligible",
+          "Sector rotation risk: Consumer Discretionary is not a favored sector in the current CAUTION_ROTATION regime"
+        ],
+        "reasoning_th": "หุ้น TSCO มีโครงสร้างทางเทคนิคที่แข็งแกร่งในรูปแบบ Short Bull Stack และแสดง Relative Strength ที่ดีกว่าตลาด (SPY) อย่างชัดเจน แม้พื้นฐานจะอ่อนแอและกลุ่ม Consumer Discretionary ไม่ใช่กลุ่มหลักในสภาวะตลาดหมุนเวียนปัจจุบัน แต่จุดเข้าซื้อที่มีระยะห่างจากจุดตัดขาดทุนเพียง 4.1% ทำให้สามารถทำกำไรได้หากกราฟทดสอบแนวรับ EMA20 แล้วดีดตัวกลับ โดยแนะนำให้ใช้ขนาดพอร์ตลดลงตามคำแนะนำของระบบเพื่อจัดการความเสี่ยง",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 38.61,
+        "stop_loss": 37.09,
+        "target_4w": 40.93,
+        "est_return_pct": 6.01,
+        "risk_pct": 3.94,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 164,
+        "position_value_usd": 6332.04
+      }
+    },
+    {
+      "symbol": "FTNT",
+      "sector": "Information Technology",
+      "subindustry": "Systems Software",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 48.8,
+      "technicals": {
+        "price": 145.5,
+        "pct_change_1d": 0.75,
+        "ema9": 136.96,
+        "ema20": 137.6,
+        "ema50": 147.83,
+        "ema200": 137.27,
+        "ema_stack": "RECLAIMING_EMA20 (Price > EMA20, EMA20 rising)",
+        "ema20_slope_5d_pct": 1.18,
+        "rsi14": 54.7,
+        "rvol": 0.76,
+        "dollar_volume_m": 767.15,
+        "drawdown_from_52w_high_pct": -26.19,
+        "prior_60d_high": 197.13,
+        "dist_to_60d_high_pct": -26.19,
+        "higher_low_base": true,
+        "accum_ratio_10d": 2.71,
+        "rs_5d_vs_spy": 8.66,
+        "rs_10d_vs_spy": 18.16,
+        "swing_low_10d": 120.5,
+        "suggested_stop": 119.9,
+        "dist_to_stop_pct": 21.35,
+        "pullback_entry_zone": 141.86
+      },
+      "fundamentals": {
+        "fcf_b": 2.49,
+        "rev_growth_pct": 20.5,
+        "gross_margin_pct": 79.8,
+        "trailing_pe": 47.2,
+        "forward_pe": 37.3,
+        "analyst_target_mean": 144.68,
+        "analyst_upside_pct": -0.6
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 141.86,
+        "recommended_stop": 119.9,
+        "target_4w": 154.23,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Relative Strength (RS) สูงมากเมื่อเทียบกับ SPY (+18.16% ใน 10 วัน) และอยู่ในกลุ่ม Sector ที่ได้รับเงินไหลเข้า (STRONG_INFLOW)",
+          "พื้นฐานแข็งแกร่งด้วย Revenue Growth 20.5% และ FCF บวก 2.49B รองรับแนวโน้มการฟื้นตัว (Structural Reversal)"
+        ],
+        "key_risks": [
+          "ราคาปัจจุบัน (145.5) ยังอยู่ต่ำกว่า EMA50 (147.83) และมีความเสี่ยงที่จะถูกกดกลับหากไม่ผ่านแนวต้านนี้",
+          "ระยะห่างจากจุด Stop Loss (21.35%) กว้างเกินไปสำหรับการเข้าซื้อทันที ทำให้ Risk/Reward ไม่เหมาะสมในสภาวะตลาดผันผวน"
+        ],
+        "reasoning_th": "FTNT แสดงความแข็งแกร่งของ Relative Strength และได้รับแรงหนุนจากกระแสเงินในภาค IT ที่กำลังหมุนเวียนกลับเข้ามา แม้พื้นฐานจะดีและกราฟเริ่มสร้างฐาน Higher Low แต่ราคาปัจจุบันยังอยู่ใกล้แนวต้าน EMA50 และระยะ Stop Loss กว้างเกินไป การรอเข้าซื้อที่โซน Pullback (141.86) จะช่วยปรับปรุง Risk/Reward ให้เหมาะสมกว่าในการเก็งกำไร 5% ใน 4 สัปดาห์ภายใต้สภาวะตลาด CAUTION_ROTATION",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 141.86,
+        "stop_loss": 119.9,
+        "target_4w": 154.23,
+        "est_return_pct": 8.72,
+        "risk_pct": 15.48,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 11,
+        "position_value_usd": 1560.46
+      }
+    },
+    {
+      "symbol": "AKAM",
+      "sector": "Information Technology",
+      "subindustry": "Internet Services & Infrastructure",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 48.6,
+      "technicals": {
+        "price": 96.5,
+        "pct_change_1d": 2.55,
+        "ema9": 91.04,
+        "ema20": 90.08,
+        "ema50": 94.64,
+        "ema200": 104.38,
+        "ema_stack": "RECLAIMING_EMA20 (Price > EMA20, EMA20 rising)",
+        "ema20_slope_5d_pct": 1.58,
+        "rsi14": 58.2,
+        "rvol": 0.73,
+        "dollar_volume_m": 725.27,
+        "drawdown_from_52w_high_pct": -41.67,
+        "prior_60d_high": 128.46,
+        "dist_to_60d_high_pct": -24.88,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.82,
+        "rs_5d_vs_spy": 5.84,
+        "rs_10d_vs_spy": 14.8,
+        "swing_low_10d": 82.1,
+        "suggested_stop": 81.69,
+        "dist_to_stop_pct": 18.13,
+        "pullback_entry_zone": 94.09
+      },
+      "fundamentals": {
+        "fcf_b": 0.19,
+        "rev_growth_pct": 6.4,
+        "gross_margin_pct": 56.4,
+        "trailing_pe": 36.6,
+        "forward_pe": 14.0,
+        "analyst_target_mean": 128.6,
+        "analyst_upside_pct": 33.3
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 94.09,
+        "recommended_stop": 81.69,
+        "target_4w": 102.29,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Relative Strength (RS) สูงมากเมื่อเทียบกับ SPY (+14.8% ใน 10 วัน) และอยู่ในกลุ่ม Sector ที่ได้รับเงินไหลเข้า (STRONG_INFLOW)",
+          "พื้นฐานแข็งแกร่งด้วย Forward PE ต่ำ (14.0) และเป้าหมายราคาของนักวิเคราะห์ให้ Upside สูงถึง 33% พร้อม FCF บวก"
+        ],
+        "key_risks": [
+          "ระยะห่างจากจุด Stop Loss สูงเกินไป (18.13%) ทำให้ Risk/Reward ไม่เหมาะสมสำหรับการเข้าซื้อทันที",
+          "ราคาปัจจุบันอยู่เหนือ EMA20 มาก (2.55% ใน 1 วัน) ในสภาวะตลาดที่ผันผวน (CAUTION_ROTATION) เสี่ยงต่อการย่อตัว"
+        ],
+        "reasoning_th": "หุ้น AKAM มีพื้นฐานและ Relative Strength ที่โดดเด่นมากใน Sector เทคโนโลยีที่เงินกำลังไหลเข้า แต่เนื่องจากราคาปัจจุบันพุ่งสูงเกินกว่าเส้น EMA20 และระยะห่างจากจุด Stop Loss กว้างเกินไป (18%) ทำให้ไม่เหมาะกับการเข้าซื้อทันทีในสภาวะตลาดผันผวน ควรรอจังหวะย่อตัวเข้าสู่โซน 94.09 เพื่อเพิ่มอัตราส่วนความเสี่ยงต่อผลตอบแทนก่อนเข้าซื้อ",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 94.09,
+        "stop_loss": 81.69,
+        "target_4w": 102.29,
+        "est_return_pct": 8.72,
+        "risk_pct": 13.18,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 20,
+        "position_value_usd": 1881.8
+      }
+    },
+    {
+      "symbol": "EL",
+      "sector": "Consumer Staples",
+      "subindustry": "Personal Care Products",
+      "strategy_tags": [
+        "BREAKOUT_LEADER"
+      ],
+      "pre_rank": 47.5,
+      "technicals": {
+        "price": 116.46,
+        "pct_change_1d": 1.32,
+        "ema9": 110.31,
+        "ema20": 108.42,
+        "ema50": 104.55,
+        "ema200": 96.17,
+        "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+        "ema20_slope_5d_pct": 2.5,
+        "rsi14": 64.7,
+        "rvol": 1.43,
+        "dollar_volume_m": 428.76,
+        "drawdown_from_52w_high_pct": -2.96,
+        "prior_60d_high": 115.24,
+        "dist_to_60d_high_pct": 1.06,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.79,
+        "rs_5d_vs_spy": 10.28,
+        "rs_10d_vs_spy": 7.69,
+        "swing_low_10d": 98.91,
+        "suggested_stop": 98.42,
+        "dist_to_stop_pct": 18.33,
+        "pullback_entry_zone": 113.55
+      },
+      "fundamentals": {
+        "fund_pass": false,
+        "fcf_b": 2.14,
+        "rev_growth_pct": 6.7,
+        "gross_margin_pct": 76.0,
+        "forward_pe": 28.7,
+        "target_mean": 116.49,
+        "analyst_upside_pct": 0.0
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 113.55,
+        "recommended_stop": 98.42,
+        "target_4w": 123.45,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Strong Relative Strength (RS vs SPY > 10%) and Full Bull Stack technical structure",
+          "Near 52-week high with accumulation ratio > 1.79 indicating institutional buying"
+        ],
+        "key_risks": [
+          "Sector (Consumer Staples) is out of favor in current Rotation regime with negative money flow",
+          "Price is extended above EMA20 and current risk/reward is suboptimal (dist_to_stop > 18%)"
+        ],
+        "reasoning_th": "หุ้น EL มีกราฟทางเทคนิคที่แข็งแกร่งมาก (Full Bull Stack) และแสดง Relative Strength สูงกว่าตลาดอย่างชัดเจน แต่เนื่องจากอยู่ในกลุ่ม Consumer Staples ที่ถูกมองข้ามในสภาวะตลาดหมุนเวียน (Rotation) และราคาปัจจุบันอยู่ห่างจากจุด Stop Loss เกิน 18% ทำให้ความเสี่ยงต่อความผันผวนสูง จึงแนะนำให้รอจังหวะย่อตัวเข้าใกล้โซน 113.55 เพื่อเพิ่มอัตราส่วน Risk/Reward ก่อนเข้าซื้อ",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 113.55,
+        "stop_loss": 98.42,
+        "target_4w": 123.45,
+        "est_return_pct": 8.72,
+        "risk_pct": 13.32,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 16,
+        "position_value_usd": 1816.8
+      }
+    },
+    {
+      "symbol": "CHRW",
+      "sector": "Industrials",
+      "subindustry": "Air Freight & Logistics",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 47.2,
+      "technicals": {
+        "price": 145.48,
+        "pct_change_1d": 1.25,
+        "ema9": 141.6,
+        "ema20": 138.81,
+        "ema50": 140.75,
+        "ema200": 155.95,
+        "ema_stack": "RECLAIMING_EMA20 (Price > EMA20, EMA20 rising)",
+        "ema20_slope_5d_pct": 2.72,
+        "rsi14": 60.0,
+        "rvol": 1.18,
+        "dollar_volume_m": 251.43,
+        "drawdown_from_52w_high_pct": -30.53,
+        "prior_60d_high": 158.35,
+        "dist_to_60d_high_pct": -8.13,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.56,
+        "rs_5d_vs_spy": 3.74,
+        "rs_10d_vs_spy": 8.15,
+        "swing_low_10d": 133.21,
+        "suggested_stop": 132.54,
+        "dist_to_stop_pct": 9.76,
+        "pullback_entry_zone": 141.84
+      },
+      "fundamentals": {
+        "fcf_b": 0.38,
+        "rev_growth_pct": 29.5,
+        "gross_margin_pct": 8.3,
+        "trailing_pe": 25.8,
+        "forward_pe": 19.5,
+        "analyst_target_mean": 179.3,
+        "analyst_upside_pct": 23.3
+      },
+      "news": [
+        {
+          "title": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in",
+          "summary": "C.H. Robinson is on the verge of its $3 billion debt offering to finance the acquisition of RXO, with the two key bond ratings agencies holding the company’s ratings where they were prior to the announcement of the deal. However, the actions taken Monday by S&amp;P Global Ratings and Moody’s do emphasize one significant difference: […] The post Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in appeared first on FreightWav",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "The Government and Education Logistics Market 2026-2035: Featuring DHL Global Forwarding, DB Schenker, Kuehne + Nagel, Geodis, DSV, C.H. Robinson, and More",
+          "summary": "Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Government and Education Logistics Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. The government and education logistics market was valued at USD 42.15 Billion in 2025 and is projected to reach USD 62.84 Billion by 2035. According to the report, the market is expected to expand at a CAGR of approximately 5.1% from 2026-",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "C.H. Robinson Recognized as a Leader in 2026 Gartner® Magic Quadrant™ for Fourth-Party Logistics",
+          "summary": "EDEN PRAIRIE, Minn., November 30, 2026--C.H. Robinson Recognized as a Leader in 2026 Gartner® Magic Quadrant™ for Fourth-Party Logistics",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "C.H. Robinson (CHRW) Up 13.7% Since Last Earnings Report: Can It Continue?",
+          "summary": "C.H. Robinson (CHRW) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "3 Stocks Riding Rising Demand For Trade Compliance Software and Customs Services",
+          "summary": "Tariffs are back in the headlines, and this time the focus on new Section 301 measures across major trading partners is forcing import heavy businesses to rethink how goods move around the world. That disruption can punish some stocks and open doors for others as companies lean harder on trade compliance, customs brokerage and supply-chain management providers. This article unpacks three stocks exposed to that news and explains why they deserve a",
+          "publisher": "Yahoo RSS"
+        }
+      ],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 141.84,
+        "recommended_stop": 132.54,
+        "target_4w": 154.21,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Industrials sector showing STRONG_INFLOW with 83% of stocks above EMA20",
+          "Strong Relative Strength (RS_10d vs SPY: 8.15%) and positive accumulation ratio (1.56)"
+        ],
+        "key_risks": [
+          "Current price is extended above EMA20, increasing risk of short-term mean reversion",
+          "Dist_to_stop_pct (9.76%) exceeds the ideal tight risk threshold for immediate entry"
+        ],
+        "reasoning_th": "หุ้น CHRW มีพื้นฐานแข็งแกร่งและอยู่ในกลุ่ม Industrials ที่ได้รับกระแสเงินไหลเข้าอย่างชัดเจน พร้อม Relative Strength สูงกว่าตลาด แต่เนื่องจากราคาปัจจุบัน (145.48) ขยายตัวเหนือเส้น EMA20 มากเกินไปและระยะห่างจากจุดตัดขาดทุนเกิน 7.5% จึงแนะนำให้รอจังหวะย่อตัวเข้าสู่โซน 141.84 ก่อนเข้าซื้อเพื่อเพิ่มโอกาสทำกำไร 5% ใน 4 สัปดาห์ภายใต้สภาวะตลาดที่ผันผวน",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 141.84,
+        "stop_loss": 132.54,
+        "target_4w": 154.21,
+        "est_return_pct": 8.72,
+        "risk_pct": 6.56,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 26,
+        "position_value_usd": 3687.84
+      }
+    },
+    {
+      "symbol": "VRSN",
+      "sector": "Information Technology",
+      "subindustry": "Internet Services & Infrastructure",
+      "strategy_tags": [
+        "BREAKOUT_LEADER"
+      ],
+      "pre_rank": 45.3,
+      "technicals": {
+        "price": 327.87,
+        "pct_change_1d": 1.43,
+        "ema9": 318.28,
+        "ema20": 313.48,
+        "ema50": 305.68,
+        "ema200": 283.33,
+        "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+        "ema20_slope_5d_pct": 1.82,
+        "rsi14": 71.8,
+        "rvol": 1.38,
+        "dollar_volume_m": 381.57,
+        "drawdown_from_52w_high_pct": -0.0,
+        "prior_60d_high": 324.67,
+        "dist_to_60d_high_pct": 0.99,
+        "higher_low_base": true,
+        "accum_ratio_10d": 3.29,
+        "rs_5d_vs_spy": 2.11,
+        "rs_10d_vs_spy": 6.7,
+        "swing_low_10d": 299.0,
+        "suggested_stop": 297.5,
+        "dist_to_stop_pct": 10.21,
+        "pullback_entry_zone": 319.67
+      },
+      "fundamentals": {
+        "fund_pass": false,
+        "fcf_b": 0.8,
+        "rev_growth_pct": 5.7,
+        "gross_margin_pct": 88.6,
+        "forward_pe": 29.9,
+        "target_mean": 339.6,
+        "analyst_upside_pct": 3.6
+      },
+      "news": [
+        {
+          "title": "Is Wall Street Bullish or Bearish on VeriSign Stock?",
+          "summary": "VeriSign has outperformed the broader market over the past year, and analysts are cautiously optimistic about the stock’s prospects.",
+          "publisher": "Yahoo RSS",
+          "link": "https://www.barchart.com/story/news/8981788/is-wall-street-bullish-or-bearish-on-verisign-stock?.tsrc=rss"
+        },
+        {
+          "title": "Dear VeriSign Stock Fans, Mark Your Calendars for December 10",
+          "summary": "VeriSign’s .web launch is putting its domain business in the spotlight, with the first key phase beginning Dec. 10.",
+          "publisher": "Yahoo RSS",
+          "link": "https://www.barchart.com/story/news/8843988/dear-verisign-stock-fans-mark-your-calendars-for-december-10?.tsrc=rss"
+        },
+        {
+          "title": "VeriSign (VRSN) Stock Looks Overvalued As Its 52% Run Continues",
+          "summary": "VeriSign has delivered a strong multi‑year run, and with the stock recently closing at US$313.02, the question is whether that price still lines up with the cash flows the business is expected to generate. With the market already baking in a lot of optimism, the key issue is how much of VeriSign's future cash stream is effectively being paid for upfront. Over the past 3 years, VeriSign shares have returned 51.7%, which puts real pressure on the idea that current cash flows can comfortably...",
+          "publisher": "Yahoo RSS",
+          "link": "https://finance.yahoo.com/markets/stocks/articles/verisign-vrsn-stock-looks-overvalued-111010324.html?.tsrc=rss"
+        },
+        {
+          "title": "Verisign Announces .Web Launch, Key Dates",
+          "summary": "RESTON, Va., November 11, 2026--VeriSign, Inc. (NASDAQ:VRSN), a global provider of critical internet infrastructure and domain name registry services, today announced launch timing for the .web domain, with the Sunrise Period beginning Dec. 10, 2026. Today’s announcement follows the approval of Verisign’s .web launch plan by the Internet Corporation for Assigned Names and Numbers (ICANN).",
+          "publisher": "Yahoo RSS",
+          "link": "https://finance.yahoo.com/technology/articles/verisign-announces-launch-key-dates-152700418.html?.tsrc=rss"
+        },
+        {
+          "title": "A $4.5 Billion Fund Dumps These 3 Stocks",
+          "summary": "Key TakeawaysHawk Ridge Capital Management, which manages $4. 53 billion, sold all of its VeriSign, CarMax and WEX shares in the third quarter, its latest 13F shows.",
+          "publisher": "Yahoo RSS",
+          "link": "https://www.tikr.com/blog/a-4-5-billion-fund-dumps-these-3-stocks?ref=yahoofinance&tlnk=yf-261124-6753j7r3&.tsrc=rss"
+        }
+      ],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 319.67,
+        "recommended_stop": 297.5,
+        "target_4w": 347.54,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Strong Relative Strength (RS 10d vs SPY +6.7%) and Full Bull Stack technical setup",
+          "Sector Money Flow is STRONG_INFLOW with upcoming .web domain catalyst on Dec 10"
+        ],
+        "key_risks": [
+          "Price is extended above EMA20 with RSI at 71.8, increasing short-term pullback risk",
+          "Fundamental check failed (fund_pass: false) and some analyst concerns on valuation"
+        ],
+        "reasoning_th": "หุ้น VRSN มีพื้นฐานทางเทคนิคที่แข็งแกร่งมากด้วยกราฟ Full Bull Stack และ Relative Strength ที่สูงกว่าตลาดอย่างชัดเจน พร้อมมีข่าวบวกเรื่อง .web domain ที่จะเกิดขึ้นในวันที่ 10 ธันวาคม ซึ่งสอดคล้องกับกระแสเงินไหลเข้ากลุ่มเทคโนโลยี อย่างไรก็ตาม เนื่องจากราคาปัจจุบันอยู่สูงเกินกว่าเส้น EMA20 และ RSI สูงเกินไป (71.8) ทำให้ความเสี่ยงในการย่อตัวระยะสั้นมีสูง จึงแนะนำให้รอซื้อเมื่อราคาย่อตัวลงมาใกล้โซน 319.67 เพื่อเพิ่มอัตราส่วนความเสี่ยงต่อผลตอบแทน (Risk/Reward) ที่เหมาะสมกว่าการไล่ราคาในขณะนี้",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 319.67,
+        "stop_loss": 297.5,
+        "target_4w": 347.54,
+        "est_return_pct": 8.72,
+        "risk_pct": 6.94,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 11,
+        "position_value_usd": 3516.37
+      }
+    },
+    {
+      "symbol": "MLM",
+      "sector": "Materials",
+      "subindustry": "Construction Materials",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 43.4,
+      "technicals": {
+        "price": 540.03,
+        "pct_change_1d": -0.59,
+        "ema9": 530.45,
+        "ema20": 523.94,
+        "ema50": 518.12,
+        "ema200": 549.11,
+        "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+        "ema20_slope_5d_pct": 1.76,
+        "rsi14": 59.2,
+        "rvol": 1.25,
+        "dollar_volume_m": 475.92,
+        "drawdown_from_52w_high_pct": -23.6,
+        "prior_60d_high": 570.75,
+        "dist_to_60d_high_pct": -5.38,
+        "higher_low_base": true,
+        "accum_ratio_10d": 2.6,
+        "rs_5d_vs_spy": 1.43,
+        "rs_10d_vs_spy": 6.09,
+        "swing_low_10d": 494.35,
+        "suggested_stop": 491.87,
+        "dist_to_stop_pct": 9.79,
+        "pullback_entry_zone": 526.53
+      },
+      "fundamentals": {
+        "fcf_b": 1.67,
+        "rev_growth_pct": 28.3,
+        "gross_margin_pct": 26.7,
+        "trailing_pe": 40.6,
+        "forward_pe": 30.3,
+        "analyst_target_mean": 626.0,
+        "analyst_upside_pct": 15.9
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 526.53,
+        "recommended_stop": 491.87,
+        "target_4w": 572.43,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Relative Strength สูงมากเมื่อเทียบกับ SPY (RS 10d +6.09%) และสร้าง Higher Low Base ที่ชัดเจน",
+          "พื้นฐานแข็งแกร่งด้วย Revenue Growth 28.3% และ FCF บวก พร้อม Upside จาก Analyst Target 15.9%"
+        ],
+        "key_risks": [
+          "ราคาปัจจุบัน (540.03) ห่างจากจุด Stop Loss เกิน 9% ทำให้ Risk/Reward ไม่เหมาะสมสำหรับการเข้าซื้อทันที",
+          "กลุ่ม Materials มี Money Flow เป็นกลางและอ่อนแอกว่ากลุ่มที่ตลาด favore (Tech/Energy) ในสภาวะ Rotation ปัจจุบัน"
+        ],
+        "reasoning_th": "หุ้น MLM แสดงความแข็งแกร่งทางเทคนิคและพื้นฐานที่ยอดเยี่ยม (RS สูง, Revenue เติบโต) แต่ในสภาวะตลาด CAUTION_ROTATION การเข้าซื้อที่ราคาปัจจุบันมีความเสี่ยงสูงเนื่องจากระยะห่างจากจุด Stop Loss เกิน 9% ซึ่งขัดกับเกณฑ์ความเสี่ยงที่ควบคุมได้ จึงแนะนำให้รอจังหวะย่อตัวเข้าสู่โซน Pullback Entry (526.53) เพื่อเพิ่มโอกาสทำกำไรและลดความเสี่ยงก่อนเข้าซื้อ",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 526.53,
+        "stop_loss": 491.87,
+        "target_4w": 572.43,
+        "est_return_pct": 8.72,
+        "risk_pct": 6.58,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 7,
+        "position_value_usd": 3685.71
+      }
+    },
+    {
+      "symbol": "PCG",
+      "sector": "Utilities",
+      "subindustry": "Multi-Utilities",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 41.8,
+      "technicals": {
+        "price": 14.43,
+        "pct_change_1d": 0.77,
+        "ema9": 14.13,
+        "ema20": 13.79,
+        "ema50": 13.74,
+        "ema200": 15.06,
+        "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+        "ema20_slope_5d_pct": 2.66,
+        "rsi14": 67.1,
+        "rvol": 1.12,
+        "dollar_volume_m": 343.76,
+        "drawdown_from_52w_high_pct": -23.94,
+        "prior_60d_high": 14.86,
+        "dist_to_60d_high_pct": -2.89,
+        "higher_low_base": true,
+        "accum_ratio_10d": 2.69,
+        "rs_5d_vs_spy": 0.17,
+        "rs_10d_vs_spy": 5.6,
+        "swing_low_10d": 13.36,
+        "suggested_stop": 13.29,
+        "dist_to_stop_pct": 8.58,
+        "pullback_entry_zone": 14.07
+      },
+      "fundamentals": {
+        "fcf_b": -6.49,
+        "rev_growth_pct": -1.0,
+        "gross_margin_pct": 40.6,
+        "trailing_pe": 10.6,
+        "forward_pe": 8.0,
+        "analyst_target_mean": 18.09,
+        "analyst_upside_pct": 25.4
+      },
+      "news": [
+        {
+          "title": "Renewable Properties Signs PPAs For PG&E Solar Projects in California",
+          "summary": "A California-based group that specializes in developing and investing in distributed electrical infrastructure projects said it has signed power purchase agreements (PPAs) aligned with four new solar power installations in that state. Renewable Properties on December 1 said the PPAs are with Pacific Gas and Electric Co. (PG&amp;E), California’s largest investor-owned utility. Renewable Properties, which […]",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "PolyAI opens its voice platform and models to the builders who know their customers best",
+          "summary": "PolyAI, the AI research company building the future of agentic dialog, today announced it is opening its voice platform and models to builders. Business and IT teams can now build voice agents on their own with pay-as-you-go pricing or a business plan.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "PG&E (PCG) Trades for Less Than Its Assets Are Worth. Should It?",
+          "summary": "We recently published 10 Best Electricity Infrastructure Stocks to Buy for 2027, and PG&amp;E Corporation (NYSE:PCG) ranked 6th on that list. The constraint on artificial intelligence has stopped being a question of chips and become a question of electricity. Companies building the next generation of computing capacity have the capital, the permits in many cases, […]",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "4 Utility Dividend Stocks That Lagged in 2026 Still Pay Dependable Passive Income",
+          "summary": "Four utilities trailed the market this year, and three of them spend more on construction than their operations earn. So how does the dividend get paid, and which of these payers actually stands on solid ground?",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Can PG&E's Record Operating Margin Last?",
+          "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+          "publisher": "Yahoo RSS"
+        }
+      ],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 14.07,
+        "recommended_stop": 13.29,
+        "target_4w": 15.3,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Strong Relative Strength (RS 10d vs SPY +5.6%) and bullish EMA stack (Price > EMA20 > EMA50) indicating structural reversal",
+          "Attractive valuation with Forward PE of 8.0 and analyst upside of 25.4%, supported by AI-driven electricity demand narrative"
+        ],
+        "key_risks": [
+          "Market regime is CAUTION_ROTATION with Utilities not in the top favored sectors, limiting immediate explosive momentum",
+          "Current price is extended near 60-day high with dist_to_stop_pct at 8.58%, increasing risk of a shallow pullback before breakout"
+        ],
+        "reasoning_th": "หุ้น PCG แสดงสัญญาณกลับตัวเชิงโครงสร้างที่แข็งแกร่งด้วยกราฟ EMA ที่เรียงตัวเป็นขาขึ้นและ Relative Strength ที่สูงกว่าตลาดอย่างมีนัยสำคัญ แม้พื้นฐานจะน่าสนใจด้วย P/E ต่ำและธีมความต้องการไฟฟ้าจาก AI แต่เนื่องจากตลาดอยู่ในช่วง Rotation และราคาปัจจุบันอยู่ใกล้จุดสูงสุด 60 วัน ทำให้ความเสี่ยงในการเข้าซื้อทันทีสูง จึงแนะนำให้รอจังหวะย่อตัวเข้าสู่โซน 14.07 เพื่อเพิ่มโอกาสทำกำไร 5% ภายใน 4 สัปดาห์ด้วยอัตราส่วนความเสี่ยงที่คุ้มค่า",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 14.07,
+        "stop_loss": 13.29,
+        "target_4w": 15.3,
+        "est_return_pct": 8.74,
+        "risk_pct": 5.54,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 320,
+        "position_value_usd": 4502.4
+      }
+    },
+    {
+      "symbol": "CHTR",
+      "sector": "Communication Services",
+      "subindustry": "Cable & Satellite",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 40.1,
+      "technicals": {
+        "price": 146.86,
+        "pct_change_1d": -2.24,
+        "ema9": 142.39,
+        "ema20": 134.89,
+        "ema50": 128.68,
+        "ema200": 149.13,
+        "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+        "ema20_slope_5d_pct": 6.34,
+        "rsi14": 63.1,
+        "rvol": 0.69,
+        "dollar_volume_m": 524.12,
+        "drawdown_from_52w_high_pct": -42.21,
+        "prior_60d_high": 156.56,
+        "dist_to_60d_high_pct": -6.2,
+        "higher_low_base": true,
+        "accum_ratio_10d": 3.51,
+        "rs_5d_vs_spy": 12.49,
+        "rs_10d_vs_spy": 5.81,
+        "swing_low_10d": 124.85,
+        "suggested_stop": 124.23,
+        "dist_to_stop_pct": 18.22,
+        "pullback_entry_zone": 143.19
+      },
+      "fundamentals": {
+        "fcf_b": 3.23,
+        "rev_growth_pct": 9.1,
+        "gross_margin_pct": 55.1,
+        "trailing_pe": 14.1,
+        "forward_pe": 3.2,
+        "analyst_target_mean": 157.5,
+        "analyst_upside_pct": 7.2
+      },
+      "news": [
+        {
+          "title": "A 32% rebound in this beaten-down cable stock is a trade no one is taking about",
+          "summary": "Investing.com -- Charter Communications (CHTR) has risen about 32% in four weeks with little coverage. The Investing.com screener ranked it among US large caps by 4-week gain, and the move came after a poor quarter. The stock is still down roughly 30% year to date, so this reads as a sharp bounce inside a long downtrend.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Is Charter Stock A Real Bargain Or A Trap?",
+          "summary": "Charter Communications stock trades at 12.6 times its earnings over the past year, while the middle company in the S&amp;P 500 trades at 21.6 times. The shares lost nearly 25% over the past year, counting dividends, while the S&amp;P 500 returned about 9%. Is that a solid cable business on sale? It depends on whether Charter's cash keeps paying down a very large debt, and whether its internet business stops losing customers.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Is Charter Stock At 12.9 Times Earnings A Trap?",
+          "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Is Charter Stock Worth More Than Its Competitors?",
+          "summary": "Today's big story: Anthropic Broke Its $83 IPO Price. What Did Facebook Do Next.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Charter Communications (CHTR) Stock Fair Value Moves Lower As Analysts Split On Broadband Outlook",
+          "summary": "The price target narrative for Charter Communications has shifted, with fair value estimates moving from US$169.00 to about US$157.22 as analysts reassess the stock. That change sits alongside a wide spread of opinions, from Underperform to Buy, and reflects debate over how cost savings, broadband trends and the mobile business might shape long term returns on capital. In the sections that follow, you will see how this evolving analyst story fits",
+          "publisher": "Yahoo RSS"
+        }
+      ],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 143.19,
+        "recommended_stop": 124.23,
+        "target_4w": 155.67,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Strong Relative Strength (RS vs SPY +12.49%) and sector money flow (STRONG_INFLOW) in Communication Services",
+          "Extremely attractive valuation (Forward PE 3.2) with positive FCF and 7.2% analyst upside"
+        ],
+        "key_risks": [
+          "Price is currently extended above EMA20 with a wide stop distance (18.22%), increasing risk of mean reversion",
+          "Market regime is CAUTION_ROTATION with recent news highlighting debt concerns and analyst target downgrades"
+        ],
+        "reasoning_th": "หุ้น CHTR มีพื้นฐานแข็งแกร่งมาก (Forward PE 3.2) และแสดง Relative Strength สูงกว่าตลาดอย่างชัดเจนในภาค Communication Services ที่ได้รับเงินไหลเข้า แต่เนื่องจากราคาปัจจุบันอยู่ห่างจากจุดตัดขาดทุนมากเกินไป (18%) และกราฟกำลังพักตัวหลังดีดตัวแรง 4 สัปดาห์ จึงควรรอซื้อเมื่อราคาย่อตัวกลับเข้าสู่โซน 143.19 เพื่อเพิ่มอัตราส่วนความเสี่ยงต่อผลตอบแทน (Risk/Reward) ให้เหมาะสมกับสภาวะตลาดที่ผันผวน",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 143.19,
+        "stop_loss": 124.23,
+        "target_4w": 155.67,
+        "est_return_pct": 8.72,
+        "risk_pct": 13.24,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 13,
+        "position_value_usd": 1861.47
+      }
+    },
+    {
+      "symbol": "PNR",
+      "sector": "Industrials",
+      "subindustry": "Industrial Machinery & Supplies & Components",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 36.9,
+      "technicals": {
+        "price": 70.54,
+        "pct_change_1d": -1.51,
+        "ema9": 70.74,
+        "ema20": 68.69,
+        "ema50": 64.78,
+        "ema200": 71.89,
+        "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+        "ema20_slope_5d_pct": 3.11,
+        "rsi14": 60.7,
+        "rvol": 1.11,
+        "dollar_volume_m": 171.77,
+        "drawdown_from_52w_high_pct": -34.37,
+        "prior_60d_high": 74.14,
+        "dist_to_60d_high_pct": -4.86,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.32,
+        "rs_5d_vs_spy": -1.46,
+        "rs_10d_vs_spy": 3.19,
+        "swing_low_10d": 65.8,
+        "suggested_stop": 65.47,
+        "dist_to_stop_pct": 7.74,
+        "pullback_entry_zone": 68.78
+      },
+      "fundamentals": {
+        "fund_pass": false,
+        "fcf_b": 0.52,
+        "rev_growth_pct": -4.5,
+        "gross_margin_pct": 40.2,
+        "forward_pe": 13.3,
+        "target_mean": 73.73,
+        "analyst_upside_pct": 4.5
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "BUY",
+        "size_multiplier": 0.5,
+        "recommended_entry": 70.54,
+        "recommended_stop": 65.47,
+        "target_4w": 74.77,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Industrials sector showing STRONG_INFLOW with 83% of stocks above EMA20",
+          "Healthy technical structure with higher lows and price holding above EMA20/50 stack"
+        ],
+        "key_risks": [
+          "Negative revenue growth (-4.5%) and failure on fundamental pass criteria",
+          "Price currently trading near resistance (EMA200) with 7.74% distance to stop loss"
+        ],
+        "reasoning_th": "หุ้น PNR ได้รับแรงหนุนจากกระแสเงินไหลเข้ากลุ่ม Industrials ที่แข็งแกร่งและโครงสร้างทางเทคนิคที่ยังเป็นขาขึ้น (Higher Low) แม้พื้นฐานจะอ่อนแอจากรายได้ที่ลดลง แต่โอกาสทำกำไร 5% ใน 4 สัปดาห์มีสูงหากตลาดยังคงหมุนเวียนเข้ากลุ่มวัฏจักร อย่างไรก็ตาม เนื่องจากระยะห่างจากจุดตัดขาดทุนเกิน 7.5% และพื้นฐานไม่ผ่านเกณฑ์ จึงตัดสินใจซื้อในขนาดพอร์ตที่ลดลง (0.5x) เพื่อบริหารความเสี่ยง",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 70.54,
+        "stop_loss": 65.47,
+        "target_4w": 74.77,
+        "est_return_pct": 6.0,
+        "risk_pct": 7.19,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 49,
+        "position_value_usd": 3456.46
+      }
+    },
+    {
+      "symbol": "URI",
+      "sector": "Industrials",
+      "subindustry": "Trading Companies & Distributors",
+      "strategy_tags": [
+        "UPTREND_PULLBACK"
+      ],
+      "pre_rank": 36.8,
+      "technicals": {
+        "price": 1121.49,
+        "pct_change_1d": 3.86,
+        "ema9": 1068.1,
+        "ema20": 1076.1,
+        "ema50": 1075.87,
+        "ema200": 1007.13,
+        "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+        "ema20_slope_5d_pct": -0.79,
+        "rsi14": 55.5,
+        "rvol": 1.33,
+        "dollar_volume_m": 652.24,
+        "drawdown_from_52w_high_pct": -6.54,
+        "prior_60d_high": 1200.02,
+        "dist_to_60d_high_pct": -6.54,
+        "higher_low_base": false,
+        "accum_ratio_10d": 2.56,
+        "rs_5d_vs_spy": 5.44,
+        "rs_10d_vs_spy": 2.57,
+        "swing_low_10d": 966.1,
+        "suggested_stop": 961.27,
+        "dist_to_stop_pct": 16.67,
+        "pullback_entry_zone": 1093.45
+      },
+      "fundamentals": {
+        "fcf_b": 2.12,
+        "rev_growth_pct": 15.7,
+        "gross_margin_pct": 39.2,
+        "trailing_pe": 24.1,
+        "forward_pe": 18.1,
+        "analyst_target_mean": 1298.05,
+        "analyst_upside_pct": 15.7
+      },
+      "news": [
+        {
+          "title": "URI vs. HRI: Which Equipment Rental Stock is the Better Buy Now?",
+          "summary": "United Rentals and Herc Holdings benefit from rising equipment rental demand, but differences in valuation, leverage and ROE could determine which stock is the stronger investment case.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "United Rentals (URI) Just Climbed, What Is Drawing Attention Now?",
+          "summary": "United Rentals (URI) has drawn fresh attention after its share price closed at US$1,040.70, with the move coming alongside reported revenue of US$17.50b and net income of US$2.86b. Recent trading has been choppy. United Rentals logged a 6.91% one day share price gain to US$1,040.70, yet the 30 day share price return is down 5.29%. At the same time, the one year total shareholder return of 29.33% and five year total shareholder return of 203.33% p",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "What Explains The Move In United Rentals Stock?",
+          "summary": "Today's big story: Reported SEC Probe: Could Nvidia Stock Fall To $92.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "United Rentals (URI) Down 4.6% Since Last Earnings Report: Can It Rebound?",
+          "summary": "United Rentals (URI) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "United Rentals Climbs 17% in 6 Months: Should You Buy the Stock?",
+          "summary": "URI stock gains from broad infrastructure demand, record rental revenues and strategic acquisitions, while strong cash flow and shareholder returns support its growth outlook.",
+          "publisher": "Yahoo RSS"
+        }
+      ],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 1093.45,
+        "recommended_stop": 961.27,
+        "target_4w": 1188.78,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Industrials sector showing STRONG_INFLOW with 83% of stocks above EMA20",
+          "Strong fundamentals with 15.7% revenue growth and 15.7% analyst upside"
+        ],
+        "key_risks": [
+          "Current price (1121) is extended above EMA20 (1076) creating poor immediate risk/reward",
+          "Dist_to_stop_pct (16.67%) exceeds the 7.5% threshold for immediate entry"
+        ],
+        "reasoning_th": "หุ้น URI มีพื้นฐานแข็งแกร่งและอยู่ในกลุ่มอุตสาหกรรมที่เงินไหลเข้าแรง (Strong Inflow) แต่ราคาปัจจุบันยืนสูงเกินกว่าเส้น EMA20 มาก ทำให้ระยะห่างจากจุดตัดขาดทุน (Stop Loss) กว้างเกินไปสำหรับการเข้าซื้อทันทีตามเกณฑ์ความเสี่ยง จึงควรรอจังหวะย่อตัวเข้าสู่โซน 1093.45 เพื่อเพิ่มโอกาสทำกำไร 5% ภายใน 4 สัปดาห์ด้วยความเสี่ยงที่ควบคุมได้",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 1093.45,
+        "stop_loss": 961.27,
+        "target_4w": 1188.78,
+        "est_return_pct": 8.72,
+        "risk_pct": 12.09,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 1,
+        "position_value_usd": 1093.45
+      }
+    },
+    {
+      "symbol": "GE",
+      "sector": "Industrials",
+      "subindustry": "Aerospace & Defense",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 36.3,
+      "technicals": {
+        "price": 337.01,
+        "pct_change_1d": 1.6,
+        "ema9": 326.07,
+        "ema20": 323.04,
+        "ema50": 321.39,
+        "ema200": 321.25,
+        "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+        "ema20_slope_5d_pct": 0.72,
+        "rsi14": 59.5,
+        "rvol": 0.75,
+        "dollar_volume_m": 1454.91,
+        "drawdown_from_52w_high_pct": -13.2,
+        "prior_60d_high": 343.59,
+        "dist_to_60d_high_pct": -1.92,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.67,
+        "rs_5d_vs_spy": 2.58,
+        "rs_10d_vs_spy": 3.76,
+        "swing_low_10d": 306.02,
+        "suggested_stop": 304.49,
+        "dist_to_stop_pct": 10.68,
+        "pullback_entry_zone": 328.58
+      },
+      "fundamentals": {
+        "fcf_b": 6.33,
+        "rev_growth_pct": 15.9,
+        "gross_margin_pct": 30.1,
+        "trailing_pe": 37.9,
+        "forward_pe": 36.2,
+        "analyst_target_mean": 378.43,
+        "analyst_upside_pct": 12.3
+      },
+      "news": [
+        {
+          "title": "Is GE Aerospace Stock Priced Right Versus Its Rivals?",
+          "summary": "GE Aerospace stock costs more than its profitable aerospace and defense peers, and the business largely earns that premium. It trades at about 38 times its profit, the highest of the four companies that can be ranked on earnings. It also ranks second of six on both sales growth and operating margin. Where it lags is the stock, which returned less than three of its five peers over the past year.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Michael Burry bets against Apple, Coca-Cola, JPMorgan and Costco",
+          "summary": "Michael Burry, the investor who gained fame for predicting the 2008 housing market crash, has opened short positions against Apple Inc (NASDAQ:AAPL, XETRA:APC), Coca-Cola Enterprises (NYSE:CCE), JPMorgan Chase & Co (NYSE:JPM, XETRA:CMC) and Costco Wholesale Corporation (NASDAQ:COST,...",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "GE Gains From Solid Traction in Commercial Engines Unit: Will It Last?",
+          "summary": "GE's Commercial Engines & Services growth accelerates on surging LEAP engine demand, major airline orders and rising services revenues.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "6 Big Funds Bought GE Aerospace Last Quarter, While 7 Sold. Who’s Right?",
+          "summary": "Key TakeawaysSix big funds bought GE Aerospace in the quarter ended Sept. 30 and seven sold, and the buyers put in about 10x as much money as the sellers took out.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Ken Fisher and 11 Other Big Funds Bought Lockheed Martin Last Quarter, While 5 Sold. Who’s Right?",
+          "summary": "Key TakeawaysOf 460 big funds that have filed 13Fs for the quarter ended Sept. 30, 12 bought Lockheed Martin and 5 sold, and Sanders Capital’s roughly $477 million addition was the biggest move on either side.",
+          "publisher": "Yahoo RSS"
+        }
+      ],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 328.58,
+        "recommended_stop": 304.49,
+        "target_4w": 357.23,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with strong Relative Strength (RS vs SPY +3.76%)",
+          "Sector Industrials showing STRONG_INFLOW and 83% of stocks above EMA20, supported by solid commercial engine demand"
+        ],
+        "key_risks": [
+          "Current price is extended near 60-day high with dist_to_stop_pct at 10.68% (exceeds 7.5% risk threshold for immediate entry)",
+          "Market regime is CAUTION_ROTATION requiring reduced position size despite stock strength"
+        ],
+        "reasoning_th": "หุ้น GE มีพื้นฐานทางเทคนิคที่แข็งแกร่งมากด้วยกราฟ Full Bull Stack และกระแสเงินไหลเข้ากลุ่ม Industrials ที่ชัดเจน แต่เนื่องจากราคาปัจจุบันอยู่ใกล้จุดสูงสุด 60 วันและระยะห่างจากจุด Stop Loss เกิน 7.5% ทำให้ความเสี่ยงต่อความผันผวนระยะสั้นสูง จึงแนะนำให้รอจังหวะย่อตัวเข้าโซน 328.58 เพื่อเพิ่มโอกาสทำกำไร 5% ภายใน 4 สัปดาห์ภายใต้สภาวะตลาดที่ผันผวน",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 328.58,
+        "stop_loss": 304.49,
+        "target_4w": 357.23,
+        "est_return_pct": 8.72,
+        "risk_pct": 7.33,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 10,
+        "position_value_usd": 3285.8
+      }
+    },
+    {
+      "symbol": "NDAQ",
+      "sector": "Financials",
+      "subindustry": "Financial Exchanges & Data",
+      "strategy_tags": [
+        "BREAKOUT_LEADER"
+      ],
+      "pre_rank": 36.2,
+      "technicals": {
+        "price": 111.29,
+        "pct_change_1d": 1.75,
+        "ema9": 108.05,
+        "ema20": 106.6,
+        "ema50": 102.6,
+        "ema200": 94.72,
+        "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+        "ema20_slope_5d_pct": 1.42,
+        "rsi14": 66.6,
+        "rvol": 1.18,
+        "dollar_volume_m": 371.57,
+        "drawdown_from_52w_high_pct": -0.45,
+        "prior_60d_high": 111.45,
+        "dist_to_60d_high_pct": -0.14,
+        "higher_low_base": true,
+        "accum_ratio_10d": 2.05,
+        "rs_5d_vs_spy": 3.33,
+        "rs_10d_vs_spy": 2.67,
+        "swing_low_10d": 102.61,
+        "suggested_stop": 102.1,
+        "dist_to_stop_pct": 9.0,
+        "pullback_entry_zone": 108.51
+      },
+      "fundamentals": {
+        "fcf_b": 2.02,
+        "rev_growth_pct": 12.6,
+        "gross_margin_pct": 100.0,
+        "trailing_pe": 29.9,
+        "forward_pe": 23.4,
+        "analyst_target_mean": 115.38,
+        "analyst_upside_pct": 3.7
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 108.51,
+        "recommended_stop": 102.1,
+        "target_4w": 117.97,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with strong Relative Strength (+3.33% vs SPY)",
+          "Near 52-week high with solid accumulation ratio (2.05) and positive revenue growth (12.6%)"
+        ],
+        "key_risks": [
+          "Market regime is CAUTION_ROTATION with Financials sector showing NEUTRAL money flow and negative breadth",
+          "Current price is extended above EMA20, creating a wider stop-loss distance (9.0%) which reduces immediate risk/reward"
+        ],
+        "reasoning_th": "NDAQ มีกราฟเทคนิคที่แข็งแกร่งมากด้วย Full Bull Stack และ Relative Strength ที่สูงกว่าตลาด แต่เนื่องจากตลาดอยู่ในสภาวะ Rotation และกลุ่ม Financials ยังไม่ได้รับแรงหนุนชัดเจน ประกอบกับราคาปัจจุบันอยู่ห่างจากจุด Stop Loss เกิน 7.5% จึงแนะนำให้รอจังหวะย่อตัวเข้าใกล้โซน 108.51 เพื่อเพิ่มอัตราส่วนความเสี่ยงต่อผลตอบแทนก่อนเข้าซื้อ",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 108.51,
+        "stop_loss": 102.1,
+        "target_4w": 117.97,
+        "est_return_pct": 8.72,
+        "risk_pct": 5.91,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 39,
+        "position_value_usd": 4231.89
+      }
+    },
+    {
+      "symbol": "NRG",
+      "sector": "Utilities",
+      "subindustry": "Independent Power Producers & Energy Traders",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 35.2,
+      "technicals": {
+        "price": 101.53,
+        "pct_change_1d": 5.65,
+        "ema9": 95.29,
+        "ema20": 94.86,
+        "ema50": 98.62,
+        "ema200": 121.37,
+        "ema_stack": "RECLAIMING_EMA20 (Price > EMA20, EMA20 rising)",
+        "ema20_slope_5d_pct": 0.36,
+        "rsi14": 57.0,
+        "rvol": 0.79,
+        "dollar_volume_m": 425.12,
+        "drawdown_from_52w_high_pct": -45.93,
+        "prior_60d_high": 121.08,
+        "dist_to_60d_high_pct": -16.15,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.25,
+        "rs_5d_vs_spy": 1.58,
+        "rs_10d_vs_spy": 8.14,
+        "swing_low_10d": 86.75,
+        "suggested_stop": 86.32,
+        "dist_to_stop_pct": 17.62,
+        "pullback_entry_zone": 98.99
+      },
+      "fundamentals": {
+        "fcf_b": 1.38,
+        "rev_growth_pct": 24.0,
+        "gross_margin_pct": 20.2,
+        "trailing_pe": 16.8,
+        "forward_pe": 10.5,
+        "analyst_target_mean": 154.35,
+        "analyst_upside_pct": 52.0
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 98.99,
+        "recommended_stop": 86.32,
+        "target_4w": 107.62,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Relative Strength (RS) สูงมากเมื่อเทียบกับ SPY (10 วัน +8.14%) และมีการสะสมหุ้น (Accumulation Ratio > 1.25)",
+          "พื้นฐานแข็งแกร่งด้วย Forward PE เพียง 10.5 และเป้าหมายราคาของนักวิเคราะห์ชี้ upside 52% พร้อม FCF บวก"
+        ],
+        "key_risks": [
+          "ราคาปัจจุบัน (101.53) แยกตัวจาก EMA20 (94.86) มากเกินไป ทำให้ Risk/Reward ไม่เหมาะสมหากเข้าซื้อทันที",
+          "ระยะห่างจากจุด Stop Loss (17.62%) สูงเกินเกณฑ์ความเสี่ยงที่ต้องการ (<=7.5%) สำหรับกลยุทธ์ Swing Trade"
+        ],
+        "reasoning_th": "หุ้น NRG แสดงสัญญาณ Structural Reversal ที่แข็งแกร่งด้วย Relative Strength สูงและพื้นฐานที่ดี แต่ราคาปัจจุบันพุ่งขึ้น 5.65% ใน 1 วัน ทำให้ระยะห่างจากเส้น EMA20 และจุดเข้าซื้อที่เหมาะสม (Pullback Zone) มากเกินไป การเข้าซื้อทันทีมีความเสี่ยงด้าน Risk/Reward ที่ไม่สมดุล จึงแนะนำให้รอจังหวะย่อตัวมาใกล้ 98.99 ก่อนเข้าซื้อ โดยปรับขนาดพอร์ตตามสภาวะตลาด CAUTION_ROTATION",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 98.99,
+        "stop_loss": 86.32,
+        "target_4w": 107.62,
+        "est_return_pct": 8.72,
+        "risk_pct": 12.8,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 19,
+        "position_value_usd": 1880.81
+      }
+    },
+    {
+      "symbol": "XYL",
+      "sector": "Industrials",
+      "subindustry": "Industrial Machinery & Supplies & Components",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 34.3,
+      "technicals": {
+        "price": 97.91,
+        "pct_change_1d": 2.17,
+        "ema9": 96.08,
+        "ema20": 96.44,
+        "ema50": 99.63,
+        "ema200": 111.5,
+        "ema_stack": "CONSOLIDATING",
+        "ema20_slope_5d_pct": -0.07,
+        "rsi14": 52.2,
+        "rvol": 0.81,
+        "dollar_volume_m": 270.81,
+        "drawdown_from_52w_high_pct": -32.14,
+        "prior_60d_high": 109.8,
+        "dist_to_60d_high_pct": -10.83,
+        "higher_low_base": true,
+        "accum_ratio_10d": 2.08,
+        "rs_5d_vs_spy": -0.67,
+        "rs_10d_vs_spy": 2.64,
+        "swing_low_10d": 92.3,
+        "suggested_stop": 91.84,
+        "dist_to_stop_pct": 6.61,
+        "pullback_entry_zone": 96.44
+      },
+      "fundamentals": {
+        "fund_pass": true,
+        "fcf_b": 1.21,
+        "rev_growth_pct": -3.0,
+        "gross_margin_pct": 39.3,
+        "forward_pe": 16.9,
+        "target_mean": 124.5,
+        "analyst_upside_pct": 27.2
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "BUY",
+        "size_multiplier": 0.5,
+        "recommended_entry": 97.91,
+        "recommended_stop": 91.84,
+        "target_4w": 103.78,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Industrials sector showing STRONG_INFLOW with 83% of stocks above EMA20",
+          "Price holding above EMA9/EMA20 with higher low base structure and positive accumulation ratio"
+        ],
+        "key_risks": [
+          "Price still below EMA50 and EMA200 indicating medium-term downtrend pressure",
+          "Revenue growth negative (-3.0%) and market regime is CAUTION_ROTATION requiring smaller position size"
+        ],
+        "reasoning_th": "หุ้น XYL ได้รับแรงสนับสนุนจากกระแสเงินไหลเข้ากลุ่ม Industrials ที่แข็งแกร่งและกราฟเทคนิคที่สร้างฐาน Higher Low พร้อมยืนเหนือเส้น EMA20 ได้ดี แม้จะยังอยู่ต่ำกว่า EMA50 และพื้นฐานรายได้ที่ยังติดลบ แต่โอกาสทำกำไร 5% ใน 4 สัปดาห์มีสูงหากตลาดหมุนเวียนเข้าสู่กลุ่มวัฏจักร จึงตัดสินใจเข้าซื้อโดยปรับลดขนาดพอร์ตตามสภาวะตลาด CAUTION_ROTATION",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 97.91,
+        "stop_loss": 91.84,
+        "target_4w": 103.78,
+        "est_return_pct": 6.0,
+        "risk_pct": 6.2,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 41,
+        "position_value_usd": 4014.31
+      }
+    },
+    {
+      "symbol": "T",
+      "sector": "Communication Services",
+      "subindustry": "Integrated Telecommunication Services",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 33.5,
+      "technicals": {
+        "price": 22.77,
+        "pct_change_1d": -1.43,
+        "ema9": 22.7,
+        "ema20": 22.46,
+        "ema50": 22.75,
+        "ema200": 23.66,
+        "ema_stack": "RECLAIMING_EMA20 (Price > EMA20, EMA20 rising)",
+        "ema20_slope_5d_pct": 1.52,
+        "rsi14": 54.3,
+        "rvol": 0.92,
+        "dollar_volume_m": 992.78,
+        "drawdown_from_52w_high_pct": -19.9,
+        "prior_60d_high": 26.63,
+        "dist_to_60d_high_pct": -14.49,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.71,
+        "rs_5d_vs_spy": -0.21,
+        "rs_10d_vs_spy": 1.96,
+        "swing_low_10d": 21.52,
+        "suggested_stop": 21.41,
+        "dist_to_stop_pct": 6.35,
+        "pullback_entry_zone": 22.46
+      },
+      "fundamentals": {
+        "fund_pass": true,
+        "fcf_b": 11.96,
+        "rev_growth_pct": 5.3,
+        "gross_margin_pct": 59.7,
+        "forward_pe": 8.8,
+        "target_mean": 27.41,
+        "analyst_upside_pct": 20.4
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "BUY",
+        "size_multiplier": 0.5,
+        "recommended_entry": 22.77,
+        "recommended_stop": 21.41,
+        "target_4w": 24.14,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Fundamental value with 8.8x Forward PE and 20% analyst upside",
+          "Sector money flow is STRONG_INFLOW with 76% of stocks above EMA20"
+        ],
+        "key_risks": [
+          "Price currently trading above EMA50 creating a tight risk/reward ratio",
+          "Market regime is CAUTION_ROTATION requiring reduced position sizing"
+        ],
+        "reasoning_th": "หุ้น T มีพื้นฐานแข็งแกร่งมาก (P/E ต่ำ, FCF สูง) และอยู่ในกลุ่ม Communication Services ที่มีเงินไหลเข้าอย่างชัดเจน แม้กราฟจะยืนเหนือ EMA20 ได้ดีแต่ราคาปัจจุบันยังอยู่ใกล้ EMA50 ทำให้ระยะห่างจากจุดตัดขาดทุน (Stop Loss) อยู่ที่ 6.35% ซึ่งยังอยู่ในเกณฑ์ที่ยอมรับได้สำหรับการเข้าซื้อในสภาวะตลาดผันผวน จึงตัดสินใจซื้อโดยลดขนาดพอร์ตลงตามคำแนะนำ",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 22.77,
+        "stop_loss": 21.41,
+        "target_4w": 24.14,
+        "est_return_pct": 6.02,
+        "risk_pct": 5.97,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 183,
+        "position_value_usd": 4166.91
+      }
+    },
+    {
+      "symbol": "DPZ",
+      "sector": "Consumer Discretionary",
+      "subindustry": "Restaurants",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 33.0,
+      "technicals": {
+        "price": 351.69,
+        "pct_change_1d": 0.51,
+        "ema9": 351.95,
+        "ema20": 344.01,
+        "ema50": 331.58,
+        "ema200": 339.52,
+        "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+        "ema20_slope_5d_pct": 2.15,
+        "rsi14": 60.9,
+        "rvol": 0.93,
+        "dollar_volume_m": 236.14,
+        "drawdown_from_52w_high_pct": -19.1,
+        "prior_60d_high": 365.5,
+        "dist_to_60d_high_pct": -3.78,
+        "higher_low_base": true,
+        "accum_ratio_10d": 2.13,
+        "rs_5d_vs_spy": -3.32,
+        "rs_10d_vs_spy": 1.65,
+        "swing_low_10d": 342.2,
+        "suggested_stop": 340.49,
+        "dist_to_stop_pct": 3.29,
+        "pullback_entry_zone": 344.01
+      },
+      "fundamentals": {
+        "fund_pass": false,
+        "fcf_b": 0.57,
+        "rev_growth_pct": 3.4,
+        "gross_margin_pct": 28.9,
+        "forward_pe": 17.1,
+        "target_mean": 357.43,
+        "analyst_upside_pct": 1.6
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "BUY",
+        "size_multiplier": 0.5,
+        "recommended_entry": 351.69,
+        "recommended_stop": 340.49,
+        "target_4w": 372.79,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Technical structure shows a healthy SHORT_BULL_STACK with price holding above EMA20 and forming a higher low base",
+          "Accumulation ratio (2.13) indicates smart money is quietly building positions despite recent underperformance vs SPY"
+        ],
+        "key_risks": [
+          "Sector (Consumer Discretionary) is not favored in the current CAUTION_ROTATION regime, limiting upside momentum",
+          "Fundamentals show weak revenue growth (3.4%) and analyst upside is minimal (1.6%), lacking a strong catalyst"
+        ],
+        "reasoning_th": "หุ้น DPZ มีโครงสร้างทางเทคนิคที่ดีในรูปแบบ Short Bull Stack และมีการสะสมหุ้นอย่างเงียบๆ (Accumulation Ratio > 2) ซึ่งสนับสนุนการฟื้นตัว แต่เนื่องจากอยู่ในกลุ่ม Consumer Discretionary ที่ไม่ใช่กลุ่มหลักในสภาวะตลาดหมุนเวียน (Rotation) และพื้นฐานการเติบโตยังอ่อนแอ จึงให้คะแนนในระดับ BUY โดยเน้นการเข้าซื้อในขนาดพอร์ตที่ลดลง (0.5x) เพื่อควบคุมความเสี่ยงหากตลาดยังคงผันผวน",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 351.69,
+        "stop_loss": 340.49,
+        "target_4w": 372.79,
+        "est_return_pct": 6.0,
+        "risk_pct": 3.18,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 22,
+        "position_value_usd": 7737.18
+      }
+    },
+    {
+      "symbol": "NEE",
+      "sector": "Utilities",
+      "subindustry": "Multi-Utilities",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 32.9,
+      "technicals": {
+        "price": 85.73,
+        "pct_change_1d": 0.86,
+        "ema9": 84.66,
+        "ema20": 84.07,
+        "ema50": 82.8,
+        "ema200": 83.69,
+        "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+        "ema20_slope_5d_pct": 0.69,
+        "rsi14": 62.2,
+        "rvol": 1.06,
+        "dollar_volume_m": 1044.59,
+        "drawdown_from_52w_high_pct": -11.24,
+        "prior_60d_high": 89.38,
+        "dist_to_60d_high_pct": -4.09,
+        "higher_low_base": true,
+        "accum_ratio_10d": 2.06,
+        "rs_5d_vs_spy": 0.53,
+        "rs_10d_vs_spy": 1.32,
+        "swing_low_10d": 82.34,
+        "suggested_stop": 81.92,
+        "dist_to_stop_pct": 4.65,
+        "pullback_entry_zone": 84.07
+      },
+      "fundamentals": {
+        "fcf_b": -21.21,
+        "rev_growth_pct": 1.6,
+        "gross_margin_pct": 60.2,
+        "trailing_pe": 15.3,
+        "forward_pe": 19.6,
+        "analyst_target_mean": 94.31,
+        "analyst_upside_pct": 10.0
+      },
+      "news": [
+        {
+          "title": "Bloom Energy Will Reach $7B in Annual Sales First—Even as NextEra Energy Holds a ~$127B Size Edge",
+          "summary": "One company sells fuel cells that bypass the grid, the other runs the grid itself, and both want the same AI data center customers. Strong growth sits on one side, but a worrying cash flow signal makes the race less obvious than it looks.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "NextEra Energy (NEE) Is Back In Focus On Nuclear Restart And Valuation Debate",
+          "summary": "Why NextEra Energy Is Back in Focus NextEra Energy (NEE) is back on investor watchlists after outlining plans to restart the 615 MW Duane Arnold nuclear plant by early 2029, supported by federally guaranteed financing. NextEra Energy’s Duane Arnold restart plan lands alongside its pending Dominion Energy merger and continued grid and renewables build out, and the stock’s year to date share price return of 5.03% sits against a 3.36% total sharehol",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Dominion and NextEra make final pitch on merger to Virginia regulators",
+          "summary": "Dominion CEO Bob Blue said the companies have agreed to 50 out of 57 of the conditions proposed by SCC staff but reject a majority-independent board. That “overshoots the mark,” he said.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "How Is NextEra Energy’s Stock Performance Compared to Other Regulated Utilities Stocks",
+          "summary": "NextEra Energy has outperformed its peers over the past year, supported by earnings resilience, while analysts remain moderately bullish on its prospects.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "How Many Shares of NextEra Energy, AEP or Xcel Energy Pay $1,000 a Month in Dividends?",
+          "summary": "Key TakeawaysAt today’s prices, $1,000 a month in dividends takes about $394,900 of American Electric Power, about $409,500 of NextEra Energy, or about $412,600 of Xcel Energy. All three utilities pay out about 60% of their normalized earnings, and each expects its earnings to grow faster than its dividend over the next few years.",
+          "publisher": "Yahoo RSS"
+        }
+      ],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "BUY",
+        "size_multiplier": 0.5,
+        "recommended_entry": 85.73,
+        "recommended_stop": 81.92,
+        "target_4w": 90.87,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Technical structure shows a healthy Short Bull Stack (Price > EMA20 > EMA50) with strong Relative Strength (RS 10d vs SPY = 1.32)",
+          "Positive catalysts from nuclear restart plans and merger progress provide fundamental support despite negative FCF"
+        ],
+        "key_risks": [
+          "Sector (Utilities) is not in the favored rotation list (IT, Energy, Industrials) during current CAUTION_ROTATION regime",
+          "Negative Free Cash Flow (-21.21B) creates a fundamental headwind compared to high-growth peers"
+        ],
+        "reasoning_th": "หุ้น NEE มีกราฟเทคนิคที่แข็งแกร่งในรูปแบบ Short Bull Stack และ Relative Strength สูงกว่าตลาดอย่างชัดเจน พร้อมมีข่าวบวกเรื่องการ restart โรงไฟฟ้านิวเคลียร์และการควบรวมกิจการที่สนับสนุนราคา แม้กลุ่ม Utilities จะไม่ใช่กลุ่มหลักในสภาวะตลาดหมุนเวียน (Rotation) และ FCF เป็นลบ แต่การมีฐานราคาที่สูงกว่า EMA20 และระยะห่างจากจุด Stop Loss ที่เหมาะสม (4.65%) ทำให้เป็นโอกาสในการเข้าซื้อแบบควบคุมความเสี่ยงด้วยขนาดพอร์ตที่ลดลงตามคำแนะนำของตลาด",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 85.73,
+        "stop_loss": 81.92,
+        "target_4w": 90.87,
+        "est_return_pct": 6.0,
+        "risk_pct": 4.44,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 65,
+        "position_value_usd": 5572.45
+      }
+    },
+    {
+      "symbol": "NXPI",
+      "sector": "Information Technology",
+      "subindustry": "Semiconductors",
+      "strategy_tags": [
+        "CORE_WATCHLIST"
+      ],
+      "pre_rank": 32.9,
+      "technicals": {
+        "price": 270.27,
+        "pct_change_1d": 4.86,
+        "ema9": 254.97,
+        "ema20": 253.01,
+        "ema50": 248.22,
+        "ema200": 244.28,
+        "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+        "ema20_slope_5d_pct": 0.32,
+        "rsi14": 59.4,
+        "rvol": 1.01,
+        "dollar_volume_m": 1493.76,
+        "drawdown_from_52w_high_pct": -19.87,
+        "prior_60d_high": 274.21,
+        "dist_to_60d_high_pct": -1.44,
+        "higher_low_base": true,
+        "accum_ratio_10d": 0.65,
+        "rs_5d_vs_spy": 3.24,
+        "rs_10d_vs_spy": 6.45,
+        "swing_low_10d": 227.09,
+        "suggested_stop": 225.95,
+        "dist_to_stop_pct": 19.61,
+        "pullback_entry_zone": 263.51
+      },
+      "fundamentals": {
+        "fund_pass": true,
+        "fcf_b": 4.09,
+        "rev_growth_pct": 19.3,
+        "gross_margin_pct": 56.5,
+        "forward_pe": 14.7,
+        "target_mean": 302.21,
+        "analyst_upside_pct": 11.8
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 263.51,
+        "recommended_stop": 225.95,
+        "target_4w": 286.49,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with strong sector inflow in Semiconductors",
+          "Solid fundamentals with 19.3% revenue growth and attractive forward P/E of 14.7"
+        ],
+        "key_risks": [
+          "Price is currently extended near 60-day high with dist_to_stop_pct at 19.61% (poor immediate risk/reward)",
+          "Macro regime is CAUTION_ROTATION requiring reduced position sizing despite sector strength"
+        ],
+        "reasoning_th": "หุ้น NXPI มีพื้นฐานแข็งแกร่งและอยู่ในเทรนด์ขาขึ้นเต็มรูปแบบ (Full Bull Stack) พร้อมกระแสเงินไหลเข้ากลุ่มเทคโนโลยีที่ชัดเจน แต่ราคาปัจจุบัน (270.27) อยู่ใกล้จุดสูงสุด 60 วันและห่างจากจุดตัดขาดทุนมากเกินไป (19.61%) ทำให้ความเสี่ยงต่อผลตอบแทนในระยะสั้นไม่เหมาะสม การรอซื้อเมื่อราคาย่อตัวลงมาใกล้โซน 263.51 จะช่วยปรับปรุง Risk/Reward ให้ดีขึ้นในสภาวะตลาดที่ผันผวนแบบหมุนเวียน",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 263.51,
+        "stop_loss": 225.95,
+        "target_4w": 286.49,
+        "est_return_pct": 8.72,
+        "risk_pct": 14.25,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 6,
+        "position_value_usd": 1581.06
+      }
+    },
+    {
+      "symbol": "LHX",
+      "sector": "Industrials",
+      "subindustry": "Aerospace & Defense",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 32.6,
+      "technicals": {
+        "price": 267.92,
+        "pct_change_1d": 0.19,
+        "ema9": 263.39,
+        "ema20": 262.33,
+        "ema50": 260.34,
+        "ema200": 278.33,
+        "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+        "ema20_slope_5d_pct": 0.61,
+        "rsi14": 56.8,
+        "rvol": 0.53,
+        "dollar_volume_m": 414.58,
+        "drawdown_from_52w_high_pct": -28.48,
+        "prior_60d_high": 283.71,
+        "dist_to_60d_high_pct": -5.57,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.31,
+        "rs_5d_vs_spy": 2.82,
+        "rs_10d_vs_spy": 2.48,
+        "swing_low_10d": 249.21,
+        "suggested_stop": 247.96,
+        "dist_to_stop_pct": 8.05,
+        "pullback_entry_zone": 262.33
+      },
+      "fundamentals": {
+        "fund_pass": true,
+        "fcf_b": 3.43,
+        "rev_growth_pct": 7.1,
+        "gross_margin_pct": 25.6,
+        "forward_pe": 19.6,
+        "target_mean": 332.86,
+        "analyst_upside_pct": 24.2
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 262.33,
+        "recommended_stop": 247.96,
+        "target_4w": 284.0,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Industrials sector showing STRONG_INFLOW with 83% of stocks above EMA20",
+          "Strong Relative Strength (RS) vs SPY (+2.82% in 5d) and healthy bullish EMA stack"
+        ],
+        "key_risks": [
+          "Current price is extended above EMA20, increasing risk of immediate mean reversion",
+          "Macro regime is CAUTION_ROTATION requiring reduced position sizing"
+        ],
+        "reasoning_th": "หุ้น LHX มีพื้นฐานแข็งแกร่งและอยู่ในกลุ่มอุตสาหกรรมที่เงินไหลเข้าแรง (STRONG_INFLOW) พร้อม Relative Strength ที่เหนือกว่าตลาดอย่างชัดเจน แต่เนื่องจากราคาปัจจุบัน (267.92) แยกตัวจากเส้น EMA20 (262.33) ไปพอสมควร ทำให้ Risk/Reward ไม่เหมาะสมในการเข้าซื้อทันทีในสภาวะตลาดผันผวน (CAUTION_ROTATION) จึงแนะนำให้รอจังหวะย่อตัวกลับเข้ามาใกล้โซน 262.33 เพื่อเข้าซื้อในจุดที่ปลอดภัยกว่า โดยยังคงเป้าหมายกำไร 5% ภายใน 4 สัปดาห์ไว้ได้หากกราฟยืนยันการกลับตัว",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 262.33,
+        "stop_loss": 247.96,
+        "target_4w": 284.0,
+        "est_return_pct": 8.26,
+        "risk_pct": 5.48,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 17,
+        "position_value_usd": 4459.61
+      }
+    },
+    {
+      "symbol": "PYPL",
+      "sector": "Financials",
+      "subindustry": "Transaction & Payment Processing Services",
+      "strategy_tags": [
+        "CORE_WATCHLIST"
+      ],
+      "pre_rank": 32.3,
+      "technicals": {
+        "price": 59.64,
+        "pct_change_1d": 0.81,
+        "ema9": 58.08,
+        "ema20": 57.77,
+        "ema50": 56.9,
+        "ema200": 54.22,
+        "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+        "ema20_slope_5d_pct": 0.88,
+        "rsi14": 58.0,
+        "rvol": 0.86,
+        "dollar_volume_m": 564.05,
+        "drawdown_from_52w_high_pct": -5.89,
+        "prior_60d_high": 60.87,
+        "dist_to_60d_high_pct": -2.02,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.69,
+        "rs_5d_vs_spy": 5.64,
+        "rs_10d_vs_spy": 1.5,
+        "swing_low_10d": 53.1,
+        "suggested_stop": 52.83,
+        "dist_to_stop_pct": 12.89,
+        "pullback_entry_zone": 58.15
+      },
+      "fundamentals": {
+        "fund_pass": false,
+        "fcf_b": 4.49,
+        "rev_growth_pct": 2.0,
+        "gross_margin_pct": 40.5,
+        "forward_pe": 10.1,
+        "target_mean": 57.18,
+        "analyst_upside_pct": -4.1
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 72,
+        "decision": "BUY",
+        "size_multiplier": 0.5,
+        "recommended_entry": 59.64,
+        "recommended_stop": 52.83,
+        "target_4w": 63.22,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with strong Relative Strength (+5.64% vs SPY in 5d)",
+          "Deep value fundamentals with Forward PE of 10.1 and positive FCF, offering a safety margin despite analyst price target lag"
+        ],
+        "key_risks": [
+          "Sector (Financials) showing NEUTRAL money flow and negative relative strength (-1.23%) compared to favored Tech/Energy sectors",
+          "Analyst consensus target (57.18) is below current price, indicating potential lack of institutional upside catalyst"
+        ],
+        "reasoning_th": "หุ้น PYPL มีกราฟเทคนิคที่แข็งแกร่งมากด้วย Full Bull Stack และ Relative Strength ที่สูงกว่าตลาดอย่างชัดเจน แม้กลุ่ม Financials จะไม่ได้เป็นกลุ่มหลักที่เงินไหลเข้าในสภาวะ Rotation นี้ แต่พื้นฐานที่ราคาถูก (Forward PE 10.1) และกระแสเงินสดบวก ช่วยรองรับความเสี่ยงได้ดี การเข้าซื้อในขนาดพอร์ตที่ลดลง (0.5x) ตามสภาวะตลาด CAUTION_ROTATION จึงเหมาะสมเพื่อเก็งกำไรการทดสอบจุดสูงสุด 60.87 ดอลลาร์",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 59.64,
+        "stop_loss": 52.83,
+        "target_4w": 63.22,
+        "est_return_pct": 6.0,
+        "risk_pct": 11.42,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 36,
+        "position_value_usd": 2147.04
+      }
+    },
+    {
+      "symbol": "MRNA",
+      "sector": "Health Care",
+      "subindustry": "Biotechnology",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 48.6,
+      "technicals": {
+        "price": 238.53,
+        "pct_change_1d": -2.16,
+        "ema9": 226.94,
+        "ema20": 224.15,
+        "ema50": 207.17,
+        "ema200": 127.88,
+        "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+        "ema20_slope_5d_pct": 2.56,
+        "rsi14": 56.4,
+        "rvol": 0.73,
+        "dollar_volume_m": 2534.47,
+        "drawdown_from_52w_high_pct": -15.05,
+        "prior_60d_high": 280.8,
+        "dist_to_60d_high_pct": -15.05,
+        "higher_low_base": true,
+        "accum_ratio_10d": 1.7,
+        "rs_5d_vs_spy": 10.15,
+        "rs_10d_vs_spy": 10.93,
+        "swing_low_10d": 189.98,
+        "suggested_stop": 189.03,
+        "dist_to_stop_pct": 26.19,
+        "pullback_entry_zone": 232.57
+      },
+      "fundamentals": {
+        "fcf_b": -0.58,
+        "rev_growth_pct": 29.2,
+        "gross_margin_pct": -42.0,
+        "trailing_pe": null,
+        "forward_pe": -56.9,
+        "analyst_target_mean": 163.74,
+        "analyst_upside_pct": -31.4
+      },
+      "news": [],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 68,
+        "decision": "WAIT_PULLBACK",
+        "size_multiplier": 0.5,
+        "recommended_entry": 232.57,
+        "recommended_stop": 189.03,
+        "target_4w": 252.84,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Strong Relative Strength (RS vs SPY > 10%) and Full Bull Stack technical structure despite sector weakness",
+          "Higher low base formation with healthy accumulation ratio (1.7) indicating institutional support"
+        ],
+        "key_risks": [
+          "Sector (Health Care) is in OUTFLOW and underperforming the broader market rotation",
+          "Fundamentals are weak (Negative FCF, Negative Gross Margin) and Analyst targets are significantly below current price"
+        ],
+        "reasoning_th": "แม้กราฟเทคนิคจะแสดงสัญญาณขาขึ้นที่แข็งแกร่ง (Full Bull Stack) และมีความแข็งแกร่งสัมพัทธ์ (RS) สูงกว่าตลาดอย่างชัดเจน แต่การที่ราคาปัจจุบันอยู่ห่างจากจุดตัดขาดทุน (Stop Loss) เกิน 26% ทำให้ความเสี่ยงต่อผลตอบแทน (Risk/Reward) ไม่เหมาะสมสำหรับการเข้าซื้อทันทีในสภาวะตลาดผันผวน (CAUTION_ROTATION) ที่กลุ่มสุขภาพอ่อนแอ จึงแนะนำให้รอจังหวะย่อตัวเข้าสู่โซน 232.57 เพื่อลดความเสี่ยงและเพิ่มโอกาสทำกำไรตามเป้าหมาย 5% ใน 4 สัปดาห์",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 232.57,
+        "stop_loss": 189.03,
+        "target_4w": 252.84,
+        "est_return_pct": 8.72,
+        "risk_pct": 18.72,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 5,
+        "position_value_usd": 1162.85
+      }
+    },
+    {
+      "symbol": "ARE",
+      "sector": "Real Estate",
+      "subindustry": "Office REITs",
+      "strategy_tags": [
+        "STRUCTURAL_REVERSAL"
+      ],
+      "pre_rank": 32.9,
+      "technicals": {
+        "price": 43.95,
+        "pct_change_1d": 2.02,
+        "ema9": 42.97,
+        "ema20": 43.09,
+        "ema50": 44.4,
+        "ema200": 47.21,
+        "ema_stack": "RECLAIMING_EMA20 (Price > EMA20, EMA20 rising)",
+        "ema20_slope_5d_pct": 0.13,
+        "rsi14": 52.8,
+        "rvol": 1.15,
+        "dollar_volume_m": 85.97,
+        "drawdown_from_52w_high_pct": -23.17,
+        "prior_60d_high": 56.43,
+        "dist_to_60d_high_pct": -22.11,
+        "higher_low_base": true,
+        "accum_ratio_10d": 3.6,
+        "rs_5d_vs_spy": 3.25,
+        "rs_10d_vs_spy": 1.09,
+        "swing_low_10d": 40.11,
+        "suggested_stop": 39.91,
+        "dist_to_stop_pct": 10.12,
+        "pullback_entry_zone": 43.09
+      },
+      "fundamentals": {
+        "fcf_b": 1.29,
+        "rev_growth_pct": -10.8,
+        "gross_margin_pct": 67.7,
+        "trailing_pe": null,
+        "forward_pe": -46.8,
+        "analyst_target_mean": 47.07,
+        "analyst_upside_pct": 7.1
+      },
+      "news": [
+        {
+          "title": "Alexandria Real Estate Equities (ARE) Up 2.8% Since Last Earnings Report: Can It Continue?",
+          "summary": "Alexandria Real Estate Equities (ARE) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Are Wall Street Analysts Predicting Alexandria Real Estate Equities Stock Will Climb or Sink?",
+          "summary": "Alexandria Real Estate Equities has notably underperformed the broader market over the past year, and analysts are cautious about the stock’s prospects.",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Why BofA Is Wary of Alexandria (ARE) Through 2027",
+          "summary": "We just published a list of the Sell Alert: 10 Stocks Analysts Downgraded on Friday and Alexandria Real Estate Equities (NYSE:ARE) ranked 6th on this list. Wall Street closed a choppy week with the S&amp;P 500 down 0.4% at 7,561.67 and the Nasdaq Composite off 0.91% at 25,136.27 on November 13. The Dow Jones Industrial […]",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Alexandria Real Estate Equities, Inc. Announces Dual Listing on NYSE Texas, Reinforcing Its Strategic Commitment to Texas",
+          "summary": "Alexandria Real Estate Equities, Inc. (NYSE: ARE), the first, preeminent, longest-tenured and pioneering owner, operator and developer of collaborative Megacampus™ ecosystems in AAA life science and advanced technology innovation cluster locations, today announced the dual listing of its common stock on NYSE Texas, Inc. (NYSE Texas), the fully electronic equities exchange headquartered in Dallas, effective November 17, 2026. Alexandria will maint",
+          "publisher": "Yahoo RSS"
+        },
+        {
+          "title": "Alexandria Real Estate Equities Facing Increasing Earnings Headwinds, BofA Says",
+          "summary": "Alexandria Real Estate Equities (ARE) will likely see growing earnings headwinds in 2027 and 2028 as",
+          "publisher": "Yahoo RSS"
+        }
+      ],
+      "history_days": 0,
+      "ai_decision": {
+        "ai_score": 62,
+        "decision": "WATCH",
+        "size_multiplier": 0.5,
+        "recommended_entry": 43.95,
+        "recommended_stop": 39.91,
+        "target_4w": 46.59,
+        "confidence_4w_5pct": "MEDIUM",
+        "key_strengths": [
+          "Relative Strength (RS) vs SPY is positive (+3.25% in 5d) despite sector weakness, showing early accumulation.",
+          "Price has reclaimed EMA20 with a higher low base structure forming."
+        ],
+        "key_risks": [
+          "Sector (Real Estate) is out of favor with negative money flow and weak breadth.",
+          "Fundamentals show revenue decline (-10.8%) and negative forward P/E, with analyst downgrades (BofA) creating headwinds."
+        ],
+        "reasoning_th": "แม้ ARE จะแสดง Relative Strength ที่ดีกว่าตลาดและกราฟเริ่มกลับตัวเหนือ EMA20 แต่พื้นฐานที่อ่อนแอ (รายได้ลดลง, P/E ติดลบ) และกระแสเงินในกลุ่มอสังหาริมทรัพย์ที่เป็นลบ ทำให้ความเสี่ยงสูงเกินไปสำหรับการเข้าซื้อทันทีในสภาวะตลาดที่หมุนเวียน (Rotation) ควรเฝ้าระวังการย่อตัวกลับเข้าโซน 43.09 เพื่อหาจุดเข้าที่ปลอดภัยกว่าแทนการไล่ราคา",
+        "ai_status": "OK"
+      },
+      "trade_plan": {
+        "entry": 43.95,
+        "stop_loss": 39.91,
+        "target_4w": 46.59,
+        "est_return_pct": 6.01,
+        "risk_pct": 9.19,
+        "size_multiplier": 0.5,
+        "effective_risk_usd": 250.0,
+        "recommended_shares": 61,
+        "position_value_usd": 2680.95
+      }
+    }
+  ],
+  "bearish_exit_warnings": [
+    {
+      "symbol": "WSM",
+      "sector": "Consumer Discretionary",
+      "price": 199.72,
+      "ema20": 229.9,
+      "ema50": 236.85,
+      "rvol": 1.46,
+      "rs_10d_vs_spy": -20.64,
+      "pct_change_1d": -3.37
+    },
+    {
+      "symbol": "CNC",
+      "sector": "Health Care",
+      "price": 63.83,
+      "ema20": 67.16,
+      "ema50": 67.25,
+      "rvol": 1.28,
+      "rs_10d_vs_spy": -14.51,
+      "pct_change_1d": -4.09
+    },
+    {
+      "symbol": "WDAY",
+      "sector": "Information Technology",
+      "price": 173.2,
+      "ema20": 184.11,
+      "ema50": 187.17,
+      "rvol": 1.42,
+      "rs_10d_vs_spy": -10.63,
+      "pct_change_1d": -2.48
+    },
+    {
+      "symbol": "PM",
+      "sector": "Consumer Staples",
+      "price": 179.74,
+      "ema20": 190.31,
+      "ema50": 192.96,
+      "rvol": 1.43,
+      "rs_10d_vs_spy": -8.19,
+      "pct_change_1d": -1.76
+    },
+    {
+      "symbol": "MSFT",
+      "sector": "Information Technology",
+      "price": 475.46,
+      "ema20": 503.9,
+      "ema50": 507.5,
+      "rvol": 1.16,
+      "rs_10d_vs_spy": -7.91,
+      "pct_change_1d": -2.41
+    },
+    {
+      "symbol": "LYB",
+      "sector": "Materials",
+      "price": 56.97,
+      "ema20": 58.75,
+      "ema50": 60.27,
+      "rvol": 1.22,
+      "rs_10d_vs_spy": -6.38,
+      "pct_change_1d": -0.71
+    },
+    {
+      "symbol": "COO",
+      "sector": "Health Care",
+      "price": 58.7,
+      "ema20": 60.92,
+      "ema50": 61.13,
+      "rvol": 1.45,
+      "rs_10d_vs_spy": -5.02,
+      "pct_change_1d": -3.49
+    },
+    {
+      "symbol": "GL",
+      "sector": "Financials",
+      "price": 151.5,
+      "ema20": 157.11,
+      "ema50": 161.38,
+      "rvol": 1.63,
+      "rs_10d_vs_spy": -4.83,
+      "pct_change_1d": -2.05
+    },
+    {
+      "symbol": "LVS",
+      "sector": "Consumer Discretionary",
+      "price": 37.86,
+      "ema20": 39.18,
+      "ema50": 39.43,
+      "rvol": 1.21,
+      "rs_10d_vs_spy": -4.8,
+      "pct_change_1d": -2.35
+    },
+    {
+      "symbol": "TFC",
+      "sector": "Financials",
+      "price": 47.19,
+      "ema20": 47.99,
+      "ema50": 48.11,
+      "rvol": 1.24,
+      "rs_10d_vs_spy": -4.7,
+      "pct_change_1d": -1.38
+    },
+    {
+      "symbol": "CFG",
+      "sector": "Financials",
+      "price": 61.36,
+      "ema20": 62.61,
+      "ema50": 63.99,
+      "rvol": 1.35,
+      "rs_10d_vs_spy": -4.66,
+      "pct_change_1d": -1.18
+    },
+    {
+      "symbol": "ROST",
+      "sector": "Consumer Discretionary",
+      "price": 212.78,
+      "ema20": 224.69,
+      "ema50": 228.55,
+      "rvol": 1.2,
+      "rs_10d_vs_spy": -4.46,
+      "pct_change_1d": -1.72
+    },
+    {
+      "symbol": "RF",
+      "sector": "Financials",
+      "price": 27.06,
+      "ema20": 27.6,
+      "ema50": 27.89,
+      "rvol": 1.22,
+      "rs_10d_vs_spy": -4.23,
+      "pct_change_1d": -1.38
+    },
+    {
+      "symbol": "MTB",
+      "sector": "Financials",
+      "price": 209.81,
+      "ema20": 214.31,
+      "ema50": 218.35,
+      "rvol": 1.19,
+      "rs_10d_vs_spy": -3.61,
+      "pct_change_1d": -1.18
+    },
+    {
+      "symbol": "IP",
+      "sector": "Materials",
+      "price": 32.24,
+      "ema20": 32.7,
+      "ema50": 33.5,
+      "rvol": 1.39,
+      "rs_10d_vs_spy": -2.83,
+      "pct_change_1d": -3.47
+    },
+    {
+      "symbol": "IBKR",
+      "sector": "Financials",
+      "price": 76.0,
+      "ema20": 77.5,
+      "ema50": 80.93,
+      "rvol": 1.17,
+      "rs_10d_vs_spy": -2.79,
+      "pct_change_1d": -3.68
+    },
+    {
+      "symbol": "MRK",
+      "sector": "Health Care",
+      "price": 141.1,
+      "ema20": 142.0,
+      "ema50": 142.88,
+      "rvol": 1.29,
+      "rs_10d_vs_spy": -2.2,
+      "pct_change_1d": -0.75
+    },
+    {
+      "symbol": "LII",
+      "sector": "Industrials",
+      "price": 337.46,
+      "ema20": 346.09,
+      "ema50": 359.25,
+      "rvol": 1.75,
+      "rs_10d_vs_spy": 0.75,
+      "pct_change_1d": -3.33
+    },
+    {
+      "symbol": "CARR",
+      "sector": "Industrials",
+      "price": 53.37,
+      "ema20": 53.43,
+      "ema50": 54.81,
+      "rvol": 1.25,
+      "rs_10d_vs_spy": 3.41,
+      "pct_change_1d": -2.07
+    }
+  ]
+}

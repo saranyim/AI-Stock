@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 293.05,
+  "recommended_stop": 271.62,
+  "target_4w": 318.59,
+  "confidence_4w_5pct": "HIGH",
+  "key_strengths": [
+    "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with 100% sector breadth green",
+    "Strong Relative Strength (RS 5d vs SPY +6.08%) and 34.9% revenue growth"
+  ],
+  "key_risks": [
+    "Current price is extended above EMA20, creating a wider stop distance (10.65%)",
+    "Macro regime is CAUTION_ROTATION requiring reduced position sizing"
+  ],
+  "reasoning_th": "หุ้น TRGP มีพื้นฐานแข็งแกร่งและอยู่ในเทรนด์ขาขึ้นเต็มรูปแบบ (Full Bull Stack) พร้อมกระแสเงินไหลเข้ากลุ่มพลังงานที่รุนแรง แต่เนื่องจากราคาปัจจุบัน (300.56) แยกตัวจากเส้น EMA20 มากเกินไป ทำให้ระยะหยุดขาดทุน (Stop Loss) กว้างเกินเกณฑ์ความเสี่ยงที่แนะนำ (10.65% > 7.5%) จึงควรรอจังหวะย่อตัวเข้าสู่โซน 293.05 เพื่อเพิ่มอัตราส่วนความเสี่ยงต่อผลตอบแทนก่อนเข้าซื้อ",
+  "ai_status": "OK"
+}

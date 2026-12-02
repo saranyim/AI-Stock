@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 263.51,
+  "recommended_stop": 225.95,
+  "target_4w": 286.49,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Full Bull Stack (Price > EMA9 > EMA20 > EMA50 > EMA200) with strong sector inflow in Semiconductors",
+    "Solid fundamentals with 19.3% revenue growth and attractive forward P/E of 14.7"
+  ],
+  "key_risks": [
+    "Price is currently extended near 60-day high with dist_to_stop_pct at 19.61% (poor immediate risk/reward)",
+    "Macro regime is CAUTION_ROTATION requiring reduced position sizing despite sector strength"
+  ],
+  "reasoning_th": "หุ้น NXPI มีพื้นฐานแข็งแกร่งและอยู่ในเทรนด์ขาขึ้นเต็มรูปแบบ (Full Bull Stack) พร้อมกระแสเงินไหลเข้ากลุ่มเทคโนโลยีที่ชัดเจน แต่ราคาปัจจุบัน (270.27) อยู่ใกล้จุดสูงสุด 60 วันและห่างจากจุดตัดขาดทุนมากเกินไป (19.61%) ทำให้ความเสี่ยงต่อผลตอบแทนในระยะสั้นไม่เหมาะสม การรอซื้อเมื่อราคาย่อตัวลงมาใกล้โซน 263.51 จะช่วยปรับปรุง Risk/Reward ให้ดีขึ้นในสภาวะตลาดที่ผันผวนแบบหมุนเวียน",
+  "ai_status": "OK"
+}

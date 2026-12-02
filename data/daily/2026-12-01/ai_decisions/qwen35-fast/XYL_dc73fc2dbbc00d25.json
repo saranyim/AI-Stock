@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "BUY",
+  "size_multiplier": 0.5,
+  "recommended_entry": 97.91,
+  "recommended_stop": 91.84,
+  "target_4w": 103.78,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Industrials sector showing STRONG_INFLOW with 83% of stocks above EMA20",
+    "Price holding above EMA9/EMA20 with higher low base structure and positive accumulation ratio"
+  ],
+  "key_risks": [
+    "Price still below EMA50 and EMA200 indicating medium-term downtrend pressure",
+    "Revenue growth negative (-3.0%) and market regime is CAUTION_ROTATION requiring smaller position size"
+  ],
+  "reasoning_th": "หุ้น XYL ได้รับแรงสนับสนุนจากกระแสเงินไหลเข้ากลุ่ม Industrials ที่แข็งแกร่งและกราฟเทคนิคที่สร้างฐาน Higher Low พร้อมยืนเหนือเส้น EMA20 ได้ดี แม้จะยังอยู่ต่ำกว่า EMA50 และพื้นฐานรายได้ที่ยังติดลบ แต่โอกาสทำกำไร 5% ใน 4 สัปดาห์มีสูงหากตลาดหมุนเวียนเข้าสู่กลุ่มวัฏจักร จึงตัดสินใจเข้าซื้อโดยปรับลดขนาดพอร์ตตามสภาวะตลาด CAUTION_ROTATION",
+  "ai_status": "OK"
+}

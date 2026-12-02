@@ -1,0 +1,24 @@
+{
+  "macro_risk_level": "MEDIUM",
+  "market_sentiment": "CAUTION",
+  "leading_sectors": [
+    "Information Technology",
+    "Communication Services",
+    "Energy"
+  ],
+  "lagging_sectors": [
+    "Consumer Discretionary",
+    "Financials",
+    "Real Estate"
+  ],
+  "macro_summary": "ตลาดอยู่ในช่วงผันผวนปานกลางจากการฟื้นตัวของธีม AI ที่ถูกกดดันด้วยข้อกังวลด้านธรรมาภิบาลของ Nvidia และความเสี่ยงด้านภูมิรัฐศาสตร์ที่ดันราคาพลังงานขึ้นสูง ขณะที่นักลงทุนรอความชัดเจนจากนโยบายการเงินและผลการเลือกตั้ง",
+  "source_counts": {
+    "Yahoo Finance": 6,
+    "Fed Policy": 6,
+    "Seeking Alpha": 6,
+    "CoinDesk": 6,
+    "OilPrice": 6,
+    "Zacks": 0
+  },
+  "total_articles": 30
+}

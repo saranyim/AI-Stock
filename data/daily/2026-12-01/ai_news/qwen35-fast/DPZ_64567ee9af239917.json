@@ -1,0 +1,10 @@
+{
+  "symbol": "DPZ",
+  "risk": "PASS",
+  "sentiment": "NEUTRAL",
+  "impact_window": "UNKNOWN",
+  "catalyst_score": 0,
+  "red_flag": false,
+  "reason": "ไม่พบข่าวลบรายบริษัทในช่วงล่าสุด (ใช้สัญญาณเทคนิคและพื้นฐานเป็นหลัก)",
+  "ai_status": "NO_NEWS"
+}

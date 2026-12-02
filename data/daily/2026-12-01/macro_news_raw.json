@@ -1,0 +1,137 @@
+{
+  "source_counts": {
+    "Yahoo Finance": 5,
+    "Fed Policy": 5,
+    "Seeking Alpha": 5,
+    "CoinDesk": 5,
+    "OilPrice": 5,
+    "Zacks": 0
+  },
+  "articles": [
+    {
+      "source": "Yahoo Finance",
+      "title": "Is Jensen Huang Nvidia's biggest risk?",
+      "summary": "Wall Street just lived through its worst November since 2008. The Market Hang crew digs into why Nvidia's Jensen Huang saga is really a governance problem every investor should check their own portfolio for, whether a Santa Claus rally can save December, whether Trump accounts ar"
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade — AMD, NVDA, TSLA, CBRS In Focus",
+      "summary": "Nvidia CEO Jensen Huang told lawmakers he doesn’t believe he gave sensitive information to an alleged Chinese spy."
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "Nasdaq Correction: 1 Growth ETF I'd Buy With $1,000 Right Now",
+      "summary": "The Invesco QQQ Trust is about 15% off its high. History says that has usually been a good entry point, with one big exception."
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "Exchange-Traded Funds, US Equities Rise After Midday",
+      "summary": "Broad Market Indicators Broad-market exchange-traded funds IWM and IVV rose. Actively traded I"
+    },
+    {
+      "source": "Yahoo Finance",
+      "title": "With the Nasdaq in a Correction, This Tech ETF Is the One I'd Buy Now",
+      "summary": "The Nasdaq-100 Index is in a correction, but that slump invites opportunity with the Vanguard Information Technology ETF."
+    },
+    {
+      "source": "Fed Policy",
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "summary": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow&reg; Service, the Federal Reserve’s instant payments infrastructure"
+    },
+    {
+      "source": "Fed Policy",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "summary": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans"
+    },
+    {
+      "source": "Fed Policy",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "summary": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions"
+    },
+    {
+      "source": "Fed Policy",
+      "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026"
+    },
+    {
+      "source": "Fed Policy",
+      "title": "Federal Reserve announces College Fed Challenge winners",
+      "summary": "Federal Reserve announces College Fed Challenge winners"
+    },
+    {
+      "source": "Seeking Alpha",
+      "title": "Franklin U.S. Government Securities Fund Q3 2026 Commentary",
+      "summary": ""
+    },
+    {
+      "source": "Seeking Alpha",
+      "title": "Fed's Standing Repo Operations Is Back At Work With Usage Above USD 23 Billion For 3 Days",
+      "summary": ""
+    },
+    {
+      "source": "Seeking Alpha",
+      "title": "Shimmick's Improvements Are Mostly Accrual, And The Name Remains Pricey",
+      "summary": ""
+    },
+    {
+      "source": "Seeking Alpha",
+      "title": "Pony AI Has Built A Profitable Robotaxi, Not A Profitable Business",
+      "summary": ""
+    },
+    {
+      "source": "Seeking Alpha",
+      "title": "GLOBALFOUNDRIES Inc. (GFS) Presents at 30th Annual UBS Global Technology and AI Conference Transcript",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Hedge funds have dumped their bitcoin shorts and its not necessarily bullish",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+      "summary": ""
+    },
+    {
+      "source": "CoinDesk",
+      "title": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+      "summary": ""
+    },
+    {
+      "source": "OilPrice",
+      "title": "Oil Prices Climb as Iran Intensifies Threats to Gulf Oil Exports",
+      "summary": "Crude oil prices extended a climb that began earlier this week as tankers keep hitting mines set in the Strait of Hormuz by Iran every day. Per the latest update from Tehran, three tankers struck mines on Tuesday. At the time of writing, Brent crude was trading at $95.03 per barr"
+    },
+    {
+      "source": "OilPrice",
+      "title": "Legendary Investor Warren Buffett Dies at 96",
+      "summary": "Billionaire investor and philanthropist Warren Buffett died Tuesday aged 96, leaving a legacy of simple yet effective investment strategies focusing on realities and due diligence instead of hopes and expectations—an approach called value investing. Through his investment vehicle"
+    },
+    {
+      "source": "OilPrice",
+      "title": "Argentina’s $51 Billion LNG Gamble Is a Bet on Asian Demand",
+      "summary": "Argentina’s YPF this week announced a decision to move forward with a liquefied natural gas export project that would cost over $50 billion and produce 12 million tons of LNG annually. The decision comes amid a continuing squeeze in global liquefied gas supply caused by the war i"
+    },
+    {
+      "source": "OilPrice",
+      "title": "LNG Glut Is Coming, But Not For A Few Years",
+      "summary": "It’s been a difficult year for global LNG buyers who have had to contend with disrupted term supplies at the Strait of Hormuz and soaring spot prices in tightening markets. Things will likely get worse before they get better, as gas importers, consumers, and industry in Europe wi"
+    },
+    {
+      "source": "OilPrice",
+      "title": "Ford to End German Carmaking: “The Most Expensive Place to Build a Car”",
+      "summary": "Ford Motor Company (NYSE: F) is ending nearly a century of car manufacturing in Germany, dealing another blow to Europe's largest economy as its automotive industry struggles with soaring production costs, intensifying Chinese competition, and a costly transition to electric vehi"
+    }
+  ]
+}

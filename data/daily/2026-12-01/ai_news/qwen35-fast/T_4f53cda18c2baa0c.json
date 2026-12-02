@@ -1,0 +1,10 @@
+{
+  "symbol": "T",
+  "risk": "PASS",
+  "sentiment": "NEUTRAL",
+  "impact_window": "UNKNOWN",
+  "catalyst_score": 0,
+  "red_flag": false,
+  "reason": "No recent company news was available in the snapshot.",
+  "ai_status": "NO_NEWS"
+}

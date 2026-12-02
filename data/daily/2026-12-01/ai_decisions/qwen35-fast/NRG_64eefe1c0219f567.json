@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 98.99,
+  "recommended_stop": 86.32,
+  "target_4w": 107.62,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Relative Strength (RS) สูงมากเมื่อเทียบกับ SPY (10 วัน +8.14%) และมีการสะสมหุ้น (Accumulation Ratio > 1.25)",
+    "พื้นฐานแข็งแกร่งด้วย Forward PE เพียง 10.5 และเป้าหมายราคาของนักวิเคราะห์ชี้ upside 52% พร้อม FCF บวก"
+  ],
+  "key_risks": [
+    "ราคาปัจจุบัน (101.53) แยกตัวจาก EMA20 (94.86) มากเกินไป ทำให้ Risk/Reward ไม่เหมาะสมหากเข้าซื้อทันที",
+    "ระยะห่างจากจุด Stop Loss (17.62%) สูงเกินเกณฑ์ความเสี่ยงที่ต้องการ (<=7.5%) สำหรับกลยุทธ์ Swing Trade"
+  ],
+  "reasoning_th": "หุ้น NRG แสดงสัญญาณ Structural Reversal ที่แข็งแกร่งด้วย Relative Strength สูงและพื้นฐานที่ดี แต่ราคาปัจจุบันพุ่งขึ้น 5.65% ใน 1 วัน ทำให้ระยะห่างจากเส้น EMA20 และจุดเข้าซื้อที่เหมาะสม (Pullback Zone) มากเกินไป การเข้าซื้อทันทีมีความเสี่ยงด้าน Risk/Reward ที่ไม่สมดุล จึงแนะนำให้รอจังหวะย่อตัวมาใกล้ 98.99 ก่อนเข้าซื้อ โดยปรับขนาดพอร์ตตามสภาวะตลาด CAUTION_ROTATION",
+  "ai_status": "OK"
+}

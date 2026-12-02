@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "BUY",
+  "size_multiplier": 0.5,
+  "recommended_entry": 38.61,
+  "recommended_stop": 37.09,
+  "target_4w": 40.93,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Technical structure shows a healthy Short Bull Stack (Price > EMA20 > EMA50) with strong Relative Strength vs SPY over 10 days (+2.5%)",
+    "Defined risk profile with stop loss only 4.1% away, offering favorable risk/reward ratio for a swing trade"
+  ],
+  "key_risks": [
+    "Fundamental headwinds: Analyst target price implies downside (-3.2%) and FCF is negligible",
+    "Sector rotation risk: Consumer Discretionary is not a favored sector in the current CAUTION_ROTATION regime"
+  ],
+  "reasoning_th": "หุ้น TSCO มีโครงสร้างทางเทคนิคที่แข็งแกร่งในรูปแบบ Short Bull Stack และแสดง Relative Strength ที่ดีกว่าตลาด (SPY) อย่างชัดเจน แม้พื้นฐานจะอ่อนแอและกลุ่ม Consumer Discretionary ไม่ใช่กลุ่มหลักในสภาวะตลาดหมุนเวียนปัจจุบัน แต่จุดเข้าซื้อที่มีระยะห่างจากจุดตัดขาดทุนเพียง 4.1% ทำให้สามารถทำกำไรได้หากกราฟทดสอบแนวรับ EMA20 แล้วดีดตัวกลับ โดยแนะนำให้ใช้ขนาดพอร์ตลดลงตามคำแนะนำของระบบเพื่อจัดการความเสี่ยง",
+  "ai_status": "OK"
+}

@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 319.67,
+  "recommended_stop": 297.5,
+  "target_4w": 347.54,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Strong Relative Strength (RS 10d vs SPY +6.7%) and Full Bull Stack technical setup",
+    "Sector Money Flow is STRONG_INFLOW with upcoming .web domain catalyst on Dec 10"
+  ],
+  "key_risks": [
+    "Price is extended above EMA20 with RSI at 71.8, increasing short-term pullback risk",
+    "Fundamental check failed (fund_pass: false) and some analyst concerns on valuation"
+  ],
+  "reasoning_th": "หุ้น VRSN มีพื้นฐานทางเทคนิคที่แข็งแกร่งมากด้วยกราฟ Full Bull Stack และ Relative Strength ที่สูงกว่าตลาดอย่างชัดเจน พร้อมมีข่าวบวกเรื่อง .web domain ที่จะเกิดขึ้นในวันที่ 10 ธันวาคม ซึ่งสอดคล้องกับกระแสเงินไหลเข้ากลุ่มเทคโนโลยี อย่างไรก็ตาม เนื่องจากราคาปัจจุบันอยู่สูงเกินกว่าเส้น EMA20 และ RSI สูงเกินไป (71.8) ทำให้ความเสี่ยงในการย่อตัวระยะสั้นมีสูง จึงแนะนำให้รอซื้อเมื่อราคาย่อตัวลงมาใกล้โซน 319.67 เพื่อเพิ่มอัตราส่วนความเสี่ยงต่อผลตอบแทน (Risk/Reward) ที่เหมาะสมกว่าการไล่ราคาในขณะนี้",
+  "ai_status": "OK"
+}

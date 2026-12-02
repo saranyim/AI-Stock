@@ -1,0 +1,11 @@
+{
+  "market_regime": "CAUTION_ROTATION",
+  "recommended_size_multiplier": 0.5,
+  "favored_sectors": [
+    "Information Technology",
+    "Energy",
+    "Industrials",
+    "Communication Services"
+  ],
+  "macro_brief": "ตลาดอยู่ในสภาวะผันผวนแบบหมุนเวียน (Rotation) โดยดัชนี QQQ ยังยืนเหนือเส้น EMA20 แต่ต่ำกว่า EMA50 และ EMA200 ซึ่งบ่งชี้ว่าเทรนด์ระยะสั้นเป็นขาขึ้นแต่ยังถูกกดดันจากแรงขายระยะกลาง แม้ข่าวลบเรื่อง Jensen Huang และความตึงเครียดทางภูมิรัฐศาสตร์ในอ่าวเปอร์เซียจะสร้างความไม่แน่นอน แต่เงินทุนกำลังไหลกลับเข้าสู่กลุ่มเทคโนโลยี (AI) และพลังงานที่แสดง Relative Strength สูงสุด ในขณะที่กลุ่มป้องกันตัวอย่าง Health Care และ Consumer Staples อ่อนแออย่างชัดเจน จึงเหมาะกับการเก็งกำไรในหุ้นผู้นำกลุ่มที่แข็งแกร่งด้วยขนาดพอร์ตที่ลดลง"
+}

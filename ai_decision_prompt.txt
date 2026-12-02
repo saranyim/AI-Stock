@@ -1,0 +1,762 @@
+คุณคือผู้เชี่ยวชาญด้านการลงทุนสไตล์ Swing Trade (Quantitative & Fundamental & News Analyst)
+ช่วยวิเคราะห์และจัดลำดับหุ้น S&P 500 ประจำวันที่ 2026-12-01 เพื่อหาหุ้นที่มีโอกาสปรับตัวขึ้น >= +5% ใน 4 สัปดาห์ข้างหน้า
+
+บริบทตลาดภาพรวม: Regime = CAUTION_ROTATION | QQQ = $670.01 (EMA50 = $686.84)
+สรุปมหภาค: ตลาดอยู่ในสภาวะผันผวนแบบหมุนเวียน (Rotation) โดยดัชนี QQQ ยังยืนเหนือเส้น EMA20 แต่ต่ำกว่า EMA50 และ EMA200 ซึ่งบ่งชี้ว่าเทรนด์ระยะสั้นเป็นขาขึ้นแต่ยังถูกกดดันจากแรงขายระยะกลาง แม้ข่าวลบเรื่อง Jensen Huang และความตึงเครียดทางภูมิรัฐศาสตร์ในอ่าวเปอร์เซียจะสร้างความไม่แน่นอน แต่เงินทุนกำลังไหลกลับเข้าสู่กลุ่มเทคโนโลยี (AI) และพลังงานที่แสดง Relative Strength สูงสุด ในขณะที่กลุ่มป้องกันตัวอย่าง Health Care และ Consumer Staples อ่อนแออย่างชัดเจน จึงเหมาะกับการเก็งกำไรในหุ้นผู้นำกลุ่มที่แข็งแกร่งด้วยขนาดพอร์ตที่ลดลง
+
+ข้อมูลหุ้นที่ผ่านการคัดกรองเบื้องต้น (กราฟ + งบการเงิน + กระแสกลุ่ม + ข่าว):
+[
+  {
+    "symbol": "TRGP",
+    "sector": "Energy",
+    "tags": [
+      "UPTREND_PULLBACK"
+    ],
+    "technicals": {
+      "price": 300.56,
+      "pct_change_1d": 3.7,
+      "ema9": 288.26,
+      "ema20": 288.04,
+      "ema50": 287.33,
+      "ema200": 263.08,
+      "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+      "ema20_slope_5d_pct": 0.16,
+      "rsi14": 58.2,
+      "rvol": 1.5,
+      "dollar_volume_m": 454.83,
+      "drawdown_from_52w_high_pct": -5.07,
+      "prior_60d_high": 316.6,
+      "dist_to_60d_high_pct": -5.07,
+      "higher_low_base": true,
+      "accum_ratio_10d": 1.31,
+      "rs_5d_vs_spy": 6.08,
+      "rs_10d_vs_spy": 3.01,
+      "swing_low_10d": 272.98,
+      "suggested_stop": 271.62,
+      "dist_to_stop_pct": 10.65,
+      "pullback_entry_zone": 293.05
+    },
+    "fundamentals": {
+      "fcf_b": 0.16,
+      "rev_growth_pct": 34.9,
+      "gross_margin_pct": 41.8,
+      "trailing_pe": 25.6,
+      "forward_pe": 24.8,
+      "analyst_target_mean": 335.47,
+      "analyst_upside_pct": 11.6
+    },
+    "news": []
+  },
+  {
+    "symbol": "LYV",
+    "sector": "Communication Services",
+    "tags": [
+      "BREAKOUT_LEADER"
+    ],
+    "technicals": {
+      "price": 189.09,
+      "pct_change_1d": 2.88,
+      "ema9": 182.73,
+      "ema20": 180.26,
+      "ema50": 177.43,
+      "ema200": 168.5,
+      "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+      "ema20_slope_5d_pct": 1.51,
+      "rsi14": 65.6,
+      "rvol": 1.19,
+      "dollar_volume_m": 608.5,
+      "drawdown_from_52w_high_pct": -0.76,
+      "prior_60d_high": 187.88,
+      "dist_to_60d_high_pct": 0.64,
+      "higher_low_base": true,
+      "accum_ratio_10d": 2.13,
+      "rs_5d_vs_spy": 2.22,
+      "rs_10d_vs_spy": 6.54,
+      "swing_low_10d": 174.03,
+      "suggested_stop": 173.16,
+      "dist_to_stop_pct": 9.2,
+      "pullback_entry_zone": 184.36
+    },
+    "fundamentals": {
+      "fcf_b": 1.28,
+      "rev_growth_pct": 18.9,
+      "gross_margin_pct": 25.4,
+      "trailing_pe": null,
+      "forward_pe": 99.9,
+      "analyst_target_mean": 203.96,
+      "analyst_upside_pct": 7.9
+    },
+    "news": [
+      {
+        "title": "Live Nation Entertainment Targets $850 Million in Venue Profit by 2031",
+        "summary": "Live Nation Entertainment (NYSE:LYV) outlined plans to expand its venue portfolio, increase ticket sales and use artificial intelligence to reach more concertgoers, as executives presented their case for continued double-digit profit growth. The company expects its venue investment strategy to gene",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "Live Nation’s venue expansion offers significant long-term growth opportunity, Jefferies says",
+        "summary": "Jefferies has taken a positive view of Live Nation Entertainment Inc (NYSE:LYV)’s long-term growth prospects after an investor presentation outlined opportunities from venue expansion, international markets and artificial intelligence. The broker believes the strategy reinforces a durable...",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "Live Nation revenues up 19% after 2 execs called customers 'stupid' and bragged about 'robbing them blind'",
+        "summary": "“I almost feel bad taking advantage of them.”",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "LYV Q3 2026 deep dive: global fan attendance and venue expansion drive results",
+        "summary": "Live events and entertainment company Live Nation (NYSE:LYV) reported Q3 2026 results exceeding the market’s revenue expectations, with sales up 18.9% year on year to $10.11 billion. Its non-GAAP profit of $1.69 per share was 12.6% above analysts’ consensus estimates.",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "Live Nation Entertainment (LYV) Sets Record Q3 As International Growth Pulls Ahead",
+        "summary": "Live Nation Entertainment (NYSE: LYV) reported record Q3 2026 results, with double digit operating income growth across all divisions. Management highlighted new highs in Q3 2026 concert attendance and sponsorship revenue across the global portfolio. International markets delivered faster Q3 2026 operating income growth than the U.S., reflecting the focus on overseas expansion. Record Q3 2026 results and faster international growth only tell part",
+        "publisher": "Yahoo RSS"
+      }
+    ]
+  },
+  {
+    "symbol": "LMT",
+    "sector": "Industrials",
+    "tags": [
+      "STRUCTURAL_REVERSAL"
+    ],
+    "technicals": {
+      "price": 599.25,
+      "pct_change_1d": -1.28,
+      "ema9": 592.21,
+      "ema20": 588.0,
+      "ema50": 573.74,
+      "ema200": 546.18,
+      "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+      "ema20_slope_5d_pct": 1.15,
+      "rsi14": 55.7,
+      "rvol": 1.08,
+      "dollar_volume_m": 782.04,
+      "drawdown_from_52w_high_pct": -11.78,
+      "prior_60d_high": 653.13,
+      "dist_to_60d_high_pct": -8.25,
+      "higher_low_base": true,
+      "accum_ratio_10d": 1.45,
+      "rs_5d_vs_spy": 3.13,
+      "rs_10d_vs_spy": 3.13,
+      "swing_low_10d": 559.89,
+      "suggested_stop": 557.09,
+      "dist_to_stop_pct": 7.57,
+      "pullback_entry_zone": 588.0
+    },
+    "fundamentals": {
+      "fcf_b": 5.65,
+      "rev_growth_pct": 11.3,
+      "gross_margin_pct": 11.7,
+      "trailing_pe": 21.7,
+      "forward_pe": 18.0,
+      "analyst_target_mean": 660.86,
+      "analyst_upside_pct": 10.3
+    },
+    "news": []
+  },
+  {
+    "symbol": "RTX",
+    "sector": "Industrials",
+    "tags": [
+      "STRUCTURAL_REVERSAL"
+    ],
+    "technicals": {
+      "price": 200.21,
+      "pct_change_1d": 0.6,
+      "ema9": 197.2,
+      "ema20": 196.14,
+      "ema50": 195.37,
+      "ema200": 192.13,
+      "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+      "ema20_slope_5d_pct": 0.65,
+      "rsi14": 57.4,
+      "rvol": 0.72,
+      "dollar_volume_m": 915.3,
+      "drawdown_from_52w_high_pct": -11.24,
+      "prior_60d_high": 204.84,
+      "dist_to_60d_high_pct": -2.26,
+      "higher_low_base": true,
+      "accum_ratio_10d": 2.63,
+      "rs_5d_vs_spy": 0.47,
+      "rs_10d_vs_spy": 3.24,
+      "swing_low_10d": 189.58,
+      "suggested_stop": 188.63,
+      "dist_to_stop_pct": 6.14,
+      "pullback_entry_zone": 196.14
+    },
+    "fundamentals": {
+      "fcf_b": 8.3,
+      "rev_growth_pct": 11.1,
+      "gross_margin_pct": 21.1,
+      "trailing_pe": 32.3,
+      "forward_pe": 24.7,
+      "analyst_target_mean": 227.88,
+      "analyst_upside_pct": 13.8
+    },
+    "news": []
+  },
+  {
+    "symbol": "OTIS",
+    "sector": "Industrials",
+    "tags": [
+      "STRUCTURAL_REVERSAL"
+    ],
+    "technicals": {
+      "price": 78.37,
+      "pct_change_1d": -0.38,
+      "ema9": 78.13,
+      "ema20": 77.13,
+      "ema50": 74.52,
+      "ema200": 74.85,
+      "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+      "ema20_slope_5d_pct": 1.38,
+      "rsi14": 59.3,
+      "rvol": 0.86,
+      "dollar_volume_m": 280.8,
+      "drawdown_from_52w_high_pct": -15.64,
+      "prior_60d_high": 80.72,
+      "dist_to_60d_high_pct": -2.91,
+      "higher_low_base": true,
+      "accum_ratio_10d": 1.3,
+      "rs_5d_vs_spy": -0.82,
+      "rs_10d_vs_spy": 0.96,
+      "swing_low_10d": 75.34,
+      "suggested_stop": 74.96,
+      "dist_to_stop_pct": 4.55,
+      "pullback_entry_zone": 77.13
+    },
+    "fundamentals": {
+      "fund_pass": true,
+      "fcf_b": 1.39,
+      "rev_growth_pct": 6.1,
+      "gross_margin_pct": 30.0,
+      "forward_pe": 17.5,
+      "target_mean": 87.08,
+      "analyst_upside_pct": 11.1
+    },
+    "news": []
+  },
+  {
+    "symbol": "NCLH",
+    "sector": "Consumer Discretionary",
+    "tags": [
+      "BREAKOUT_LEADER",
+      "STRUCTURAL_REVERSAL"
+    ],
+    "technicals": {
+      "price": 19.05,
+      "pct_change_1d": 8.73,
+      "ema9": 17.6,
+      "ema20": 17.4,
+      "ema50": 16.94,
+      "ema200": 17.81,
+      "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+      "ema20_slope_5d_pct": 0.85,
+      "rsi14": 63.3,
+      "rvol": 1.67,
+      "dollar_volume_m": 333.55,
+      "drawdown_from_52w_high_pct": -24.19,
+      "prior_60d_high": 19.09,
+      "dist_to_60d_high_pct": -0.21,
+      "higher_low_base": true,
+      "accum_ratio_10d": 1.63,
+      "rs_5d_vs_spy": 9.8,
+      "rs_10d_vs_spy": 6.55,
+      "swing_low_10d": 15.94,
+      "suggested_stop": 15.86,
+      "dist_to_stop_pct": 20.11,
+      "pullback_entry_zone": 18.57
+    },
+    "fundamentals": {
+      "fcf_b": -1.05,
+      "rev_growth_pct": 0.3,
+      "gross_margin_pct": 41.4,
+      "trailing_pe": 9.7,
+      "forward_pe": 13.5,
+      "analyst_target_mean": 19.62,
+      "analyst_upside_pct": 3.0
+    },
+    "news": [
+      {
+        "title": "Norwegian Cruise Stock Outlook Gets A Lift From Premium Demand And Operational Improvements",
+        "summary": "Norwegian Cruise Line Holdings recently featured at the Morgan Stanley Global Consumer & Retail Conference and highlighted Regent Seven Seas Prestige ahead of its December 28, 2026 maiden voyage from Miami. The focus on premium entertainment, larger luxury capacity, and operational improvements suggests that Norwegian Cruise Line Holdings is emphasizing higher value guests and onboard spending. The following section examines how Norwegian Cruise ",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "2 Cruise Giants, RCL and NCLH: Which Is the Better Buy for Now?",
+        "summary": "Royal Caribbean and Norwegian Cruise Line pursue growth through strong bookings, fleet expansion and pricing strategies, but face different earnings, cost and debt challenges.",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "Carnival vs. Norwegian Cruise: Which Stock Has the Edge for 2027?",
+        "summary": "CCL enters 2027 with record bookings, improving yields and rising estimates, while NCLH targets a second-half recovery.",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "Can NCLH's 30M-Traveler Target Strengthen Its 2027 Recovery?",
+        "summary": "Norwegian Cruise targets 30 million higher-income vacationers with a new marketing strategy to boost awareness and attract cruise guests in 2027.",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "Norwegian Cruise Line Holdings (NCLH) Stock May Be Undervalued On Fresh Cruise Disruption News",
+        "summary": "Norwegian Cruise Line Holdings shares have fallen 25.1% year to date, which puts fresh attention on a simple question for you as an investor: whether the current price around US$17 reflects what the business is actually earning today. With cruise operators back in the headlines, the focus turns to how much earnings power this stock is being priced for. The 25.1% year to date decline means the market has already reset expectations. The question is",
+        "publisher": "Yahoo RSS"
+      }
+    ]
+  },
+  {
+    "symbol": "CCL",
+    "sector": "Consumer Discretionary",
+    "tags": [
+      "UPTREND_PULLBACK",
+      "STRUCTURAL_REVERSAL"
+    ],
+    "technicals": {
+      "price": 29.88,
+      "pct_change_1d": 4.33,
+      "ema9": 28.63,
+      "ema20": 28.51,
+      "ema50": 27.59,
+      "ema200": 26.75,
+      "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+      "ema20_slope_5d_pct": 0.42,
+      "rsi14": 58.6,
+      "rvol": 1.35,
+      "dollar_volume_m": 478.78,
+      "drawdown_from_52w_high_pct": -10.33,
+      "prior_60d_high": 31.41,
+      "dist_to_60d_high_pct": -4.87,
+      "higher_low_base": true,
+      "accum_ratio_10d": 1.57,
+      "rs_5d_vs_spy": 4.74,
+      "rs_10d_vs_spy": 3.05,
+      "swing_low_10d": 26.49,
+      "suggested_stop": 26.36,
+      "dist_to_stop_pct": 13.35,
+      "pullback_entry_zone": 29.13
+    },
+    "fundamentals": {
+      "fund_pass": true,
+      "fcf_b": 1.81,
+      "rev_growth_pct": 3.5,
+      "gross_margin_pct": 55.4,
+      "forward_pe": 11.6,
+      "target_mean": 33.56,
+      "analyst_upside_pct": 12.3
+    },
+    "news": []
+  },
+  {
+    "symbol": "TSCO",
+    "sector": "Consumer Discretionary",
+    "tags": [
+      "UPTREND_PULLBACK",
+      "STRUCTURAL_REVERSAL"
+    ],
+    "technicals": {
+      "price": 38.61,
+      "pct_change_1d": -0.9,
+      "ema9": 38.76,
+      "ema20": 37.61,
+      "ema50": 35.68,
+      "ema200": 37.0,
+      "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+      "ema20_slope_5d_pct": 3.21,
+      "rsi14": 59.2,
+      "rvol": 1.2,
+      "dollar_volume_m": 397.5,
+      "drawdown_from_52w_high_pct": -29.61,
+      "prior_60d_high": 40.53,
+      "dist_to_60d_high_pct": -4.74,
+      "higher_low_base": true,
+      "accum_ratio_10d": 2.11,
+      "rs_5d_vs_spy": 0.45,
+      "rs_10d_vs_spy": 2.5,
+      "swing_low_10d": 37.28,
+      "suggested_stop": 37.09,
+      "dist_to_stop_pct": 4.1,
+      "pullback_entry_zone": 37.64
+    },
+    "fundamentals": {
+      "fund_pass": false,
+      "fcf_b": 0.13,
+      "rev_growth_pct": 5.1,
+      "gross_margin_pct": 36.3,
+      "forward_pe": 18.8,
+      "target_mean": 37.39,
+      "analyst_upside_pct": -3.2
+    },
+    "news": []
+  },
+  {
+    "symbol": "FTNT",
+    "sector": "Information Technology",
+    "tags": [
+      "STRUCTURAL_REVERSAL"
+    ],
+    "technicals": {
+      "price": 145.5,
+      "pct_change_1d": 0.75,
+      "ema9": 136.96,
+      "ema20": 137.6,
+      "ema50": 147.83,
+      "ema200": 137.27,
+      "ema_stack": "RECLAIMING_EMA20 (Price > EMA20, EMA20 rising)",
+      "ema20_slope_5d_pct": 1.18,
+      "rsi14": 54.7,
+      "rvol": 0.76,
+      "dollar_volume_m": 767.15,
+      "drawdown_from_52w_high_pct": -26.19,
+      "prior_60d_high": 197.13,
+      "dist_to_60d_high_pct": -26.19,
+      "higher_low_base": true,
+      "accum_ratio_10d": 2.71,
+      "rs_5d_vs_spy": 8.66,
+      "rs_10d_vs_spy": 18.16,
+      "swing_low_10d": 120.5,
+      "suggested_stop": 119.9,
+      "dist_to_stop_pct": 21.35,
+      "pullback_entry_zone": 141.86
+    },
+    "fundamentals": {
+      "fcf_b": 2.49,
+      "rev_growth_pct": 20.5,
+      "gross_margin_pct": 79.8,
+      "trailing_pe": 47.2,
+      "forward_pe": 37.3,
+      "analyst_target_mean": 144.68,
+      "analyst_upside_pct": -0.6
+    },
+    "news": []
+  },
+  {
+    "symbol": "AKAM",
+    "sector": "Information Technology",
+    "tags": [
+      "STRUCTURAL_REVERSAL"
+    ],
+    "technicals": {
+      "price": 96.5,
+      "pct_change_1d": 2.55,
+      "ema9": 91.04,
+      "ema20": 90.08,
+      "ema50": 94.64,
+      "ema200": 104.38,
+      "ema_stack": "RECLAIMING_EMA20 (Price > EMA20, EMA20 rising)",
+      "ema20_slope_5d_pct": 1.58,
+      "rsi14": 58.2,
+      "rvol": 0.73,
+      "dollar_volume_m": 725.27,
+      "drawdown_from_52w_high_pct": -41.67,
+      "prior_60d_high": 128.46,
+      "dist_to_60d_high_pct": -24.88,
+      "higher_low_base": true,
+      "accum_ratio_10d": 1.82,
+      "rs_5d_vs_spy": 5.84,
+      "rs_10d_vs_spy": 14.8,
+      "swing_low_10d": 82.1,
+      "suggested_stop": 81.69,
+      "dist_to_stop_pct": 18.13,
+      "pullback_entry_zone": 94.09
+    },
+    "fundamentals": {
+      "fcf_b": 0.19,
+      "rev_growth_pct": 6.4,
+      "gross_margin_pct": 56.4,
+      "trailing_pe": 36.6,
+      "forward_pe": 14.0,
+      "analyst_target_mean": 128.6,
+      "analyst_upside_pct": 33.3
+    },
+    "news": []
+  },
+  {
+    "symbol": "EL",
+    "sector": "Consumer Staples",
+    "tags": [
+      "BREAKOUT_LEADER"
+    ],
+    "technicals": {
+      "price": 116.46,
+      "pct_change_1d": 1.32,
+      "ema9": 110.31,
+      "ema20": 108.42,
+      "ema50": 104.55,
+      "ema200": 96.17,
+      "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+      "ema20_slope_5d_pct": 2.5,
+      "rsi14": 64.7,
+      "rvol": 1.43,
+      "dollar_volume_m": 428.76,
+      "drawdown_from_52w_high_pct": -2.96,
+      "prior_60d_high": 115.24,
+      "dist_to_60d_high_pct": 1.06,
+      "higher_low_base": true,
+      "accum_ratio_10d": 1.79,
+      "rs_5d_vs_spy": 10.28,
+      "rs_10d_vs_spy": 7.69,
+      "swing_low_10d": 98.91,
+      "suggested_stop": 98.42,
+      "dist_to_stop_pct": 18.33,
+      "pullback_entry_zone": 113.55
+    },
+    "fundamentals": {
+      "fund_pass": false,
+      "fcf_b": 2.14,
+      "rev_growth_pct": 6.7,
+      "gross_margin_pct": 76.0,
+      "forward_pe": 28.7,
+      "target_mean": 116.49,
+      "analyst_upside_pct": 0.0
+    },
+    "news": []
+  },
+  {
+    "symbol": "CHRW",
+    "sector": "Industrials",
+    "tags": [
+      "STRUCTURAL_REVERSAL"
+    ],
+    "technicals": {
+      "price": 145.48,
+      "pct_change_1d": 1.25,
+      "ema9": 141.6,
+      "ema20": 138.81,
+      "ema50": 140.75,
+      "ema200": 155.95,
+      "ema_stack": "RECLAIMING_EMA20 (Price > EMA20, EMA20 rising)",
+      "ema20_slope_5d_pct": 2.72,
+      "rsi14": 60.0,
+      "rvol": 1.18,
+      "dollar_volume_m": 251.43,
+      "drawdown_from_52w_high_pct": -30.53,
+      "prior_60d_high": 158.35,
+      "dist_to_60d_high_pct": -8.13,
+      "higher_low_base": true,
+      "accum_ratio_10d": 1.56,
+      "rs_5d_vs_spy": 3.74,
+      "rs_10d_vs_spy": 8.15,
+      "swing_low_10d": 133.21,
+      "suggested_stop": 132.54,
+      "dist_to_stop_pct": 9.76,
+      "pullback_entry_zone": 141.84
+    },
+    "fundamentals": {
+      "fcf_b": 0.38,
+      "rev_growth_pct": 29.5,
+      "gross_margin_pct": 8.3,
+      "trailing_pe": 25.8,
+      "forward_pe": 19.5,
+      "analyst_target_mean": 179.3,
+      "analyst_upside_pct": 23.3
+    },
+    "news": [
+      {
+        "title": "Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in",
+        "summary": "C.H. Robinson is on the verge of its $3 billion debt offering to finance the acquisition of RXO, with the two key bond ratings agencies holding the company’s ratings where they were prior to the announcement of the deal. However, the actions taken Monday by S&amp;P Global Ratings and Moody’s do emphasize one significant difference: […] The post Bonds to buy RXO ready to roll at C.H. Robinson; ratings agencies check in appeared first on FreightWav",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "The Government and Education Logistics Market 2026-2035: Featuring DHL Global Forwarding, DB Schenker, Kuehne + Nagel, Geodis, DSV, C.H. Robinson, and More",
+        "summary": "Dublin, Dec. 01, 2026 (GLOBE NEWSWIRE) -- \"Government and Education Logistics Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. The government and education logistics market was valued at USD 42.15 Billion in 2025 and is projected to reach USD 62.84 Billion by 2035. According to the report, the market is expected to expand at a CAGR of approximately 5.1% from 2026-",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "C.H. Robinson Recognized as a Leader in 2026 Gartner® Magic Quadrant™ for Fourth-Party Logistics",
+        "summary": "EDEN PRAIRIE, Minn., November 30, 2026--C.H. Robinson Recognized as a Leader in 2026 Gartner® Magic Quadrant™ for Fourth-Party Logistics",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "C.H. Robinson (CHRW) Up 13.7% Since Last Earnings Report: Can It Continue?",
+        "summary": "C.H. Robinson (CHRW) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "3 Stocks Riding Rising Demand For Trade Compliance Software and Customs Services",
+        "summary": "Tariffs are back in the headlines, and this time the focus on new Section 301 measures across major trading partners is forcing import heavy businesses to rethink how goods move around the world. That disruption can punish some stocks and open doors for others as companies lean harder on trade compliance, customs brokerage and supply-chain management providers. This article unpacks three stocks exposed to that news and explains why they deserve a",
+        "publisher": "Yahoo RSS"
+      }
+    ]
+  },
+  {
+    "symbol": "VRSN",
+    "sector": "Information Technology",
+    "tags": [
+      "BREAKOUT_LEADER"
+    ],
+    "technicals": {
+      "price": 327.87,
+      "pct_change_1d": 1.43,
+      "ema9": 318.28,
+      "ema20": 313.48,
+      "ema50": 305.68,
+      "ema200": 283.33,
+      "ema_stack": "FULL_BULL_STACK (Price > EMA9 > EMA20 > EMA50 > EMA200)",
+      "ema20_slope_5d_pct": 1.82,
+      "rsi14": 71.8,
+      "rvol": 1.38,
+      "dollar_volume_m": 381.57,
+      "drawdown_from_52w_high_pct": -0.0,
+      "prior_60d_high": 324.67,
+      "dist_to_60d_high_pct": 0.99,
+      "higher_low_base": true,
+      "accum_ratio_10d": 3.29,
+      "rs_5d_vs_spy": 2.11,
+      "rs_10d_vs_spy": 6.7,
+      "swing_low_10d": 299.0,
+      "suggested_stop": 297.5,
+      "dist_to_stop_pct": 10.21,
+      "pullback_entry_zone": 319.67
+    },
+    "fundamentals": {
+      "fund_pass": false,
+      "fcf_b": 0.8,
+      "rev_growth_pct": 5.7,
+      "gross_margin_pct": 88.6,
+      "forward_pe": 29.9,
+      "target_mean": 339.6,
+      "analyst_upside_pct": 3.6
+    },
+    "news": [
+      {
+        "title": "Is Wall Street Bullish or Bearish on VeriSign Stock?",
+        "summary": "VeriSign has outperformed the broader market over the past year, and analysts are cautiously optimistic about the stock’s prospects.",
+        "publisher": "Yahoo RSS",
+        "link": "https://www.barchart.com/story/news/8981788/is-wall-street-bullish-or-bearish-on-verisign-stock?.tsrc=rss"
+      },
+      {
+        "title": "Dear VeriSign Stock Fans, Mark Your Calendars for December 10",
+        "summary": "VeriSign’s .web launch is putting its domain business in the spotlight, with the first key phase beginning Dec. 10.",
+        "publisher": "Yahoo RSS",
+        "link": "https://www.barchart.com/story/news/8843988/dear-verisign-stock-fans-mark-your-calendars-for-december-10?.tsrc=rss"
+      },
+      {
+        "title": "VeriSign (VRSN) Stock Looks Overvalued As Its 52% Run Continues",
+        "summary": "VeriSign has delivered a strong multi‑year run, and with the stock recently closing at US$313.02, the question is whether that price still lines up with the cash flows the business is expected to generate. With the market already baking in a lot of optimism, the key issue is how much of VeriSign's future cash stream is effectively being paid for upfront. Over the past 3 years, VeriSign shares have returned 51.7%, which puts real pressure on the idea that current cash flows can comfortably...",
+        "publisher": "Yahoo RSS",
+        "link": "https://finance.yahoo.com/markets/stocks/articles/verisign-vrsn-stock-looks-overvalued-111010324.html?.tsrc=rss"
+      },
+      {
+        "title": "Verisign Announces .Web Launch, Key Dates",
+        "summary": "RESTON, Va., November 11, 2026--VeriSign, Inc. (NASDAQ:VRSN), a global provider of critical internet infrastructure and domain name registry services, today announced launch timing for the .web domain, with the Sunrise Period beginning Dec. 10, 2026. Today’s announcement follows the approval of Verisign’s .web launch plan by the Internet Corporation for Assigned Names and Numbers (ICANN).",
+        "publisher": "Yahoo RSS",
+        "link": "https://finance.yahoo.com/technology/articles/verisign-announces-launch-key-dates-152700418.html?.tsrc=rss"
+      },
+      {
+        "title": "A $4.5 Billion Fund Dumps These 3 Stocks",
+        "summary": "Key TakeawaysHawk Ridge Capital Management, which manages $4. 53 billion, sold all of its VeriSign, CarMax and WEX shares in the third quarter, its latest 13F shows.",
+        "publisher": "Yahoo RSS",
+        "link": "https://www.tikr.com/blog/a-4-5-billion-fund-dumps-these-3-stocks?ref=yahoofinance&tlnk=yf-261124-6753j7r3&.tsrc=rss"
+      }
+    ]
+  },
+  {
+    "symbol": "MLM",
+    "sector": "Materials",
+    "tags": [
+      "STRUCTURAL_REVERSAL"
+    ],
+    "technicals": {
+      "price": 540.03,
+      "pct_change_1d": -0.59,
+      "ema9": 530.45,
+      "ema20": 523.94,
+      "ema50": 518.12,
+      "ema200": 549.11,
+      "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+      "ema20_slope_5d_pct": 1.76,
+      "rsi14": 59.2,
+      "rvol": 1.25,
+      "dollar_volume_m": 475.92,
+      "drawdown_from_52w_high_pct": -23.6,
+      "prior_60d_high": 570.75,
+      "dist_to_60d_high_pct": -5.38,
+      "higher_low_base": true,
+      "accum_ratio_10d": 2.6,
+      "rs_5d_vs_spy": 1.43,
+      "rs_10d_vs_spy": 6.09,
+      "swing_low_10d": 494.35,
+      "suggested_stop": 491.87,
+      "dist_to_stop_pct": 9.79,
+      "pullback_entry_zone": 526.53
+    },
+    "fundamentals": {
+      "fcf_b": 1.67,
+      "rev_growth_pct": 28.3,
+      "gross_margin_pct": 26.7,
+      "trailing_pe": 40.6,
+      "forward_pe": 30.3,
+      "analyst_target_mean": 626.0,
+      "analyst_upside_pct": 15.9
+    },
+    "news": []
+  },
+  {
+    "symbol": "PCG",
+    "sector": "Utilities",
+    "tags": [
+      "STRUCTURAL_REVERSAL"
+    ],
+    "technicals": {
+      "price": 14.43,
+      "pct_change_1d": 0.77,
+      "ema9": 14.13,
+      "ema20": 13.79,
+      "ema50": 13.74,
+      "ema200": 15.06,
+      "ema_stack": "SHORT_BULL_STACK (Price > EMA20 > EMA50)",
+      "ema20_slope_5d_pct": 2.66,
+      "rsi14": 67.1,
+      "rvol": 1.12,
+      "dollar_volume_m": 343.76,
+      "drawdown_from_52w_high_pct": -23.94,
+      "prior_60d_high": 14.86,
+      "dist_to_60d_high_pct": -2.89,
+      "higher_low_base": true,
+      "accum_ratio_10d": 2.69,
+      "rs_5d_vs_spy": 0.17,
+      "rs_10d_vs_spy": 5.6,
+      "swing_low_10d": 13.36,
+      "suggested_stop": 13.29,
+      "dist_to_stop_pct": 8.58,
+      "pullback_entry_zone": 14.07
+    },
+    "fundamentals": {
+      "fcf_b": -6.49,
+      "rev_growth_pct": -1.0,
+      "gross_margin_pct": 40.6,
+      "trailing_pe": 10.6,
+      "forward_pe": 8.0,
+      "analyst_target_mean": 18.09,
+      "analyst_upside_pct": 25.4
+    },
+    "news": [
+      {
+        "title": "Renewable Properties Signs PPAs For PG&E Solar Projects in California",
+        "summary": "A California-based group that specializes in developing and investing in distributed electrical infrastructure projects said it has signed power purchase agreements (PPAs) aligned with four new solar power installations in that state. Renewable Properties on December 1 said the PPAs are with Pacific Gas and Electric Co. (PG&amp;E), California’s largest investor-owned utility. Renewable Properties, which […]",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "PolyAI opens its voice platform and models to the builders who know their customers best",
+        "summary": "PolyAI, the AI research company building the future of agentic dialog, today announced it is opening its voice platform and models to builders. Business and IT teams can now build voice agents on their own with pay-as-you-go pricing or a business plan.",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "PG&E (PCG) Trades for Less Than Its Assets Are Worth. Should It?",
+        "summary": "We recently published 10 Best Electricity Infrastructure Stocks to Buy for 2027, and PG&amp;E Corporation (NYSE:PCG) ranked 6th on that list. The constraint on artificial intelligence has stopped being a question of chips and become a question of electricity. Companies building the next generation of computing capacity have the capital, the permits in many cases, […]",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "4 Utility Dividend Stocks That Lagged in 2026 Still Pay Dependable Passive Income",
+        "summary": "Four utilities trailed the market this year, and three of them spend more on construction than their operations earn. So how does the dividend get paid, and which of these payers actually stands on solid ground?",
+        "publisher": "Yahoo RSS"
+      },
+      {
+        "title": "Can PG&E's Record Operating Margin Last?",
+        "summary": "Today's big story: Will The Nasdaq Jump Before Dec 31.",
+        "publisher": "Yahoo RSS"
+      }
+    ]
+  }
+]

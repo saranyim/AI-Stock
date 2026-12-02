@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 18.57,
+  "recommended_stop": 15.86,
+  "target_4w": 20.19,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Strong Relative Strength (RS vs SPY +9.8%) and bullish EMA stack indicating structural reversal momentum",
+    "Positive news catalysts regarding premium demand and operational improvements supporting a 2027 recovery narrative"
+  ],
+  "key_risks": [
+    "Extended price action (8.73% daily gain) creates a wide stop-loss distance (>20%) which violates tight risk parameters for a 4-week swing",
+    "Sector (Consumer Discretionary) is not currently favored in the CAUTION_ROTATION regime, limiting immediate upside acceleration"
+  ],
+  "reasoning_th": "หุ้น NCLH แสดงสัญญาณกลับตัวทางเทคนิคที่แข็งแกร่งด้วย Relative Strength สูงและกราฟ EMA ที่เรียงตัวเป็นขาขึ้น แต่เนื่องจากราคาพุ่งขึ้น 8.73% ใน 1 วัน ทำให้ระยะห่างจากจุด Stop Loss เกิน 20% ซึ่งเสี่ยงต่อการขาดทุนหากตลาดผันผวน จึงแนะนำให้รอซื้อเมื่อราคาย่อตัวลงมาใกล้โซน 18.57 เพื่อปรับปรุง Risk/Reward ให้เหมาะสมกับสภาวะตลาดที่เน้นการหมุนเวียนกลุ่มหุ้น",
+  "ai_status": "OK"
+}

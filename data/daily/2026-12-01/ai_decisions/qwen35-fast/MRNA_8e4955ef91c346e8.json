@@ -1,0 +1,19 @@
+{
+  "ai_score": 68,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 232.57,
+  "recommended_stop": 189.03,
+  "target_4w": 252.84,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Strong Relative Strength (RS vs SPY > 10%) and Full Bull Stack technical structure despite sector weakness",
+    "Higher low base formation with healthy accumulation ratio (1.7) indicating institutional support"
+  ],
+  "key_risks": [
+    "Sector (Health Care) is in OUTFLOW and underperforming the broader market rotation",
+    "Fundamentals are weak (Negative FCF, Negative Gross Margin) and Analyst targets are significantly below current price"
+  ],
+  "reasoning_th": "แม้กราฟเทคนิคจะแสดงสัญญาณขาขึ้นที่แข็งแกร่ง (Full Bull Stack) และมีความแข็งแกร่งสัมพัทธ์ (RS) สูงกว่าตลาดอย่างชัดเจน แต่การที่ราคาปัจจุบันอยู่ห่างจากจุดตัดขาดทุน (Stop Loss) เกิน 26% ทำให้ความเสี่ยงต่อผลตอบแทน (Risk/Reward) ไม่เหมาะสมสำหรับการเข้าซื้อทันทีในสภาวะตลาดผันผวน (CAUTION_ROTATION) ที่กลุ่มสุขภาพอ่อนแอ จึงแนะนำให้รอจังหวะย่อตัวเข้าสู่โซน 232.57 เพื่อลดความเสี่ยงและเพิ่มโอกาสทำกำไรตามเป้าหมาย 5% ใน 4 สัปดาห์",
+  "ai_status": "OK"
+}

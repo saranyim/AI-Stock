@@ -1,0 +1,19 @@
+{
+  "ai_score": 72,
+  "decision": "WAIT_PULLBACK",
+  "size_multiplier": 0.5,
+  "recommended_entry": 113.55,
+  "recommended_stop": 98.42,
+  "target_4w": 123.45,
+  "confidence_4w_5pct": "MEDIUM",
+  "key_strengths": [
+    "Strong Relative Strength (RS vs SPY > 10%) and Full Bull Stack technical structure",
+    "Near 52-week high with accumulation ratio > 1.79 indicating institutional buying"
+  ],
+  "key_risks": [
+    "Sector (Consumer Staples) is out of favor in current Rotation regime with negative money flow",
+    "Price is extended above EMA20 and current risk/reward is suboptimal (dist_to_stop > 18%)"
+  ],
+  "reasoning_th": "หุ้น EL มีกราฟทางเทคนิคที่แข็งแกร่งมาก (Full Bull Stack) และแสดง Relative Strength สูงกว่าตลาดอย่างชัดเจน แต่เนื่องจากอยู่ในกลุ่ม Consumer Staples ที่ถูกมองข้ามในสภาวะตลาดหมุนเวียน (Rotation) และราคาปัจจุบันอยู่ห่างจากจุด Stop Loss เกิน 18% ทำให้ความเสี่ยงต่อความผันผวนสูง จึงแนะนำให้รอจังหวะย่อตัวเข้าใกล้โซน 113.55 เพื่อเพิ่มอัตราส่วน Risk/Reward ก่อนเข้าซื้อ",
+  "ai_status": "OK"
+}
